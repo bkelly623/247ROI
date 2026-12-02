@@ -1,1 +1,1 @@
-https://demo-api.get247roi.com/previews/nepal-auto/?v=nepal-r1
+https://demo-api.get247roi.com/previews/nepal-auto/?r=1324
