@@ -525,7 +525,7 @@ async function sendDemoText(to: string, fetchImpl: typeof fetch): Promise<SmsRes
 
 async function deliver(store: InquiryStore, callId: string, binding: Binding, fetchImpl: typeof fetch): Promise<"pending" | "done"> {
   const ids = { parentSid: binding.parentSid, childSid: binding.childSid };
-  if (process.env.VOICE_DEMO_FOLLOWUP_ENABLED !== "true") return await finalize(store, callId, "disabled", ids) ? "done" : "pending";
+  if (process.env.SMS_AUTOMATION_ENABLED !== "true" || process.env.VOICE_DEMO_FOLLOWUP_ENABLED !== "true") return await finalize(store, callId, "disabled", ids) ? "done" : "pending";
   const optoutKey = `voice-demo-optout/${phoneKey(binding.phone)}.json`;
   const bookingKey = `voice-demo-booking/${phoneKey(binding.phone)}.json`;
   const phoneClaim = `voice-demo-phone/${phoneKey(binding.phone)}.json`;
