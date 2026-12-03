@@ -24,6 +24,14 @@ async function fixture(sendResult = { ok: true, sid: "SMfixture" } as { ok: bool
 }
 async function check(name: string, fn: () => Promise<void>) { await fn(); passed++; console.log("PASS", name); }
 async function main() {
+  delete process.env.SMS_AUTOMATION_ENABLED;
+  await check("automation is paused by default without deleting voice implementation", async () => {
+    const f = await fixture();
+    assert.equal(await f.event("amd", "", 12000, "machine_start"), "automation_paused");
+    assert.equal(await f.event("child", "no-answer", 30000), "automation_paused");
+    assert.equal(f.sends(), 0);
+  });
+  process.env.SMS_AUTOMATION_ENABLED = "true";
   await check("ringing never sends, regardless of elapsed time", async () => { const f = await fixture(); await f.event("child", "ringing", 1000); await f.event("child", "ringing", 60000); assert.equal(f.sends(), 0); });
   await check("human answer and completed call never text", async () => { const f = await fixture(); await f.event("child", "ringing", 1000); await f.event("child", "in-progress", 5000); await f.event("amd", "", 6000, "human"); await f.event("child", "completed", 90000); await f.event("dial", "completed", 90000); assert.equal(f.sends(), 0); });
   await check("voicemail texts before call ends; completion cannot duplicate", async () => { const f = await fixture(); await f.event("child", "in-progress"); assert.equal(await f.event("amd", "", 12000, "machine_start"), "sent"); assert.equal(f.sends(), 1); await f.event("child", "completed", 120000); await f.event("dial", "completed", 120000); assert.equal(f.sends(), 1); });

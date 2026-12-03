@@ -34,6 +34,9 @@ export async function POST(req: NextRequest) {
   if (!req.headers.get("x-twilio-signature")) return new NextResponse("Forbidden", { status: 403 });
   const form = await req.formData();
   if (!validTwilioSignature(req, form)) return new NextResponse("Forbidden", { status: 403 });
+  // Keep receiving/storage at the provider, but no AI, fallback or owner SMS
+  // while the business line is in manual-only mode.
+  if (process.env.SMS_AUTOMATION_ENABLED !== "true") return twiml();
   const from = String(form.get("From") || "");
   const to = String(form.get("To") || "");
   const bodyText = String(form.get("Body") || "").trim();

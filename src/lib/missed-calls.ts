@@ -58,6 +58,9 @@ export async function registerVoiceCall(call: VoiceCall, store = inquiryStore())
  */
 export async function handleVoiceEvent(event: VoiceEvent, deps: Dependencies = { store: inquiryStore(), send, lookup: lookupCall }) {
   const { store } = deps, id = event.parent;
+  // Owner pause: keep the implementation and voice routing, but require an
+  // explicit opt-in before any missed-call automation can enqueue/send again.
+  if (process.env.SMS_AUTOMATION_ENABLED !== "true") return "automation_paused";
   if (!isCallSid(id) || !Number.isFinite(event.timestamp)) throw new Error("invalid_voice_event");
   await store.ensure();
   if (event.kind === "sip" || event.kind === "parent" || event.kind === "dial") {
