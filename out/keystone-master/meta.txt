@@ -1,2 +1,2 @@
-https://keystone-towing-preview.vercel.app/?v=kt-final-r1
-2026-12-04T18:24:27.524Z
+https://keystone-towing-preview.vercel.app/?v=kt-final-r2
+2026-12-04T18:32:42.604Z
