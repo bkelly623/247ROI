@@ -23,12 +23,12 @@ const defaultNavLinks = [
 ];
 
 export default function Navbar({ offerFirst = false }: { offerFirst?: boolean }) {
-  const navLinks = offerFirst ? [
+  const navLinks = [...(offerFirst ? [
     { name: "Solutions", href: "/#solutions" },
     { name: "Custom software & AI", href: "/#custom-software" },
     { name: "Examples", href: "/#examples" },
     { name: "About", href: "/about" },
-  ] : defaultNavLinks;
+  ] : defaultNavLinks), { name: "Client login", href: "https://portal.get247roi.com" }];
   const ctaHref = offerFirst ? "/contact?offer=lead-capture&source=navbar" : "/ai-opportunity-audit";
   const ctaLabel = offerFirst ? "Let’s talk" : CTA_LABEL_NAV;
   const ctaColor = offerFirst ? "bg-orange-700 text-white hover:bg-orange-800" : "bg-primary text-primary-foreground hover:bg-primary/90";
