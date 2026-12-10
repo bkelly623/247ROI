@@ -141,6 +141,24 @@ Runs are queued one at a time, so multiple prospects can be submitted back to ba
 
 ---
 
+## 4b. Automated preflight gate (runs before any review, every round)
+
+A site that fails any check below is not reviewed and not reported. Fix and rerun. These are mechanical checks a script can run on the deployed URL and its screenshots; they exist because sites have shipped with exactly these failures.
+
+- **Template used:** the page loads the master template's self-hosted Archivo (800) and Inter woff2 files, and has the template's section classes (hero over full-bleed image, proof bar, image service cards, image band, closing photo). If the computed headline font is a system fallback (DejaVu, Arial, Helvetica), FAIL.
+- **Research used:** if facts.json has a rating, the rating and review count appear on the page; at least 2 exact review quotes appear; the owner's first name appears if reviews name one. Missing any = FAIL.
+- **Images:** at least 6 distinct generated or real images on the page (hero, 3+ service cards, band, closing). No image reused. Business logos are shown cleanly (vector or transparent PNG on the header), never as a low-res boxed screenshot.
+- **No hedge copy:** the visible text contains none of: "may be a fit", "if available", "eligible", "depending on", "check availability", "inquiries", "concerns", "discuss whether", "is not a confirmed", "does not promise". Hours or limits go in the FAQ once, stated plainly.
+- **No stray characters:** no literal "\n", "undefined", "null", "{{", "TODO" or raw template tokens anywhere in the rendered text.
+- **First screen (phone-01):** sticky call bar hidden; the hero shows image + H1 + primary button + rating line without scrolling; no element above the header.
+- **View-source:** real HTML text present (pre-rendered) and LocalBusiness/AutoRepair JSON-LD present.
+
+## 4c. Time and token guardrails
+
+- Hard cap: 3 build/review rounds per site, 45 minutes of wall-clock time per site.
+- If a round produces no measurable change in the screenshots, count it as a failed round.
+- If the cap is hit, stop work on that site and send B a Telegram alert with the URL, the round count and the checks still failing. Do not keep looping.
+
 ## 5. Review: independent, from the screenshots
 
 Run the review as a **separate model call with a fresh context**. The reviewer sees only:
