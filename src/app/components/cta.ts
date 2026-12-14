@@ -1,6 +1,6 @@
-/** Primary conversion path: Business Systems Audit / AI Opportunity Audit chat. */
-export const CALENDAR_PATH = "/ai-opportunity-audit";
-export const HIRE_AUDIT_PATH = "/ai-opportunity-audit";
+/** Primary conversion path: contact Brendan. */
+export const CALENDAR_PATH = "/contact";
+export const HIRE_AUDIT_PATH = "/contact";
 
 /** @deprecated Legacy in-page contact hash. */
 export const BOOKING_ANCHOR = "#contact";
@@ -9,7 +9,11 @@ export const BOOKING_ANCHOR = "#contact";
 export const PRIMARY_PHONE_HREF = "tel:+16103003001";
 export const PRIMARY_PHONE_DISPLAY = "(610) 300-3001";
 
-/** Legacy receptionist demo line. Keep only for old references, not as the main funnel. */
+/** AI receptionist sample line — low-key mention on receptionist page only. */
+export const AI_VOICE_SAMPLE_PHONE_HREF = "tel:+16109987247";
+export const AI_VOICE_SAMPLE_PHONE_DISPLAY = "(610) 998-7247";
+
+/** @deprecated Legacy receptionist demo line. */
 export const AI_RECEPTIONIST_CTA_PHONE_HREF = "tel:+18663602529";
 export const AI_RECEPTIONIST_CTA_PHONE_DISPLAY = "(866) 360-2529";
 
@@ -17,8 +21,8 @@ export const AI_RECEPTIONIST_CTA_PHONE_DISPLAY = "(866) 360-2529";
 export const DEMO_PHONE_HREF = AI_RECEPTIONIST_CTA_PHONE_HREF;
 export const DEMO_PHONE_DISPLAY = AI_RECEPTIONIST_CTA_PHONE_DISPLAY;
 
-export const CTA_LABEL_NAV = "Start AI Opportunity Audit";
-export const HERO_PRIMARY_CTA_LABEL = "Start AI Opportunity Audit";
+export const CTA_LABEL_NAV = "Talk to Brendan";
+export const HERO_PRIMARY_CTA_LABEL = "Talk to Brendan";
 
 /** Under-CTA contact link — must read as a real hyperlink (shared class). */
 export const BOOK_SETUP_CALL_LINK_CLASSNAME =
@@ -26,11 +30,11 @@ export const BOOK_SETUP_CALL_LINK_CLASSNAME =
 
 /** “Your business line” card (e.g. services) — not the demo number. */
 export const BUSINESS_LINE_CTA_LABEL = "Call 247ROI";
-export const DEMO_CTA_LABEL = "See Example Workflows";
+export const DEMO_CTA_LABEL = "See how it works";
 export const DEMO_CARD_BUTTON_LABEL = "See Examples";
 
-export const CTA_MICRO = "Starts with one bottleneck worth fixing.";
-export const DEMO_SUBTEXT = "Call and hear the system — about 30 seconds.";
+export const CTA_MICRO = "Practical first step—no long audit required.";
+export const DEMO_SUBTEXT = "Illustrative examples, not client case studies.";
 
 /** Optional legacy scheduling route replacement. */
 export const BOOKING_URL = CALENDAR_PATH;
