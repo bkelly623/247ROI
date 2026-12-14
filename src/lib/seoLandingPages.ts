@@ -53,7 +53,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Workflow scorecard for frequency, value, clarity, control, and expected proof",
       "Human approval rules for pricing, sensitive messages, exceptions, and final decisions",
       "Simple success metric tied to saved hours, faster response, cleaner handoffs, or better operating visibility",
-      "Next-step path into the AI Opportunity Audit when the workflow is worth deeper diagnosis",
+      "Next-step path to talk with Brendan when the workflow is worth deeper diagnosis",
     ],
     faqs: [
       {
@@ -69,7 +69,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       {
         question: "Can 247ROI help if I do not know where to start?",
         answer:
-          "Yes. The AI Opportunity Audit is designed for that exact question. It identifies the first bottleneck worth fixing, what kind of system fits, what should stay human, and what proof would show the build is working.",
+          "Yes. Talk with Brendan at /contact or leave a short workflow note at /ai-opportunity-audit. We identify the first bottleneck worth fixing, what kind of system fits, what stays human, and what proof would show the build is working.",
       },
       {
         question: "Should messy workflows be automated?",
