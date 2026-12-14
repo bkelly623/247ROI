@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import MissedCallCalculator from "../components/MissedCallCalculator";
 
 export const metadata: Metadata = {
@@ -10,8 +12,12 @@ export const metadata: Metadata = {
 
 export default function MissedCallCalculatorPage() {
   return (
-    <main className="min-h-screen bg-background text-foreground font-sans antialiased py-12 px-4">
-      <MissedCallCalculator showHeading />
-    </main>
+    <div className="min-h-screen bg-background text-foreground font-sans antialiased">
+      <Navbar />
+      <main className="py-12 px-4">
+        <MissedCallCalculator showHeading />
+      </main>
+      <Footer />
+    </div>
   );
 }

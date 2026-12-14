@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { BOOK_SETUP_CALL_LINK_CLASSNAME } from "@/app/components/cta";
@@ -16,25 +16,16 @@ type BusinessId =
   | "dental"
   | "other";
 
-type PeriodId = "daily" | "weekly" | "monthly" | "annually";
-
-const PERIODS: { id: PeriodId; label: string; days: number }[] = [
-  { id: "daily", label: "Daily", days: 1 },
-  { id: "weekly", label: "Weekly", days: 7 },
-  { id: "monthly", label: "Monthly", days: 30 },
-  { id: "annually", label: "Annually", days: 365 },
-];
-
 const BUSINESSES: Record<
   BusinessId,
   { label: string; missed: number; conversion: number; avg: number }
 > = {
-  roofing: { label: "Roofing", missed: 7, conversion: 30, avg: 8500 },
-  hvac: { label: "HVAC", missed: 8, conversion: 35, avg: 1400 },
-  plumbing: { label: "Plumbing", missed: 7, conversion: 40, avg: 650 },
-  salon: { label: "Salon", missed: 10, conversion: 60, avg: 120 },
-  dental: { label: "Dental", missed: 5, conversion: 50, avg: 600 },
-  other: { label: "Other", missed: 6, conversion: 35, avg: 700 },
+  roofing: { label: "Roofing", missed: 4, conversion: 30, avg: 3500 },
+  hvac: { label: "HVAC", missed: 5, conversion: 30, avg: 850 },
+  plumbing: { label: "Plumbing", missed: 5, conversion: 30, avg: 450 },
+  salon: { label: "Salon", missed: 6, conversion: 35, avg: 95 },
+  dental: { label: "Dental", missed: 4, conversion: 40, avg: 350 },
+  other: { label: "Other", missed: 5, conversion: 30, avg: 350 },
 };
 
 function avgToLinear(avg: number): number {
@@ -104,19 +95,17 @@ export default function MissedCallCalculator({
   enableIdleDemo = false,
 }: MissedCallCalculatorProps) {
   const rootRef = useRef<HTMLDivElement>(null);
-  const businessRef = useRef<BusinessId>("roofing");
+  const businessRef = useRef<BusinessId>("other");
   const lastUserInteractionRef = useRef(0);
   const userTouchedRef = useRef(false);
   const visibleRef = useRef(false);
   const idleTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const selectBusinessFnRef = useRef<(id: BusinessId) => void>(() => {});
 
-  const [business, setBusiness] = useState<BusinessId>("roofing");
-  const [missedCalls, setMissedCalls] = useState(BUSINESSES.roofing.missed);
-  const [conversion, setConversion] = useState(BUSINESSES.roofing.conversion);
-  const [avgValue, setAvgValue] = useState(BUSINESSES.roofing.avg);
-  const [period, setPeriod] = useState<PeriodId>("monthly");
-
+  const [business, setBusiness] = useState<BusinessId>("other");
+  const [missedCalls, setMissedCalls] = useState(BUSINESSES.other.missed);
+  const [conversion, setConversion] = useState(BUSINESSES.other.conversion);
+  const [avgValue, setAvgValue] = useState(BUSINESSES.other.avg);
   const presetRafRef = useRef<number | null>(null);
 
   useEffect(() => {
@@ -259,16 +248,13 @@ export default function MissedCallCalculator({
     };
   }, [enableIdleDemo]);
 
-  const periodDays = useMemo(
-    () => PERIODS.find((p) => p.id === period)?.days ?? 30,
-    [period],
-  );
+  const weeklyLoss = missedCalls * (conversion / 100) * avgValue;
+  const monthlyLost = weeklyLoss * (52 / 12);
+  const yearlyLost = weeklyLoss * 52;
+  const xCountMonthly = Math.round(missedCalls * (conversion / 100) * (52 / 12));
 
-  const dailyLoss = missedCalls * (conversion / 100) * avgValue;
-  const totalLost = dailyLoss * periodDays;
-  const xCount = Math.round(missedCalls * (conversion / 100) * periodDays);
-
-  const animatedTotal = useAnimatedNumber(totalLost, 600);
+  const animatedMonthly = useAnimatedNumber(monthlyLost, 600);
+  const animatedYearly = useAnimatedNumber(yearlyLost, 600);
   const avgLinear = avgToLinear(avgValue);
 
   const pillBase =
@@ -308,7 +294,7 @@ export default function MissedCallCalculator({
             <div className="space-y-1">
               <div className="flex items-baseline justify-between gap-3">
                 <label htmlFor="missed-calls" className={sliderLabel}>
-                  Missed / day
+                  Missed / week
                 </label>
                 <span className={sliderValue}>{missedCalls}</span>
               </div>
@@ -316,7 +302,7 @@ export default function MissedCallCalculator({
                 id="missed-calls"
                 type="range"
                 min={1}
-                max={50}
+                max={25}
                 value={missedCalls}
                 onChange={(e) => setMissedCalls(Number(e.target.value))}
                 className={rangeClass}
@@ -361,44 +347,34 @@ export default function MissedCallCalculator({
             </div>
           </div>
 
-          <div className="flex w-full flex-wrap justify-center gap-1.5 pt-0.5">
-            {PERIODS.map((p) => (
-              <button
-                key={p.id}
-                type="button"
-                onClick={() => setPeriod(p.id)}
-                className={`${pillBase} ${period === p.id ? pillActive : pillInactive}`}
-              >
-                {p.label}
-              </button>
-            ))}
-          </div>
-
           <section className="w-full pt-2 text-center">
             <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-muted-foreground">
-              Estimated revenue opportunity
+              Estimated per month
             </p>
             <p className="missed-calc-result-pulse mt-1.5 text-[3rem] font-display font-extrabold leading-[1.02] tracking-[-0.02em] sm:text-[4.25rem] gradient-text drop-shadow-[0_0_28px_hsl(var(--primary)/0.32)]">
-              {formatMoney(animatedTotal)}
+              {formatMoney(animatedMonthly)}
             </p>
-            <p className="mt-2 max-w-[28ch] text-[13px] font-semibold leading-snug text-foreground/90 mx-auto">
-              About {xCount} potential jobs under these assumptions
+            <p className="mt-3 text-lg font-semibold tabular-nums text-foreground/90">
+              About {formatMoney(animatedYearly)} per year
+            </p>
+            <p className="mt-2 max-w-[32ch] text-[13px] font-semibold leading-snug text-foreground/90 mx-auto">
+              Your numbers, your estimate — about {xCountMonthly} potential jobs per month under these assumptions
             </p>
 
-            <p className="mt-4 text-xs leading-relaxed text-muted-foreground">Illustrative estimate, not measured lost revenue or a guarantee. Presets are examples, not industry benchmarks. Adjust the inputs to your business. Revenue is not profit; some callers may call back or already be customers.</p>
+            <p className="mt-4 text-xs leading-relaxed text-muted-foreground">Illustrative estimate, not measured lost revenue or a guarantee. Adjust the sliders to match your business.</p>
             <div className="mt-5 flex flex-col items-center gap-3">
               <Button
                 asChild
                 size="lg"
                 className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 sm:px-10 min-h-[3.25rem] text-sm sm:text-base font-semibold shadow-[0_0_32px_hsl(var(--primary)/0.22)] touch-manipulation"
               >
-                <Link href="/missed-call-text-back">Explore missed-call text back</Link>
+                <Link href="/contact?offer=missed-call-text-back">Talk to Brendan about recovering these calls</Link>
               </Button>
               <Link
-                href="/services"
+                href="/missed-call-text-back"
                 className={`${BOOK_SETUP_CALL_LINK_CLASSNAME} text-xs sm:text-sm text-center`}
               >
-                Compare lead-capture options
+                How missed-call text back works
               </Link>
             </div>
           </section>
