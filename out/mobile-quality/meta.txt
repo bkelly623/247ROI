@@ -1,2 +1,2 @@
-https://mobile-quality-preview.vercel.app/?v=mq-names&r=1436
-2026-12-18T19:39:16.335Z
+https://mobile-quality-preview.vercel.app/?v=mq-sticky&r=1445
+2026-12-18T19:42:34.680Z
