@@ -6,14 +6,14 @@ import { SITE_URL } from "@/lib/site";
 import { PRIMARY_PHONE_HREF } from "@/app/components/cta";
 
 export const metadata: Metadata = {
-  title: "247ROI | Business Systems, AI Agents & Automation",
+  title: "247ROI | Faster Response & AI for Trades Businesses",
   description:
-    "247ROI helps owners and operators find the bottlenecks worth fixing first, then builds custom automations, dashboards, apps, and AI agents that save time and create ROI.",
+    "Respond to customers faster. Spend less time on repetitive work. Missed-call text back, AI receptionists, and custom AI employees for trades and service businesses.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
-    title: "247ROI | Business Systems, AI Agents & Automation",
+    title: "247ROI | Faster Response & AI for Trades Businesses",
     description:
-      "247ROI helps owners and operators find the bottlenecks worth fixing first, then builds custom automations, dashboards, apps, and AI agents that save time and create ROI.",
+      "Respond to customers faster. Spend less time on repetitive work. Missed-call text back, AI receptionists, and custom AI employees for trades and service businesses.",
     url: SITE_URL,
     siteName: "247ROI",
     locale: "en_US",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "247ROI | Business Systems, AI Agents & Automation",
+    title: "247ROI | Faster Response & AI for Trades Businesses",
     description:
-      "247ROI helps owners and operators find the bottlenecks worth fixing first, then builds custom automations, dashboards, apps, and AI agents that save time and create ROI.",
+      "Respond to customers faster. Spend less time on repetitive work. Missed-call text back, AI receptionists, and custom AI employees for trades and service businesses.",
     images: ["/twitter-image"],
   },
 };
@@ -39,6 +39,28 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const localBusinessJsonLd = {
+    "@context": "https://schema.org",
+    "@type": ["ProfessionalService", "LocalBusiness"],
+    "@id": `${SITE_URL}/#localbusiness`,
+    name: "247ROI LLC",
+    alternateName: "247ROI",
+    url: SITE_URL,
+    image: `${SITE_URL}/site-logo.png`,
+    description:
+      "AI employees, missed-call text back, AI receptionists, and custom automation for trades and service businesses.",
+    telephone: PRIMARY_PHONE_HREF.replace(/^tel:/, ""),
+    email: "brendan@get247roi.com",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Broomall",
+      addressRegion: "PA",
+      addressCountry: "US",
+    },
+    areaServed: "United States",
+    priceRange: "$$",
+  };
+
   const organizationJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -91,6 +113,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}

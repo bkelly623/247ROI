@@ -31,6 +31,7 @@ const INDEXABLE_PATHS = [
   "/consent",
   "/guarantee",
   "/transcripts",
+  "/faq",
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

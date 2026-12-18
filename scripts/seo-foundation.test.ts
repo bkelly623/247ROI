@@ -16,6 +16,7 @@ const CANONICAL_PAGES = [
   ["terms-of-service", "/terms-of-service"],
   ["consent", "/consent"],
   ["guarantee", "/guarantee"],
+  ["faq", "/faq"],
 ];
 
 const EXPECTED_INDEXABLE_PATHS = [
@@ -44,6 +45,7 @@ const EXPECTED_INDEXABLE_PATHS = [
   "/consent",
   "/guarantee",
   "/transcripts",
+  "/faq",
 ];
 
 function read(rel: string) {

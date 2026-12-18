@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AiEmployeesPage from "@/components/AiEmployeesPage";
+import { serviceJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
   title: "Custom AI Employees for Service Businesses | 247ROI",
@@ -14,6 +15,18 @@ export const metadata: Metadata = {
   },
 };
 
+const serviceSchema = serviceJsonLd({
+  name: "Custom AI employees",
+  description:
+    "Custom AI employee software for computer-based workflows: lead response, follow-up, estimating support, inboxes, reporting, and operations.",
+  path: "/ai-employees",
+});
+
 export default function AiEmployeesRoutePage() {
-  return <AiEmployeesPage />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <AiEmployeesPage />
+    </>
+  );
 }

@@ -36,6 +36,7 @@ export const FOOTER_COMPANY = {
 } as const;
 
 export const FOOTER_COMPANY_LINKS = [
+  { label: "FAQ", href: "/faq" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
   { label: "Client login", href: CLIENT_LOGIN_HREF },

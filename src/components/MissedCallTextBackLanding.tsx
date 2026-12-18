@@ -142,6 +142,36 @@ export default function MissedCallTextBackLanding() {
           </div>
         </section>
 
+        <section className="border-t border-zinc-200 bg-white py-14">
+          <div className="container mx-auto max-w-4xl px-5 sm:px-6">
+            <h2 className="font-display text-3xl font-bold">More ways we help trades businesses</h2>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-600">
+              Missed-call text back is one entry point. Explore related services or read the full{" "}
+              <Link href="/faq" className="font-semibold text-orange-800 underline-offset-2 hover:underline">
+                FAQ
+              </Link>
+              .
+            </p>
+            <ul className="mt-6 flex flex-wrap gap-3">
+              {[
+                { href: "/plumbing-ai-receptionist", label: "Plumbing AI receptionist" },
+                { href: "/hvac-ai-receptionist", label: "HVAC AI receptionist" },
+                { href: "/ai-employees", label: "Custom AI employees" },
+                { href: "/services", label: "All services" },
+              ].map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="inline-flex rounded-full border border-zinc-300 px-4 py-2 text-sm font-semibold hover:border-orange-400 hover:text-orange-800"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         <section className="border-t border-zinc-200 bg-orange-50 py-16">
           <div className="container mx-auto max-w-4xl px-5 sm:px-6">
             <h2 className="font-display text-3xl font-bold">FAQ</h2>
