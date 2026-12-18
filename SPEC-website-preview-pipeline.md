@@ -87,6 +87,11 @@ Rules:
 10. **Footer.** Name, town, phone, and one small "Design preview" line. Nothing else about it being a concept.
 11. **Mobile sticky bar.** Call (with the number under the label) + Text. Hidden on desktop.
 
+### Owner-name rule
+- Use the owner's first name only where it adds trust: once in the hero subline, one "Meet <name>" section, and inside review quotes (which already name them).
+- Everywhere else use the business name or "we": section headings, FAQ answers, steps, nav, buttons ("Call now", "Text us"). Target: the first name appears no more than 4 times outside review quotes.
+- Never put the owner's name in the H1 unless the business is named after them.
+
 ### Copy rules
 - Write for someone stressed and in a hurry. Plain, concrete and confident.
 - **No vague or poetic lines.** Never "A tough day. A solid way forward.", "Less uncertainty. More direction." or "A little clarity." Name the service, town, speed, hours and price honesty.
