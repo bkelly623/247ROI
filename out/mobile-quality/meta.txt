@@ -1,2 +1,2 @@
-https://mobile-quality-preview.vercel.app/?v=mq-sliding-2&r=1443
-2026-11-17T19:45:05.691Z
+https://mobile-quality-preview.vercel.app/?v=mq-sliding-2&r=1218
+2026-12-18T17:34:16.508Z
