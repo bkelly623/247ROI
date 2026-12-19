@@ -4,6 +4,7 @@ import { PRIMARY_PHONE_DISPLAY, PRIMARY_PHONE_HREF } from "@/app/components/cta"
 import {
   FOOTER_COMPANY,
   FOOTER_COMPANY_LINKS,
+  SERVICE_GROUP_AI_EMPLOYEES,
   SERVICE_GROUP_INQUIRIES,
   SERVICE_GROUP_OPERATIONS,
 } from "@/lib/siteNavigation";
@@ -13,7 +14,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-zinc-800 bg-zinc-950 py-12 text-zinc-300">
       <div className="container mx-auto px-5 sm:px-6">
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
           <div>
             <Link href="/" className="inline-flex rounded-lg bg-black px-2 py-1.5">
               <Image
@@ -45,7 +46,7 @@ export default function Footer() {
               <p className="text-zinc-400">{FOOTER_COMPANY.area}</p>
             </div>
           </div>
-          {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS].map((group) => (
+          {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS, SERVICE_GROUP_AI_EMPLOYEES].map((group) => (
             <div key={group.title}>
               <h2 className="font-semibold text-white text-sm leading-snug">{group.title}</h2>
               <ul className="mt-3 space-y-1">

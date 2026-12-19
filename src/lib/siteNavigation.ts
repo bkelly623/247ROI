@@ -20,6 +20,17 @@ export const SERVICE_GROUP_OPERATIONS = {
   ],
 } as const;
 
+/** Focus target landing pages — custom AI employees for trades/service businesses. */
+export const SERVICE_GROUP_AI_EMPLOYEES = {
+  title: "AI employees",
+  links: [
+    { label: "Custom AI employee (hub)", href: "/custom-ai-employee" },
+    { label: "AI office manager for contractors", href: "/ai-office-manager-for-contractors" },
+    { label: "AI quote follow-up for contractors", href: "/ai-quote-follow-up" },
+    { label: "All AI employee roles", href: "/ai-employees" },
+  ],
+} as const;
+
 export const PRIMARY_NAV_LINKS = [
   { name: "Missed-call text back", href: "/missed-call-text-back" },
   { name: "AI receptionist", href: "/ai-employees/ai-receptionist" },

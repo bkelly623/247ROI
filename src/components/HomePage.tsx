@@ -5,7 +5,11 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import LeadJourneyExample from "@/components/LeadJourneyExample";
 import { PRIMARY_PHONE_DISPLAY, PRIMARY_PHONE_HREF } from "@/app/components/cta";
-import { SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS } from "@/lib/siteNavigation";
+import {
+  SERVICE_GROUP_AI_EMPLOYEES,
+  SERVICE_GROUP_INQUIRIES,
+  SERVICE_GROUP_OPERATIONS,
+} from "@/lib/siteNavigation";
 
 const button =
   "inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-orange-700 px-6 py-3 font-semibold text-white hover:bg-orange-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700";
@@ -87,8 +91,8 @@ export default function HomePage() {
             <p className="mt-4 max-w-2xl leading-relaxed text-zinc-600">
               Pick the group that matches your pain today. Every link goes to a real page—not a broken demo.
             </p>
-            <div className="mt-10 grid gap-8 lg:grid-cols-2">
-              {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS].map((group) => (
+            <div className="mt-10 grid gap-8 lg:grid-cols-3">
+              {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS, SERVICE_GROUP_AI_EMPLOYEES].map((group) => (
                 <div key={group.title} className="rounded-3xl border border-zinc-200 bg-white p-6 sm:p-8">
                   <h3 className="font-display text-xl font-bold text-zinc-900">{group.title}</h3>
                   <ul className="mt-6 space-y-4">

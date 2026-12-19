@@ -714,6 +714,8 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     ],
     relatedPageSlugs: [
       "ai-employees-for-small-business",
+      "ai-office-manager-for-contractors",
+      "ai-quote-follow-up",
       "ai-agents-for-business",
       "ai-employees-for-service-businesses",
       "workflow-automation-consultant",
@@ -752,6 +754,128 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
         question: "Will the AI quote jobs or message customers without us?",
         answer:
           "No. 247ROI designs approval steps so your team reviews pricing, customer commitments, sensitive messages, and exceptions before anything final goes out.",
+      },
+    ],
+  },
+  {
+    slug: "ai-office-manager-for-contractors",
+    title: "AI Office Manager for Contractors | 247ROI",
+    description:
+      "Custom AI employee software for contractors: lead response, follow-up, estimating support, and ops—with guardrails and human-in-the-loop.",
+    eyebrow: "AI office manager for contractors",
+    headline: "AI office manager for contractors.",
+    subheadline:
+      "247ROI builds custom AI employee software for trades and service contractors—lead response, follow-up, estimating support, inbox triage, CRM updates, and daily ops handoffs on your tools and rules, with guardrails, audit trails, and human-in-the-loop approval where it matters.",
+    primaryKeyword: "AI office manager for contractors",
+    relatedKeywords: [
+      "contractor office automation",
+      "AI back office for contractors",
+      "custom AI employee for contractors",
+      "AI operations for trades",
+      "human in the loop AI contractor",
+    ],
+    relatedPageSlugs: [
+      "custom-ai-employee",
+      "ai-quote-follow-up",
+      "ai-employees-for-small-business",
+      "ai-employees-for-service-businesses",
+      "workflow-automation-consultant",
+    ],
+    relatedOfferSlugs: ["ai-operations-coordinator", "ai-follow-up-agent", "ai-estimator"],
+    buyerProblems: [
+      "Leads come in while nobody is at a desk.",
+      "Estimates and job details sit in texts, email, photos, and spreadsheets.",
+      "Follow-up slips because the day job wins.",
+      "CRM, calendar, and notes never quite match what actually happened on the job.",
+    ],
+    systemBuilds: [
+      "Lead response: intake from forms and messages, urgency routing, summaries for your team",
+      "Follow-up: new leads, stale estimates, reminders, reactivation queues",
+      "Estimating support: job detail gathering, photo and note organization, quote-ready packets for human review",
+      "Ops and handoffs: inbox triage, CRM update prep, daily operating queue, status summaries for the owner",
+      "Custom build around your inputs, rules, outputs, and workflow proof—not a one-size boxed login",
+      "Guardrails and human-in-the-loop steps for pricing, sensitive replies, exceptions, and final send",
+    ],
+    exampleWorkflows: [
+      "Example workflow: contractor field photos and a messy email thread on the left; a clean daily queue on the right with lead intake, follow-up tasks, and an estimate prep packet waiting for owner approval (illustrative).",
+      "Example workflow: web form and inbox feed a custom AI office manager flow (triage, follow-up, estimate prep), then a human approval gate, then an updated CRM row and calendar block (illustrative).",
+    ],
+    faqs: [
+      {
+        question: "What is an AI office manager for contractors?",
+        answer:
+          "It is custom AI employee software that runs defined back-office workflows for your contracting or service business—lead response, follow-up, estimating support, and ops handoffs—inside your tools, with guardrails and human approval where judgment matters.",
+      },
+      {
+        question: "Is this the same as hiring a virtual assistant or buying ChatGPT?",
+        answer:
+          "No. A VA helps when you delegate tasks manually. Generic AI tools draft text but do not own a connected workflow. 247ROI builds a managed system with inputs, rules, outputs, and human-in-the-loop control tied to your business.",
+      },
+      {
+        question: "Does the AI send prices or promise job dates without us?",
+        answer:
+          "No. 247ROI designs approval steps so your team reviews pricing, customer commitments, sensitive messages, and exceptions before anything final goes out.",
+      },
+    ],
+  },
+  {
+    slug: "ai-quote-follow-up",
+    title: "AI Quote Follow-Up for Contractors | 247ROI",
+    description:
+      "Custom AI employee software for contractor quote follow-up—plus lead response, estimating support, and ops—with guardrails and human-in-the-loop.",
+    eyebrow: "AI quote follow-up for contractors",
+    headline: "AI quote follow-up for contractors.",
+    subheadline:
+      "247ROI builds custom AI employee software that keeps estimates from going cold—stale quote queues, context-ready follow-up drafts, routing, and CRM handoffs on your tools and rules, with guardrails, audit trails, and human-in-the-loop approval before anything customer-facing goes out.",
+    primaryKeyword: "AI quote follow-up for contractors",
+    relatedKeywords: [
+      "estimate follow up automation",
+      "contractor quote follow up",
+      "AI follow up for estimates",
+      "custom AI employee follow up",
+      "stale estimate workflow",
+    ],
+    relatedPageSlugs: [
+      "custom-ai-employee",
+      "ai-office-manager-for-contractors",
+      "ai-employees-for-small-business",
+      "ai-employees-for-service-businesses",
+      "ai-lead-response-system",
+    ],
+    relatedOfferSlugs: ["ai-follow-up-agent", "ai-estimator", "ai-operations-coordinator"],
+    buyerProblems: [
+      "You spend time on a detailed estimate, then the customer ghosts or shops other quotes.",
+      "You mean to follow up on Tuesday; Tuesday becomes never because a job blew up.",
+      "Half-sent proposals sit in email drafts, texts, or your CRM with no clear next step.",
+      "New leads get attention while old quotes—the ones closest to money—get buried.",
+    ],
+    systemBuilds: [
+      "Stale estimate queues: flags quotes past your follow-up window, grouped by job type and size",
+      "Context-ready outreach: drafts follow-ups that reference scope, photos, or notes—not generic check-ins",
+      "Routing and handoffs: sends hot replies to the estimator or owner; parks tire-kickers per your rules",
+      "CRM and ops sync: prep for status updates, next-touch dates, and daily follow-up lists",
+      "Connected to lead response, estimating support, and daily ops where those workflows share tools",
+      "Human-in-the-loop approval before customer-facing messages, pricing, or commitments",
+    ],
+    exampleWorkflows: [
+      "Example workflow: contractor dashboard with a stale quotes column—estimates labeled 3, 7, and 14 days old; each row shows draft follow-up text and an Approve before send button; crew on a job site in the background (illustrative).",
+      "Example workflow: estimate sent from email or CRM through an AI quote follow-up flow (queue, draft, schedule), human approval gate, then customer message and updated CRM next-touch date (illustrative).",
+    ],
+    faqs: [
+      {
+        question: "What is AI quote follow-up for contractors?",
+        answer:
+          "It is custom AI employee software that runs defined follow-up workflows after you send estimates—inside your tools, with guardrails and human approval before customer-facing messages, pricing, or commitments go out.",
+      },
+      {
+        question: "Will it nag every lead or sound like a robot?",
+        answer:
+          "No. 247ROI builds around your rules: which quotes get touched, tone, timing, and what must stop for a person. Drafts are meant to be reviewed, not blasted on autopilot.",
+      },
+      {
+        question: "Is this separate from lead response and estimating support?",
+        answer:
+          "Often it connects to them. The same custom AI employee approach covers lead response, follow-up, estimating support, and ops on the computer—scoped as one or more workflows, not disconnected apps.",
       },
     ],
   },

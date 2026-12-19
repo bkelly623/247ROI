@@ -10,6 +10,7 @@ import { PRIMARY_PHONE_DISPLAY, PRIMARY_PHONE_HREF } from "@/app/components/cta"
 import {
   CLIENT_LOGIN_HREF,
   PRIMARY_NAV_LINKS,
+  SERVICE_GROUP_AI_EMPLOYEES,
   SERVICE_GROUP_INQUIRIES,
   SERVICE_GROUP_OPERATIONS,
 } from "@/lib/siteNavigation";
@@ -78,8 +79,8 @@ export default function Navbar() {
                       exit={{ opacity: 0, y: 8 }}
                       className="absolute right-0 top-full z-20 mt-2 w-[min(520px,calc(100vw-2rem))] rounded-2xl border border-white/10 bg-zinc-950 p-5 shadow-xl"
                     >
-                      <div className="grid gap-6 sm:grid-cols-2">
-                        {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS].map((group) => (
+                      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                        {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS, SERVICE_GROUP_AI_EMPLOYEES].map((group) => (
                           <div key={group.title}>
                             <p className="text-xs font-bold uppercase tracking-wider text-orange-400">{group.title}</p>
                             <ul className="mt-3 space-y-1">
