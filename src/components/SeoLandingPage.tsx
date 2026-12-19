@@ -103,6 +103,32 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
           </div>
         </section>
 
+        {(page.exampleWorkflows?.length ?? 0) > 0 ? (
+          <section className="border-b border-border/40 py-20 md:py-24">
+            <div className="container mx-auto px-6">
+              <div className="mx-auto mb-12 max-w-3xl text-center">
+                <span className="text-sm font-semibold uppercase tracking-wider text-primary">Example workflows</span>
+                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Illustrative flows — not a client guarantee.</h2>
+                <p className="mt-4 text-muted-foreground">
+                  Each box describes a workflow pattern 247ROI can scope and build. Final design depends on your tools,
+                  approvals, and proof metrics.
+                </p>
+              </div>
+              <div className="mx-auto grid max-w-5xl gap-4 md:grid-cols-2">
+                {page.exampleWorkflows!.map((workflow) => (
+                  <div
+                    key={workflow}
+                    className="rounded-3xl border border-dashed border-primary/35 bg-primary/5 p-6"
+                  >
+                    <p className="text-xs font-bold uppercase tracking-widest text-primary">Example workflow</p>
+                    <p className="mt-3 text-sm leading-relaxed text-foreground/90">{workflow}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
+
         <section className="border-b border-border/40 py-20 md:py-24">
           <div className="container mx-auto px-6">
             <div className="mx-auto mb-12 max-w-3xl text-center">
@@ -185,9 +211,14 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
                 Bring the computer work people are still doing by hand. 247ROI will identify what can be automated,
                 what should stay human, and what is worth building first.
               </p>
-              <Button asChild size="lg" className="mt-8 rounded-full bg-orange-700 px-8 font-semibold text-primary-foreground hover:bg-orange-800">
-                <Link href="/contact">Discuss your project</Link>
-              </Button>
+              <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+                <Button asChild size="lg" className="rounded-full bg-orange-700 px-8 font-semibold text-primary-foreground hover:bg-orange-800">
+                  <Link href="/contact">Talk to Brendan</Link>
+                </Button>
+                <a href="tel:+16103003001" className="text-sm font-semibold text-muted-foreground hover:text-foreground">
+                  (610) 300-3001
+                </a>
+              </div>
             </div>
           </div>
         </section>

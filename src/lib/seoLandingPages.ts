@@ -14,6 +14,8 @@ export type SeoLandingPage = {
   faqs: { question: string; answer: string }[];
   relatedPageSlugs?: string[];
   relatedOfferSlugs?: string[];
+  /** Draft [VISUAL: …] placeholders — rendered as labeled example workflow boxes, not images. */
+  exampleWorkflows?: string[];
 };
 
 export const SEO_LANDING_PAGES: SeoLandingPage[] = [
@@ -220,6 +222,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     ],
     relatedPageSlugs: [
       "ai-agents-for-business",
+      "custom-ai-employee",
       "workflow-automation-consultant",
       "business-process-automation-consultant",
       "ai-employees-for-service-businesses",
@@ -285,7 +288,12 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "AI estimator for contractors",
       "contractor workflow automation",
     ],
-    relatedPageSlugs: ["ai-employees-for-small-business", "ai-lead-response-system", "workflow-automation-consultant"],
+    relatedPageSlugs: [
+      "ai-employees-for-small-business",
+      "custom-ai-employee",
+      "ai-lead-response-system",
+      "workflow-automation-consultant",
+    ],
     relatedOfferSlugs: ["ai-receptionist", "ai-follow-up-agent", "ai-estimator", "ai-operations-coordinator"],
     buyerProblems: [
       "Calls and form leads arrive while the team is on jobs.",
@@ -335,6 +343,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "AI workflow agents",
       "managed AI agents for business",
     ],
+    relatedPageSlugs: ["ai-employees-for-small-business", "custom-ai-employee", "workflow-automation-consultant"],
     buyerProblems: [
       "The team needs research, summaries, drafts, reports, or CRM updates prepared before a human can act.",
       "Important details sit across inboxes, documents, spreadsheets, portals, notes, and software tools.",
@@ -682,6 +691,67 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
         question: "What should a business fix first for AI visibility?",
         answer:
           "Start with clear service pages, consistent business entity information, crawlable answers to buyer questions, relevant schema, internal links, accurate profiles, and citations from sources that search and AI systems can verify.",
+      },
+    ],
+  },
+  {
+    slug: "custom-ai-employee",
+    title: "Custom AI Employee for Small Business | 247ROI",
+    description:
+      "Custom AI employee software for trades and service small businesses—lead response, follow-up, estimating support, ops—with guardrails and human-in-the-loop.",
+    eyebrow: "Custom AI employee for small business",
+    headline: "Custom AI employee for small business.",
+    subheadline:
+      "247ROI builds custom AI employee software for trades and service contractors—not generic widgets. Defined roles for lead response, follow-up, estimating support, and ops handoffs on your tools and rules, with guardrails, audit trails, and human-in-the-loop approval where it matters.",
+    primaryKeyword: "custom AI employee for small business",
+    relatedKeywords: [
+      "custom AI employee software",
+      "custom AI employees for contractors",
+      "managed AI employee",
+      "AI employee for trades",
+      "human in the loop AI employee",
+      "custom AI workflow for small business",
+    ],
+    relatedPageSlugs: [
+      "ai-employees-for-small-business",
+      "ai-agents-for-business",
+      "ai-employees-for-service-businesses",
+      "workflow-automation-consultant",
+    ],
+    relatedOfferSlugs: ["ai-operations-coordinator", "ai-follow-up-agent", "ai-estimator"],
+    buyerProblems: [
+      "Leads hit email, text, and web forms while you are on a job site—not at a desk.",
+      "Quotes and job details spread across photos, threads, and sticky notes.",
+      "Follow-up dies because today’s emergency wins.",
+      "CRM, calendar, and what actually happened on the job rarely line up—the same computer steps repeat with no clear owner.",
+    ],
+    systemBuilds: [
+      "Lead response: intake from forms and messages, urgency routing, summaries for your team",
+      "Follow-up: new leads, stale estimates, reminders, reactivation queues",
+      "Estimating support: job detail gathering, photo and note organization, quote-ready packets for human review",
+      "Ops and handoffs: inbox triage, CRM update prep, daily operating queue, status summaries for the owner",
+      "Custom build around your inputs, rules, outputs, and workflow proof—not a one-size boxed login",
+      "Guardrails and human-in-the-loop steps for pricing, sensitive replies, exceptions, and final send",
+    ],
+    exampleWorkflows: [
+      "Owner in work truck glances at phone showing a clean daily queue—new lead summary, follow-up due on old estimate, estimate prep packet flagged ready for review—while field job photos sit organized in the background panel.",
+      "Web form and inbox feed a custom AI employee workflow (triage, follow-up, estimate prep), then a human approval gate, then an updated CRM row and calendar block with checkmarks.",
+    ],
+    faqs: [
+      {
+        question: "What is a custom AI employee for small business?",
+        answer:
+          "It is custom AI employee software that runs defined computer-based workflows for your trades or service company—lead response, follow-up, estimating support, and ops—inside your tools, with guardrails and human approval where judgment matters.",
+      },
+      {
+        question: "Is this just ChatGPT or another app subscription?",
+        answer:
+          "No. Generic AI tools draft text but do not own a connected workflow. 247ROI builds a managed system with inputs, rules, outputs, and human-in-the-loop control tied to how your small business actually operates.",
+      },
+      {
+        question: "Will the AI quote jobs or message customers without us?",
+        answer:
+          "No. 247ROI designs approval steps so your team reviews pricing, customer commitments, sensitive messages, and exceptions before anything final goes out.",
       },
     ],
   },
