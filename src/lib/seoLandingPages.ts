@@ -721,8 +721,8 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "ai-office-manager-for-contractors",
       "ai-quote-follow-up",
       "construction-bid-automation",
-      "ai-agents-for-business",
-      "ai-employees-for-service-businesses",
+      "ai-consultant-philadelphia",
+      "robotics-integration-for-small-business",
       "workflow-automation-consultant",
     ],
     relatedOfferSlugs: ["ai-operations-coordinator", "ai-follow-up-agent", "ai-estimator"],
@@ -1113,6 +1113,138 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
         question: "Can AI be part of an internal business tool?",
         answer:
           "Yes. AI can prepare summaries, drafts, classifications, research, reports, and recommendations inside an internal tool while humans keep approval over sensitive decisions.",
+      },
+    ],
+  },
+  {
+    slug: "robotics-integration-for-small-business",
+    title: "Robotics Integration for Small Business | 247ROI",
+    description:
+      "Honest robotics integration planning for small business: custom AI employees today, physical automation we're building toward—guardrails and human-in-the-loop.",
+    eyebrow: "Robotics integration (long game)",
+    headline: "Robotics integration for small business — without pretending we've already installed your line.",
+    subheadline:
+      "247ROI builds custom AI employee software for trades and service businesses now—lead response, follow-up, estimating, and ops—while we build toward supervised robotics and physical automation when your workflows are ready. No invented robotics case studies.",
+    primaryKeyword: "robotics integration for small business",
+    relatedKeywords: [
+      "cobot integration small business",
+      "warehouse automation SMB",
+      "construction robotics planning",
+      "physical automation roadmap",
+      "AI plus robotics small manufacturer",
+    ],
+    relatedPageSlugs: [
+      "custom-ai-employee",
+      "construction-bid-automation",
+      "ai-office-manager-for-contractors",
+      "workflow-automation-consultant",
+      "internal-tools-for-small-business",
+    ],
+    relatedOfferSlugs: ["ai-operations-coordinator", "ai-estimator"],
+    buyerProblems: [
+      "Vendors pitch robots before intake, scheduling, and inventory data are trustworthy.",
+      "Shop and office systems do not talk — adding hardware would amplify chaos.",
+      "Owners want a honest path toward automation, not a forklift-full of hype.",
+      "Computer workflows still eat labor hours that robotics will never touch if left messy.",
+    ],
+    systemBuilds: [
+      "Workflow map across office software and shop-floor handoffs with human approval gates",
+      "Custom AI employee builds for intake, follow-up, estimating support, and ops (shipped today)",
+      "Integration plan toward cobots, drones, or line equipment when metrics justify capital",
+      "Guardrails, audit trails, and human-in-the-loop control before any physical action",
+      "Phased ROI proof on software automation before hardware bets",
+      "Talk to Brendan to score what to automate first — software, integrations, or future robotics",
+    ],
+    exampleWorkflows: [
+      "Illustrative future-state: office AI employee queue prepares an approved work order a human releases to a labeled cobot station (not a claim of installed hardware).",
+    ],
+    roiPoints: [
+      "Lower risk than buying cells or drones before computer workflows are stable and measured.",
+      "Labor returned on estimating, intake, and follow-up while robotics plans mature.",
+      "Cleaner handoffs when software agents own computer steps with human release points.",
+      "Honest sequencing: prove AI employee ROI, then add physical automation where numbers support it.",
+    ],
+    faqs: [
+      {
+        question: "Does 247ROI install robots today?",
+        answer:
+          "We are building toward robotics integration. Today we deliver custom AI employee software with guardrails and human-in-the-loop. Physical automation follows workflow proof — we do not claim integrator projects we have not completed.",
+      },
+      {
+        question: "Who is robotics integration for small business?",
+        answer:
+          "Small manufacturers, distributors, contractors, and service operators who want a phased path from software automation toward supervised physical automation — without fake case studies.",
+      },
+      {
+        question: "How is this different from buying a cobot off the shelf?",
+        answer:
+          "Hardware without workflow design usually stalls. We start with mapped computer work, AI employees on your tools, and clear human approvals — then connect to robotics when the process is ready.",
+      },
+    ],
+  },
+  {
+    slug: "ai-consultant-philadelphia",
+    title: "AI Consultant Philadelphia | 247ROI",
+    description:
+      "AI consultant serving Philadelphia, Delaware County, Chester County & the Main Line. Custom AI employees for trades—guardrails, human-in-the-loop. Talk to Brendan.",
+    eyebrow: "AI consultant Philadelphia",
+    headline: "AI consultant in Philadelphia for trades and service businesses.",
+    subheadline:
+      "247ROI builds custom AI employee software for greater Philadelphia, Delaware County, Chester County, and the Main Line—lead response, quote follow-up, estimating support, bid intake, and ops on your tools, with guardrails and human-in-the-loop approval.",
+    primaryKeyword: "AI consultant Philadelphia",
+    relatedKeywords: [
+      "AI automation company Philadelphia",
+      "AI estimating Philadelphia",
+      "custom AI employee Philadelphia",
+      "AI consultant Delaware County",
+      "automation consultant Main Line",
+    ],
+    relatedPageSlugs: [
+      "custom-ai-employee",
+      "ai-office-manager-for-contractors",
+      "construction-bid-automation",
+      "ai-automation-consultant-small-business",
+      "robotics-integration-for-small-business",
+    ],
+    relatedOfferSlugs: ["ai-operations-coordinator", "ai-follow-up-agent", "ai-estimator"],
+    buyerProblems: [
+      "National AI vendors do not understand contractor schedules, field chaos, or estimating reality.",
+      "You need someone local enough to meet when it helps, but focused on build delivery—not slides.",
+      "Generic ChatGPT seats do not connect to your CRM, inbox, estimating tools, or approval rules.",
+      "You want honest scope: what ships in ~90 days, what stays human, and what proof looks like.",
+    ],
+    systemBuilds: [
+      "Discovery on your highest-friction computer workflows in trades or service ops",
+      "Custom AI employee builds: intake, follow-up, estimating support, bid automation, inbox triage",
+      "Integrations with the tools you already use where practical",
+      "Guardrails and human-in-the-loop steps for pricing, customer messages, and exceptions",
+      "Working cadence with Brendan — Philadelphia metro on-site when useful, remote build sessions otherwise",
+      "Clear CTA to /contact or (610) 300-3001 — no invented client logos or guarantees",
+    ],
+    exampleWorkflows: [
+      "Illustrative: Philly-area contractor web lead through AI intake, human approval, CRM update, and scheduled follow-up text draft (labeled example workflow).",
+    ],
+    roiPoints: [
+      "More jobs won from faster lead response and quote follow-up while crews stay on site.",
+      "Estimator and office hours back from inbox triage, bid intake prep, and CRM housekeeping.",
+      "Local accountability with the same honest facts as our national AI employee pages.",
+      "Scoped ~90-day builds with human approval gates — expand or stop based on workflow proof.",
+    ],
+    faqs: [
+      {
+        question: "What areas do you serve as an AI consultant?",
+        answer:
+          "Greater Philadelphia, Delaware County, Chester County, and the Main Line are our core service area. We also work with qualified trades and service teams remotely.",
+      },
+      {
+        question: "Is 247ROI a productized AI SaaS?",
+        answer:
+          "No. We build custom AI employee software around your workflows, tools, and approval rules — not a generic login sold by seat count.",
+      },
+      {
+        question: "How do we start?",
+        answer:
+          "Talk to Brendan at /contact or (610) 300-3001. We map bottlenecks, pick the first workflow worth automating, and scope a build with guardrails and human-in-the-loop control.",
       },
     ],
   },
