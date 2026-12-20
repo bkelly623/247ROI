@@ -104,6 +104,28 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
           </div>
         </section>
 
+        {(page.roiPoints?.length ?? 0) > 0 ? (
+          <section className="border-b border-border/40 py-20 md:py-24">
+            <div className="container mx-auto px-6">
+              <div className="mx-auto mb-10 max-w-3xl text-center">
+                <span className="text-sm font-semibold uppercase tracking-wider text-primary">What&apos;s the ROI?</span>
+                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">What you get back before the hype fades.</h2>
+                <p className="mt-4 text-muted-foreground">
+                  ROI is measured in captured leads, revived quotes, hours back on the tools, faster bid cycles, and fewer
+                  dropped handoffs—not vanity metrics. We define success on the workflow with you.
+                </p>
+              </div>
+              <ul className="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
+                {page.roiPoints!.map((point) => (
+                  <li key={point} className="rounded-2xl border border-primary/20 bg-primary/5 p-5 text-sm leading-relaxed text-foreground/90">
+                    {point}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ) : null}
+
         {(page.proofCaptures?.length ?? 0) > 0 ? (
           <section className="border-b border-border/40 py-20 md:py-24">
             <div className="container mx-auto px-6">

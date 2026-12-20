@@ -18,6 +18,8 @@ export type SeoLandingPage = {
   exampleWorkflows?: string[];
   /** Real captures of our AI employees / internal tools (honest captions). */
   proofCaptures?: { src: string; alt: string; caption: string }[];
+  /** Buyer ROI framing — answers “What’s the ROI?” directly (Search Console learnings). */
+  roiPoints?: string[];
 };
 
 export const SEO_LANDING_PAGES: SeoLandingPage[] = [
@@ -718,6 +720,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "ai-employees-for-small-business",
       "ai-office-manager-for-contractors",
       "ai-quote-follow-up",
+      "construction-bid-automation",
       "ai-agents-for-business",
       "ai-employees-for-service-businesses",
       "workflow-automation-consultant",
@@ -746,6 +749,12 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     ],
     exampleWorkflows: [
       "Web form and inbox feed a custom AI employee workflow (triage, follow-up, estimate prep), then a human approval gate, then an updated CRM row and calendar block with checkmarks.",
+    ],
+    roiPoints: [
+      "Recovered revenue from faster lead response and quote follow-up — often the first measurable win on a lean team.",
+      "Owner and estimator hours returned from inbox triage, CRM prep, and repetitive computer steps your crew was doing after hours.",
+      "Fewer dropped handoffs when lead response, follow-up, and estimating support share one managed workflow with clear approvals.",
+      "A scoped first build (~90 days) with guardrails and human-in-the-loop — you decide expand, tune, or stop based on workflow proof, not hype.",
     ],
     faqs: [
       {
@@ -785,6 +794,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     relatedPageSlugs: [
       "custom-ai-employee",
       "ai-quote-follow-up",
+      "construction-bid-automation",
       "ai-employees-for-small-business",
       "ai-employees-for-service-businesses",
       "workflow-automation-consultant",
@@ -813,6 +823,12 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     ],
     exampleWorkflows: [
       "Example workflow: web form and inbox feed a custom AI office manager flow (triage, follow-up, estimate prep), then a human approval gate, then an updated CRM row and calendar block (illustrative).",
+    ],
+    roiPoints: [
+      "More jobs won from consistent lead response and follow-up while estimators stay on site instead of drowning in inbox triage.",
+      "Labor saved on daily queue prep, CRM updates, and status summaries — work that used to pile up on the owner after dinner.",
+      "Estimate throughput improves when job details, photos, and notes arrive organized for human review instead of scattered across threads.",
+      "Controlled rollout: drafts and handoffs stop at human approval for pricing, promises, and customer-facing messages.",
     ],
     faqs: [
       {
@@ -852,6 +868,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     relatedPageSlugs: [
       "custom-ai-employee",
       "ai-office-manager-for-contractors",
+      "construction-bid-automation",
       "ai-employees-for-small-business",
       "ai-employees-for-service-businesses",
       "ai-lead-response-system",
@@ -881,6 +898,12 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     exampleWorkflows: [
       "Example workflow: estimate sent from email or CRM through an AI quote follow-up flow (queue, draft, schedule), human approval gate, then customer message and updated CRM next-touch date (illustrative).",
     ],
+    roiPoints: [
+      "Closed jobs from estimates that would have gone cold — follow-up is often the highest-ROI workflow on a busy estimating team.",
+      "Estimator time protected: context-ready drafts instead of re-reading old threads before every touch.",
+      "Pipeline clarity when stale quotes surface in a daily queue with next-touch dates synced toward your CRM.",
+      "No blast-and-pray automation — human approval before anything customer-facing or price-related goes out.",
+    ],
     faqs: [
       {
         question: "What is AI quote follow-up for contractors?",
@@ -896,6 +919,81 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
         question: "Is this separate from lead response and estimating support?",
         answer:
           "Often it connects to them. The same custom AI employee approach covers lead response, follow-up, estimating support, and ops on the computer—scoped as one or more workflows, not disconnected apps.",
+      },
+    ],
+  },
+  {
+    slug: "construction-bid-automation",
+    title: "Construction Bid Automation | 247ROI",
+    description:
+      "AI estimating and construction bid automation for commercial contractors—bid invite intake, takeoff assistance, bid leveling, and follow-up—with guardrails and human-in-the-loop.",
+    eyebrow: "Construction bid automation",
+    headline: "Construction bid automation for commercial contractors.",
+    subheadline:
+      "247ROI builds custom AI employee software for commercial and trades estimating teams—bid invite intake, takeoff assistance, bid leveling prep, and post-bid follow-up on your tools and rules, with guardrails, audit trails, and human-in-the-loop approval before numbers or commitments go out.",
+    primaryKeyword: "construction bid automation",
+    relatedKeywords: [
+      "bid automation",
+      "bid leveling automation",
+      "AI estimating for contractors",
+      "commercial bid management automation",
+      "construction estimating assistant",
+      "automated bid follow up",
+    ],
+    relatedPageSlugs: [
+      "custom-ai-employee",
+      "ai-quote-follow-up",
+      "ai-office-manager-for-contractors",
+      "ai-employees-for-service-businesses",
+      "ai-lead-response-system",
+    ],
+    relatedOfferSlugs: ["ai-estimator", "ai-follow-up-agent", "ai-operations-coordinator"],
+    buyerProblems: [
+      "Bid invites land in email and portals while estimators are on other jobs — deadlines get missed before work starts.",
+      "Takeoff notes, addenda, and subs’ numbers sit in folders and threads with no single leveling view.",
+      "Bid follow-up after submit is inconsistent; owners find out they lost when it is too late to learn why.",
+      "The same copy-paste steps repeat for every pursuit — intake, scope check, folder setup, leveling sheet prep.",
+    ],
+    systemBuilds: [
+      "Bid invite intake: capture deadlines, GC contacts, addenda flags, and pursuit routing from email and portals",
+      "Takeoff assistance: organize plans, specs, and notes into estimate-ready packets for human review",
+      "Bid leveling prep: normalize subs’ quotes into a review queue with variance flags — humans decide awards",
+      "Post-bid follow-up: pursuit status, GC touchpoints, and re-bid reminders tied to your pipeline rules",
+      "Connected to quote follow-up, lead response, and ops handoffs where those workflows share tools",
+      "Human-in-the-loop approval before customer pricing, commitments, or outbound bid messages",
+    ],
+    proofCaptures: [
+      {
+        src: "/seo-proof/nova-seo-dashboard.webp",
+        alt: "Nova SEO focus dashboard showing construction bid automation as an active keyword",
+        caption: "Our SEO employee's live dashboard — construction bid automation on the focus sprint roster.",
+      },
+    ],
+    exampleWorkflows: [
+      "Example workflow: bid invite email → AI intake (deadline, docs, routing) → takeoff packet draft → estimator review → leveling sheet prep → human approval → CRM pursuit row (illustrative).",
+      "Example workflow: post-bid submit → follow-up queue with GC context → draft check-in → human approval → sent message and updated pursuit status (illustrative).",
+    ],
+    roiPoints: [
+      "More pursuits submitted on time — fewer blown deadlines from invites that sat unread in a shared inbox.",
+      "Estimator capacity unlocked when intake, folder setup, and packet prep stop eating the first hour of every bid.",
+      "Better bid decisions when leveling prep surfaces outliers early — humans still award subs and set price.",
+      "Pipeline revenue protected with structured post-bid follow-up instead of guessing which pursuits went quiet.",
+    ],
+    faqs: [
+      {
+        question: "What is construction bid automation?",
+        answer:
+          "It is custom AI employee software that runs defined estimating and pursuit workflows—bid invite intake, takeoff assistance, leveling prep, and follow-up—inside your tools, with guardrails and human approval before pricing or commitments go out.",
+      },
+      {
+        question: "Does this replace our estimators or auto-submit bids?",
+        answer:
+          "No. 247ROI automates repeatable computer work and prepares review-ready packets. Your team still judges scope, numbers, subs, and final bid decisions.",
+      },
+      {
+        question: "How is this different from generic takeoff software?",
+        answer:
+          "Boxed takeoff tools focus on quantity extraction. 247ROI connects pursuit intake, handoffs, leveling prep, CRM updates, and follow-up across the way your commercial team already works—scoped as managed workflows, not another disconnected login.",
       },
     ],
   },

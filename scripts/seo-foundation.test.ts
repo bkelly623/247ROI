@@ -131,7 +131,7 @@ function main() {
 
   assert.equal(expectedPaths.length, new Set(expectedPaths).size, "expected sitemap path set must be unique");
   assert.equal(aiEmployeeRoutes(read("src/lib/aiEmployees.ts")).length, 7);
-  assert.equal(seoLandingPaths(read("src/lib/seoLandingPages.ts")).length, 17);
+  assert.equal(seoLandingPaths(read("src/lib/seoLandingPages.ts")).length, 18);
   assert.equal(articlePaths(read("src/lib/articles.ts")).length, 5);
   assert.equal(transcriptPaths().length, 2);
   assert.ok(expectedPaths.includes("/guarantee"));
