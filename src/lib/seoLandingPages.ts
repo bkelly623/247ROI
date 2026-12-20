@@ -16,6 +16,8 @@ export type SeoLandingPage = {
   relatedOfferSlugs?: string[];
   /** Draft [VISUAL: …] placeholders — rendered as labeled example workflow boxes, not images. */
   exampleWorkflows?: string[];
+  /** Real captures of our AI employees / internal tools (honest captions). */
+  proofCaptures?: { src: string; alt: string; caption: string }[];
 };
 
 export const SEO_LANDING_PAGES: SeoLandingPage[] = [
@@ -735,8 +737,14 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Custom build around your inputs, rules, outputs, and workflow proof—not a one-size boxed login",
       "Guardrails and human-in-the-loop steps for pricing, sensitive replies, exceptions, and final send",
     ],
+    proofCaptures: [
+      {
+        src: "/seo-proof/command-center-team.webp",
+        alt: "247ROI command center team page listing active AI employees including Nova",
+        caption: "Our command center Team page — live roster of AI employees and weekly status.",
+      },
+    ],
     exampleWorkflows: [
-      "Owner in work truck glances at phone showing a clean daily queue—new lead summary, follow-up due on old estimate, estimate prep packet flagged ready for review—while field job photos sit organized in the background panel.",
       "Web form and inbox feed a custom AI employee workflow (triage, follow-up, estimate prep), then a human approval gate, then an updated CRM row and calendar block with checkmarks.",
     ],
     faqs: [
@@ -796,8 +804,14 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Custom build around your inputs, rules, outputs, and workflow proof—not a one-size boxed login",
       "Guardrails and human-in-the-loop steps for pricing, sensitive replies, exceptions, and final send",
     ],
+    proofCaptures: [
+      {
+        src: "/seo-proof/nova-seo-dashboard.webp",
+        alt: "Nova SEO employee focus keyword dashboard in the 247ROI command center",
+        caption: "Our SEO employee's live dashboard — focus keywords and search performance in the command center.",
+      },
+    ],
     exampleWorkflows: [
-      "Example workflow: contractor field photos and a messy email thread on the left; a clean daily queue on the right with lead intake, follow-up tasks, and an estimate prep packet waiting for owner approval (illustrative).",
       "Example workflow: web form and inbox feed a custom AI office manager flow (triage, follow-up, estimate prep), then a human approval gate, then an updated CRM row and calendar block (illustrative).",
     ],
     faqs: [
@@ -857,8 +871,14 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Connected to lead response, estimating support, and daily ops where those workflows share tools",
       "Human-in-the-loop approval before customer-facing messages, pricing, or commitments",
     ],
+    proofCaptures: [
+      {
+        src: "/seo-proof/seo-weekly-summary.webp",
+        alt: "Weekly Telegram-style summary from the SEO AI employee focus sprint",
+        caption: "Our SEO employee's weekly run summary — focus keywords, publish status, and next cluster steps.",
+      },
+    ],
     exampleWorkflows: [
-      "Example workflow: contractor dashboard with a stale quotes column—estimates labeled 3, 7, and 14 days old; each row shows draft follow-up text and an Approve before send button; crew on a job site in the background (illustrative).",
       "Example workflow: estimate sent from email or CRM through an AI quote follow-up flow (queue, draft, schedule), human approval gate, then customer message and updated CRM next-touch date (illustrative).",
     ],
     faqs: [

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, SearchCheck, Sparkles, Target } from "lucide-react";
 import Navbar from "@/components/Navbar";
@@ -102,6 +103,41 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
             </div>
           </div>
         </section>
+
+        {(page.proofCaptures?.length ?? 0) > 0 ? (
+          <section className="border-b border-border/40 py-20 md:py-24">
+            <div className="container mx-auto px-6">
+              <div className="mx-auto mb-12 max-w-3xl text-center">
+                <span className="text-sm font-semibold uppercase tracking-wider text-primary">Live proof</span>
+                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Real captures from our AI employees at work.</h2>
+                <p className="mt-4 text-muted-foreground">
+                  Screenshots from 247ROI&apos;s internal command center and weekly runs — not staged client results.
+                </p>
+              </div>
+              <div className="mx-auto grid max-w-5xl gap-8">
+                {page.proofCaptures!.map((shot) => (
+                  <figure
+                    key={shot.src}
+                    className="overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] p-3"
+                  >
+                    <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-black/40">
+                      <Image
+                        src={shot.src}
+                        alt={shot.alt}
+                        fill
+                        className="object-cover object-top"
+                        sizes="(max-width: 768px) 100vw, 960px"
+                      />
+                    </div>
+                    <figcaption className="mt-4 px-2 text-center text-sm leading-relaxed text-muted-foreground">
+                      {shot.caption}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         {(page.exampleWorkflows?.length ?? 0) > 0 ? (
           <section className="border-b border-border/40 py-20 md:py-24">
