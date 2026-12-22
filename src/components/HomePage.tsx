@@ -87,9 +87,9 @@ export default function HomePage() {
         <section id="how-it-works" className="scroll-mt-28 py-14 sm:py-20">
           <div className="container mx-auto px-5 sm:px-6">
             <p className="text-xs font-bold uppercase tracking-widest text-orange-800">How we help</p>
-            <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold sm:text-4xl">Two places to start</h2>
+            <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold sm:text-4xl">Where we can help</h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-zinc-600">
-              Pick the group that matches your pain today. Every link goes to a real page—not a broken demo.
+              Start with whatever is costing you the most time right now.
             </p>
             <div className="mt-10 grid gap-8 lg:grid-cols-3">
               {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS, SERVICE_GROUP_AI_EMPLOYEES].map((group) => (
