@@ -47,16 +47,9 @@ export default function AboutPage() {
                 Business systems for companies that need work to move.
               </h1>
               <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-                247ROI is led by Brendan Kelly, a Business Systems & AI Consultant helping local companies, service
+                247ROI is a small business systems & AI consultancy helping local companies, service
                 firms, professional offices, and SMB operators use AI, automation, and custom software to clean up real
                 operational work.
-              </p>
-              <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">
-                Read the dedicated{" "}
-                <Link href="/brendan-kelly" className="font-semibold text-primary underline underline-offset-4">
-                  Brendan Kelly founder profile
-                </Link>{" "}
-                for the person-level entity signal behind 247ROI.
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Button asChild size="lg" className="rounded-full bg-primary px-8 font-semibold text-primary-foreground hover:bg-primary/90">
@@ -132,7 +125,7 @@ export default function AboutPage() {
                 ready yet.
               </p>
               <Button asChild size="lg" className="mt-8 rounded-full bg-primary px-8 font-semibold text-primary-foreground hover:bg-primary/90">
-                <Link href="/contact">Talk to Brendan</Link>
+                <Link href="/contact">Talk to us</Link>
               </Button>
             </div>
           </div>

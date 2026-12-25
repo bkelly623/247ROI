@@ -12,7 +12,7 @@ function resolveOpenAIKey(): string | undefined {
   );
 }
 
-const FALLBACK = `Talk to Brendan at /contact, or call/text ${PRIMARY_DISPLAY}. Mention the workflow you want to improve.`;
+const FALLBACK = `Talk to us at /contact, or call/text ${PRIMARY_DISPLAY}. Mention the workflow you want to improve.`;
 
 export async function POST(req: Request) {
   const key = resolveOpenAIKey();
@@ -42,7 +42,7 @@ Real offers and pricing when asked:
 
 Never mention the AI Opportunity Audit, business systems audit, or /ai-opportunity-audit.
 
-Best next steps: /contact ("Talk to Brendan") or call/text ${PRIMARY_DISPLAY} (${PRIMARY_TEL}) or email brendan@get247roi.com.
+Best next steps: /contact ("Talk to us") or call/text ${PRIMARY_DISPLAY} (${PRIMARY_TEL}) or email brendan@get247roi.com.
 
 Never mention other phone numbers. No GoHighLevel, internal tools, or implementation details.`;
 

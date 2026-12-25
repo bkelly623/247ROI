@@ -151,7 +151,7 @@ export default function AiEmployeeLandingPage({ offer }: { offer: AiEmployeeOffe
                     size="lg"
                     className="rounded-full bg-primary px-8 font-semibold text-primary-foreground hover:bg-primary/90"
                   >
-                    <Link href="/contact">Talk to Brendan</Link>
+                    <Link href="/contact">Talk to us</Link>
                   </Button>
                   <Button
                     asChild

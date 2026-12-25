@@ -72,7 +72,7 @@ export default function WorkflowReviewPage() {
           Tell us what you want to improve first.
         </h1>
         <p className="mt-5 leading-relaxed text-zinc-600">
-          One short note is enough. Brendan will review it and follow up by text or phone—no automated audit or chatbot
+          One short note is enough. We&apos;ll review it and follow up by text or phone—no automated audit or chatbot
           required.
         </p>
 
@@ -173,7 +173,7 @@ export default function WorkflowReviewPage() {
               {busy ? "Sending…" : "Send to Brendan"}
             </button>
             <p className="text-center text-sm text-zinc-600">
-              Prefer the full contact form? <Link href="/contact" className="font-semibold text-orange-800 underline">Talk to Brendan</Link>
+              Prefer the full contact form? <Link href="/contact" className="font-semibold text-orange-800 underline">Talk to us</Link>
             </p>
           </form>
         )}

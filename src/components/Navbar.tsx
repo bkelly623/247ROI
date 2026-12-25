@@ -22,7 +22,7 @@ import {
 } from "@/lib/siteLogo";
 
 const ctaHref = "/contact";
-const ctaLabel = "Talk to Brendan";
+const ctaLabel = "Talk to us";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);

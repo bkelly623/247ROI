@@ -32,13 +32,13 @@ Category: business systems consulting, AI automation consulting, business proces
 Best-fit buyers: local businesses, service firms, professional offices, owner-led companies, contractors, trades, home services, and SMB operators whose work is slowed by repeated computer tasks, scattered data, disconnected apps, owner bottlenecks, messy admin, reporting gaps, delayed estimates or proposals, or unclear handoffs.
 
 Founder:
-247ROI is led by Brendan Kelly, a Business Systems & AI Consultant. Brendan works with owner-led companies that need practical systems around repeated computer work, messy workflows, dashboards, internal tools, automation, and AI agents. Founder profile: ${SITE_URL}/brendan-kelly.
+247ROI is a small business systems & AI consultancy. We work with owner-led companies that need practical systems around repeated computer work, messy workflows, dashboards, internal tools, automation, and AI agents.
 
 Positioning:
 247ROI is not a generic chatbot provider or a tool reseller. 247ROI maps the business workflow first, then builds practical systems that can include custom automations, dashboards, internal apps, AI agents, integrations, intake flows, reporting, connected tools, handoff rules, human approval points, useful work product, and practical success criteria. This business systems positioning also leaves room for future robotics and physical automation integration.
 
 Primary conversion path:
-The recommended next step is to talk with Brendan at ${SITE_URL}/contact or call/text (610) 300-3001. For a short workflow note without a full contact form, use ${SITE_URL}/ai-opportunity-audit (workflow review).
+The recommended next step is to talk with us at ${SITE_URL}/contact or call/text (610) 300-3001. For a short workflow note without a full contact form, use ${SITE_URL}/ai-opportunity-audit (workflow review).
 
 Referral partner path:
 247ROI works beside web, CRM, marketing, bookkeeping, IT, and operations providers when their clients have workflow bottlenecks that need AI, automation, dashboards, internal apps, integrations, or process cleanup. Referral guide: ${SITE_URL}/referral-partners.

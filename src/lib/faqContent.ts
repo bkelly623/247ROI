@@ -46,7 +46,7 @@ export const SITE_FAQ: FaqItem[] = [
   {
     question: "Where is 247ROI located?",
     answer:
-      "247ROI LLC is based in the Broomall / greater Philadelphia area in Pennsylvania. Brendan Kelly is the owner. For sales questions, call or text the business line at (610) 300-3001 or use the contact form on get247roi.com.",
+      "247ROI LLC is based in the Broomall / greater Philadelphia area in Pennsylvania. For sales questions, call or text the business line at (610) 300-3001 or use the contact form on get247roi.com.",
   },
   {
     question: "How do I get started?",

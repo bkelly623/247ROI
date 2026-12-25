@@ -250,7 +250,7 @@ export const ARTICLES: Article[] = [
       },
     ],
     relatedLinks: [
-      { label: "Talk to Brendan", href: "/contact" },
+      { label: "Talk to us", href: "/contact" },
       { label: "Admin workflow teardown", href: "/articles/admin-workflow-your-team-should-stop-doing-by-hand" },
       { label: "Business process automation consultant", href: "/business-process-automation-consultant" },
       { label: "Workflow automation consultant", href: "/workflow-automation-consultant" },
@@ -390,7 +390,7 @@ export const ARTICLES: Article[] = [
       },
     ],
     relatedLinks: [
-      { label: "Talk to Brendan", href: "/contact" },
+      { label: "Talk to us", href: "/contact" },
       { label: "Business process automation consultant", href: "/business-process-automation-consultant" },
       { label: "Workflow automation consultant", href: "/workflow-automation-consultant" },
       { label: "Internal tools for small business", href: "/internal-tools-for-small-business" },
@@ -549,7 +549,7 @@ export const ARTICLES: Article[] = [
     relatedLinks: [
       { label: "AI visibility optimization", href: "/ai-visibility-optimization" },
       { label: "Generative engine optimization consultant", href: "/generative-engine-optimization-consultant" },
-      { label: "Talk to Brendan", href: "/contact" },
+      { label: "Talk to us", href: "/contact" },
       { label: "Referral partner guide", href: "/referral-partners" },
       { label: "What should my business automate first?", href: "/what-should-my-business-automate-first" },
     ],

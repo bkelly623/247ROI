@@ -271,7 +271,7 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Button asChild size="lg" className="rounded-full bg-orange-700 px-8 font-semibold text-primary-foreground hover:bg-orange-800">
-                  <Link href="/contact">Talk to Brendan</Link>
+                  <Link href="/contact">Talk to us</Link>
                 </Button>
                 <a href="tel:+16103003001" className="text-sm font-semibold text-muted-foreground hover:text-foreground">
                   (610) 300-3001

@@ -59,7 +59,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Workflow scorecard for frequency, value, clarity, control, and expected proof",
       "Human approval rules for pricing, sensitive messages, exceptions, and final decisions",
       "Simple success metric tied to saved hours, faster response, cleaner handoffs, or better operating visibility",
-      "Next-step path to talk with Brendan when the workflow is worth deeper diagnosis",
+      "Next-step path to talk with us when the workflow is worth deeper diagnosis",
     ],
     faqs: [
       {
@@ -75,7 +75,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       {
         question: "Can 247ROI help if I do not know where to start?",
         answer:
-          "Yes. Talk with Brendan at /contact or leave a short workflow note at /ai-opportunity-audit. We identify the first bottleneck worth fixing, what kind of system fits, what stays human, and what proof would show the build is working.",
+          "Yes. Talk with us at /contact or leave a short workflow note at /ai-opportunity-audit. We identify the first bottleneck worth fixing, what kind of system fits, what stays human, and what proof would show the build is working.",
       },
       {
         question: "Should messy workflows be automated?",
@@ -1153,7 +1153,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Integration plan toward cobots, drones, or line equipment when metrics justify capital",
       "Guardrails, audit trails, and human-in-the-loop control before any physical action",
       "Phased ROI proof on software automation before hardware bets",
-      "Talk to Brendan to score what to automate first — software, integrations, or future robotics",
+      "Talk to us to score what to automate first — software, integrations, or future robotics",
     ],
     exampleWorkflows: [
       "Illustrative future-state: office AI employee queue prepares an approved work order a human releases to a labeled cobot station (not a claim of installed hardware).",
@@ -1186,7 +1186,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     slug: "ai-consultant-philadelphia",
     title: "AI Consultant Philadelphia | 247ROI",
     description:
-      "AI consultant serving Philadelphia, Delaware County, Chester County & the Main Line. Custom AI employees for trades—guardrails, human-in-the-loop. Talk to Brendan.",
+      "AI consultant serving Philadelphia, Delaware County, Chester County & the Main Line. Custom AI employees for trades—guardrails, human-in-the-loop. Talk to us.",
     eyebrow: "AI consultant Philadelphia",
     headline: "AI consultant in Philadelphia for trades and service businesses.",
     subheadline:
@@ -1218,7 +1218,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Custom AI employee builds: intake, follow-up, estimating support, bid automation, inbox triage",
       "Integrations with the tools you already use where practical",
       "Guardrails and human-in-the-loop steps for pricing, customer messages, and exceptions",
-      "Working cadence with Brendan — Philadelphia metro on-site when useful, remote build sessions otherwise",
+      "Working cadence with us — Philadelphia metro on-site when useful, remote build sessions otherwise",
       "Clear CTA to /contact or (610) 300-3001 — no invented client logos or guarantees",
     ],
     exampleWorkflows: [
@@ -1244,7 +1244,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       {
         question: "How do we start?",
         answer:
-          "Talk to Brendan at /contact or (610) 300-3001. We map bottlenecks, pick the first workflow worth automating, and scope a build with guardrails and human-in-the-loop control.",
+          "Talk to us at /contact or (610) 300-3001. We map bottlenecks, pick the first workflow worth automating, and scope a build with guardrails and human-in-the-loop control.",
       },
     ],
   },

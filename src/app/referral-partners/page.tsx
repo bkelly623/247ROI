@@ -163,7 +163,7 @@ export default function ReferralPartnersPage() {
               </div>
               <div className="rounded-3xl border border-primary/20 bg-primary/10 p-6">
                 <p className="text-base leading-8 text-foreground/90">
-                  I know Brendan at 247ROI. He helps owners find the operational bottleneck worth fixing first, then
+                  I know the team at 247ROI. They help owners find the operational bottleneck worth fixing first, then
                   builds the practical system around it: automation, AI agents, dashboards, internal apps, integrations,
                   or process cleanup. If you have a workflow that keeps getting chased by hand, the AI Opportunity Audit
                   is a useful first step.
@@ -203,7 +203,7 @@ export default function ReferralPartnersPage() {
                 talks about tools.
               </p>
               <Button asChild size="lg" className="mt-8 rounded-full bg-primary px-8 font-semibold text-primary-foreground hover:bg-primary/90">
-                <Link href="/contact">Talk to Brendan</Link>
+                <Link href="/contact">Talk to us</Link>
               </Button>
             </div>
           </div>

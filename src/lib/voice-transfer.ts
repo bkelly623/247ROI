@@ -45,10 +45,10 @@ export function transferFallbackTwiml(parent: string) {
   if (!isCallSid(parent)) throw new Error("invalid_transfer");
   const callback = process.env.VOICE_VAPI_CALLBACK_SIP_URI || "";
   if (validVapiSipUri(callback)) {
-    const say = escapeXml(`We cannot reach Brendan right now. I will connect you to leave a callback request. ${DANGER}`);
+    const say = escapeXml(`We cannot reach anyone right now. I will connect you to leave a callback request. ${DANGER}`);
     return `<?xml version="1.0" encoding="UTF-8"?><Response><Say>${say}</Say><Dial answerOnBridge="true" timeLimit="600" record="do-not-record"><Sip>${escapeXml(callback)}</Sip></Dial></Response>`;
   }
-  const say = escapeXml(`We cannot reach Brendan right now. Email ${PUBLIC_SUPPORT_EMAIL}. This does not promise a return call. ${DANGER}`);
+  const say = escapeXml(`We cannot reach anyone right now. Email ${PUBLIC_SUPPORT_EMAIL}. This does not promise a return call. ${DANGER}`);
   return `<?xml version="1.0" encoding="UTF-8"?><Response><Say>${say}</Say><Hangup/></Response>`;
 }
 

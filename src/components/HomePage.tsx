@@ -39,10 +39,10 @@ export default function HomePage() {
                   href="/contact"
                   className={button}
                   data-track-event="cta_click"
-                  data-track-label="Talk to Brendan"
+                  data-track-label="Talk to us"
                   data-track-source="homepage_hero"
                 >
-                  Talk to Brendan
+                  Talk to us
                 </Link>
                 <a
                   href="#how-it-works"
@@ -113,7 +113,7 @@ export default function HomePage() {
             </div>
             <div className="mt-8">
               <Link href="/contact" className={`${button} inline-flex`}>
-                Talk to Brendan <ArrowRight size={17} aria-hidden />
+                Talk to us <ArrowRight size={17} aria-hidden />
               </Link>
             </div>
           </div>
@@ -184,12 +184,12 @@ export default function HomePage() {
         <section className="border-t border-zinc-200 bg-white py-14">
           <div className="container mx-auto flex flex-col justify-between gap-7 px-5 sm:px-6 lg:flex-row lg:items-center">
             <div>
-              <h2 className="font-display text-3xl font-bold">Talk to Brendan</h2>
+              <h2 className="font-display text-3xl font-bold">Talk to us</h2>
               <p className="mt-3 max-w-2xl text-zinc-600">Tell us where customers get stuck. We will suggest a practical first fix.</p>
             </div>
             <div className="flex shrink-0 flex-col gap-3">
               <Link className={button} href="/contact">
-                Talk to Brendan <ArrowRight size={17} aria-hidden />
+                Talk to us <ArrowRight size={17} aria-hidden />
               </Link>
               <a href={PRIMARY_PHONE_HREF} className="py-2 text-center font-semibold text-zinc-800">
                 {PRIMARY_PHONE_DISPLAY}

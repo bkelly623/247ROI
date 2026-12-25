@@ -43,7 +43,7 @@ export function ContactForm({ source = "contact" }: { source?: "contact" | "cons
   }
   if (reference) return <div role="status" className="rounded-3xl border border-primary/30 bg-primary/5 p-7">
     <h2 className="font-display text-2xl font-bold">Your message is saved.</h2>
-    <p className="mt-4 leading-relaxed text-muted-foreground">Brendan will follow up using the details you provided. Need to speak sooner? Call <a href="tel:+16103003001" className="font-semibold text-primary underline">(610) 300-3001</a>.</p>
+    <p className="mt-4 leading-relaxed text-muted-foreground">We&apos;ll follow up using the details you provided. Need to speak sooner? Call <a href="tel:+16103003001" className="font-semibold text-primary underline">(610) 300-3001</a>.</p>
     <p className="mt-5 break-all text-xs text-muted-foreground">Reference: {reference}</p>
   </div>;
   return <form onSubmit={submit} className="relative space-y-4 rounded-3xl border border-white/15 bg-white/[0.04] p-5 sm:p-7" aria-busy={busy}>
