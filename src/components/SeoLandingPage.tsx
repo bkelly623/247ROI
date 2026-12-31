@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, SearchCheck, Sparkles, Target } from "lucide-react";
+import WorkflowVisual from "@/components/WorkflowVisual";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -166,21 +167,14 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
             <div className="container mx-auto px-6">
               <div className="mx-auto mb-12 max-w-3xl text-center">
                 <span className="text-sm font-semibold uppercase tracking-wider text-primary">Example workflows</span>
-                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Illustrative flows — not a client guarantee.</h2>
+                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">What the work looks like.</h2>
                 <p className="mt-4 text-muted-foreground">
-                  Each box describes a workflow pattern 247ROI can scope and build. Final design depends on your tools,
-                  approvals, and proof metrics.
+                  An example day. We set yours up around the tools you already use.
                 </p>
               </div>
-              <div className="mx-auto grid max-w-5xl gap-4 md:grid-cols-2">
+              <div className="mx-auto grid max-w-6xl gap-8">
                 {page.exampleWorkflows!.map((workflow) => (
-                  <div
-                    key={workflow}
-                    className="rounded-3xl border border-dashed border-primary/35 bg-primary/5 p-6"
-                  >
-                    <p className="text-xs font-bold uppercase tracking-widest text-primary">Example workflow</p>
-                    <p className="mt-3 text-sm leading-relaxed text-foreground/90">{workflow}</p>
-                  </div>
+                  <WorkflowVisual key={workflow.title} visual={workflow} />
                 ))}
               </div>
             </div>
@@ -191,7 +185,7 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
           <div className="container mx-auto px-6">
             <div className="mx-auto mb-12 max-w-3xl text-center">
               <span className="text-sm font-semibold uppercase tracking-wider text-primary">Answers</span>
-              <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Questions buyers and AI answer engines both ask.</h2>
+              <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Common questions.</h2>
             </div>
             <div className="mx-auto grid max-w-5xl gap-4">
               {page.faqs.map((faq) => (

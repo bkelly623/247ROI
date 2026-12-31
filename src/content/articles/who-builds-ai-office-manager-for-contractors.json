@@ -1,0 +1,186 @@
+{
+  "slug": "who-builds-ai-office-manager-for-contractors",
+  "title": "Who Builds AI Office Managers for Contractors? What to Ask First",
+  "description": "Four ways to get an AI office manager for your contracting business, what each one is good for, and eight questions to ask before you pay anybody.",
+  "eyebrow": "Buyer's guide",
+  "primaryKeyword": "who builds AI office managers for contractors",
+  "secondaryKeywords": [
+    "AI office manager for contractors",
+    "AI back office for contractors"
+  ],
+  "buyer": "Contractors comparing ways to get office work done by AI.",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "summary": "You can turn on AI inside your job software, set it up yourself, hire a freelancer, or have a company build one around your shop. Here is how to tell which one fits, and what to ask before you sign.",
+  "image": {
+    "src": "/articles/office.webp",
+    "alt": "Small contractor office with a laptop, plans and a hard hat on the desk"
+  },
+  "keyTakeaways": [
+    "If your job software already does what you need, start there. It is the cheapest option.",
+    "A custom build makes sense when the work jumps between email, texts, spreadsheets and more than one program.",
+    "Before you pay, ask who approves messages, who fixes it when it breaks, and what you keep if you leave."
+  ],
+  "sections": [
+    {
+      "heading": "What an AI office manager does",
+      "body": [
+        "Think of the person who opens the mail, sorts the leads, chases the quotes and keeps the customer list straight. An AI office manager does the computer part of that job. It reads what comes in, works out what each item is, gets the next step ready and hands you a short list to approve.",
+        "It does not walk a job, calm down an upset customer or set your prices. Those stay with you. If you want the full job description, see [AI office manager for contractors](/ai-office-manager-for-contractors)."
+      ],
+      "visual": {
+        "title": "Where one lead goes",
+        "caption": "Example only, using a made-up customer.",
+        "steps": [
+          {
+            "label": "8:15 PM",
+            "heading": "Lead comes in",
+            "rows": [
+              {
+                "name": "Web form",
+                "note": "Basement leak, wants someone this week"
+              }
+            ]
+          },
+          {
+            "label": "8:16 PM",
+            "heading": "AI office manager",
+            "rows": [
+              {
+                "name": "Reads it",
+                "note": "Marks it urgent"
+              },
+              {
+                "name": "Checks calendar",
+                "note": "Thursday 10 AM is open"
+              },
+              {
+                "name": "Writes a reply",
+                "note": "Offers Thursday, asks for photos"
+              }
+            ]
+          },
+          {
+            "label": "8:20 PM",
+            "heading": "You",
+            "rows": [
+              {
+                "name": "Tap to approve",
+                "note": "Reply goes out",
+                "status": "Needs your OK",
+                "tone": "wait"
+              },
+              {
+                "name": "Customer record",
+                "note": "Created with the notes",
+                "status": "Done",
+                "tone": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Four ways to get one",
+      "body": [
+        "There is no single right answer. It depends on how messy your office work is and how much time you have to look after the setup."
+      ],
+      "table": {
+        "head": [
+          "Option",
+          "Good for",
+          "Watch out for"
+        ],
+        "rows": [
+          [
+            "AI inside your job software",
+            "Shops that already run everything in one program",
+            "It only sees what is inside that program"
+          ],
+          [
+            "Do it yourself",
+            "Owners who like computers and have spare evenings",
+            "You are the repairman when it stops working"
+          ],
+          [
+            "A freelancer",
+            "One small, clear task",
+            "What happens when they move on"
+          ],
+          [
+            "A company that builds custom",
+            "Work spread across email, texts, sheets and several programs",
+            "Costs more up front, so start with one job, not ten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Eight questions to ask any builder",
+      "body": [
+        "Ask these on the first call. A good builder will answer them in plain English."
+      ],
+      "bullets": [
+        "Which one job would you start with in my shop, and why that one?",
+        "What gets sent without me seeing it first?",
+        "Which of my programs does it need to get into, and how is that access protected?",
+        "What does it do when it is not sure?",
+        "Can I look back and see what it did last Tuesday?",
+        "Who fixes it when something breaks, and how fast?",
+        "What does it cost each month once it is running?",
+        "If I leave, what do I keep?"
+      ]
+    },
+    {
+      "heading": "When you should not hire anybody",
+      "body": [
+        "If you get five leads a week and answer all of them, you do not need this yet. If nobody in the shop can explain how quotes get followed up today, sort that out on paper first. Software will only repeat the confusion faster.",
+        "It is also fine to start with the AI already built into the program you pay for. Use it for a month. Write down what it could not do. That list tells you whether a custom build is worth paying for."
+      ]
+    },
+    {
+      "heading": "What is the ROI?",
+      "body": [
+        "Work it out with your own numbers before you talk to anyone. You need three: hours a week spent on office work that repeats, what an hour of that time is worth, and how many jobs you lose because nobody got back to the customer.",
+        "Here is the math with made-up numbers. Eight hours a week at $40 an hour is $320 a week, or about $1,390 a month. If it saves half of that, you are at roughly $695 a month before counting a single extra job. Put your own figures in our [AI employee ROI calculator](/ai-employee-roi-calculator)."
+      ]
+    },
+    {
+      "heading": "How 247ROI does it",
+      "body": [
+        "We build custom. We start with one job, set it up around the programs you already use, and nothing goes to a customer until a person on your side approves it. We are based in the Philadelphia area and work with trades and service companies.",
+        "If you are not sure which job to hand over first, read [which office tasks to give an AI employee first](/articles/contractor-office-tasks-for-ai-employee)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Who can build an AI office manager for a contracting company?",
+      "answer": "You can use AI features in your job management software, set up tools yourself, hire a freelancer, or work with a company that builds custom AI employees for contractors, such as 247ROI. A custom build fits best when your office work is spread across several programs."
+    },
+    {
+      "question": "Will it talk to my customers without me knowing?",
+      "answer": "It should not unless you choose that. Ask any builder to show you exactly what goes out on its own. At 247ROI, customer messages and prices wait for a person to approve them."
+    },
+    {
+      "question": "Do I have to change the software I use now?",
+      "answer": "Usually not. A custom AI office manager is built around the email, calendar and job software you already have. The builder should check that each program allows access before promising anything."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "AI office manager for contractors",
+      "href": "/ai-office-manager-for-contractors"
+    },
+    {
+      "label": "Office tasks to hand over first",
+      "href": "/articles/contractor-office-tasks-for-ai-employee"
+    },
+    {
+      "label": "AI employee ROI calculator",
+      "href": "/ai-employee-roi-calculator"
+    }
+  ]
+}

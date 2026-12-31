@@ -1,7 +1,12 @@
+import { EXTRA_ARTICLES } from "@/content/articles";
+import type { WorkflowVisualData } from "@/components/WorkflowVisual";
+
 export type ArticleSection = {
   heading: string;
   body: string[];
   bullets?: string[];
+  table?: { head: string[]; rows: string[][] };
+  visual?: WorkflowVisualData;
 };
 
 export type Article = {
@@ -16,13 +21,14 @@ export type Article = {
   publishedAt: string;
   updatedAt: string;
   summary: string;
+  image?: { src: string; alt: string };
   keyTakeaways: string[];
   sections: ArticleSection[];
   faqs: { question: string; answer: string }[];
   relatedLinks: { label: string; href: string }[];
 };
 
-export const ARTICLES: Article[] = [
+const CORE_ARTICLES: Article[] = [
 {
   "slug": "missed-call-text-back-vs-ai-receptionist",
   "title": "Missed-Call Text Back vs. AI Receptionist: Which Does Your Business Need?",
@@ -687,6 +693,8 @@ export const ARTICLES: Article[] = [
     ],
   },
 ];
+
+export const ARTICLES: Article[] = [...(EXTRA_ARTICLES as Article[]), ...CORE_ARTICLES];
 
 export function getArticle(slug: string) {
   return ARTICLES.find((article) => article.slug === slug);

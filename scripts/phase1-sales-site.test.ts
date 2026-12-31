@@ -10,8 +10,8 @@ function read(rel: string): string {
   return readFileSync(join(root, rel), "utf8");
 }
 
-assert.equal(CTA_LABEL_NAV, "Talk to Brendan");
-assert.equal(HERO_PRIMARY_CTA_LABEL, "Talk to Brendan");
+assert.equal(CTA_LABEL_NAV, "Talk to us");
+assert.equal(HERO_PRIMARY_CTA_LABEL, "Talk to us");
 assert.match(MISSED_CALL_TEXT_BACK_PRICING.headline, /\$97\/mo/);
 
 const home = read("src/components/HomePage.tsx");
@@ -21,7 +21,7 @@ assert.doesNotMatch(home, /Call the AI demo/i);
 
 const navbar = read("src/components/Navbar.tsx");
 assert.doesNotMatch(navbar, /AI Opportunity Audit/);
-assert.match(navbar, /Talk to Brendan/);
+assert.match(navbar, /Talk to us|CTA_LABEL_NAV/);
 
 const nextConfig = read("next.config.ts");
 assert.match(nextConfig, /\/audit.*\/ai-opportunity-audit/);

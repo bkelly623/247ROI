@@ -1,0 +1,186 @@
+{
+  "slug": "custom-ai-employee-vs-hiring-vs-software",
+  "title": "Custom AI Employee vs. Hiring vs. Another App: How to Choose",
+  "description": "Should a small business hire office help, buy another app or get a custom AI employee? A plain comparison, with the cases where each one wins.",
+  "eyebrow": "Compare your options",
+  "primaryKeyword": "custom AI employee for small business",
+  "secondaryKeywords": [
+    "AI employee vs hiring",
+    "AI employee vs software",
+    "done for you AI agents for small business"
+  ],
+  "buyer": "Small business owners who need help with office work.",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "summary": "The office work is burying you and something has to change. You can hire a person, buy an app or get an AI employee built for your business. Each one is right some of the time. Here is how to tell.",
+  "image": {
+    "src": "/articles/kitchen.webp",
+    "alt": "Small business owner doing paperwork at the kitchen table at night"
+  },
+  "keyTakeaways": [
+    "Hire a person when the work needs judgment, a friendly voice or someone in the building.",
+    "Buy an app when your problem is common and the app fits how you already work.",
+    "Get a custom AI employee when the same computer steps repeat all week across several programs."
+  ],
+  "sections": [
+    {
+      "heading": "The short version",
+      "body": [
+        "Look at the work itself, not the technology. Write down what you did in the office last week and which column it falls in."
+      ],
+      "table": {
+        "head": [
+          "Question",
+          "Hire a person",
+          "Buy an app",
+          "Custom AI employee"
+        ],
+        "rows": [
+          [
+            "Best at",
+            "Judgment, phone calls, problems nobody saw coming",
+            "One common job done the same way everywhere",
+            "Repeat computer work across the programs you use"
+          ],
+          [
+            "Weak at",
+            "Nights, weekends and dull repeat work",
+            "Anything outside its own screen",
+            "Upset customers and one-off decisions"
+          ],
+          [
+            "Getting started",
+            "Weeks to find and train someone",
+            "Often the same day",
+            "Setup time to learn how your shop works"
+          ],
+          [
+            "Cost",
+            "Wages, taxes and turnover",
+            "Monthly fee, often per user",
+            "Up-front build plus a running cost"
+          ],
+          [
+            "When you grow",
+            "Hire again",
+            "Pay for more users",
+            "Add another job to it"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "When to hire a person",
+      "body": [
+        "Hire when the work changes every day and needs somebody to think. Handling a complaint, running a counter, keeping crews happy. No software is good at that, and you will be sorry if you pretend otherwise.",
+        "A good office person with an AI employee doing the repeat work beside them can cover a lot of ground. It does not have to be one or the other."
+      ]
+    },
+    {
+      "heading": "When to buy an app",
+      "body": [
+        "If thousands of businesses have the same problem you do, somebody already sells a decent app for it. Accounting, payroll and basic scheduling are good examples. Do not pay for a custom version of something you can buy off the shelf.",
+        "The trouble starts at app number six, when you are the one copying information from one to the next every night."
+      ]
+    },
+    {
+      "heading": "When a custom AI employee makes sense",
+      "body": [
+        "It fits when you can describe the job in a few sentences, it happens every day, and it runs through more than one program. Leads, quotes, job notes and customer records are the usual ones. See [what a custom AI employee is](/custom-ai-employee) for the full list."
+      ],
+      "visual": {
+        "title": "The same Tuesday, two ways",
+        "caption": "Example only. Your own week will look different.",
+        "steps": [
+          {
+            "label": "Now",
+            "heading": "You, after dinner",
+            "rows": [
+              {
+                "name": "Copy leads",
+                "note": "From email into a spreadsheet"
+              },
+              {
+                "name": "Find job photos",
+                "note": "In three different texts"
+              },
+              {
+                "name": "Write quote replies",
+                "note": "If you are still awake",
+                "status": "Slips",
+                "tone": "alert"
+              }
+            ]
+          },
+          {
+            "label": "With an AI employee",
+            "heading": "Done during the day",
+            "rows": [
+              {
+                "name": "Leads",
+                "note": "Sorted and in your customer list",
+                "status": "Done",
+                "tone": "ok"
+              },
+              {
+                "name": "Job photos",
+                "note": "Filed under each job",
+                "status": "Done",
+                "tone": "ok"
+              },
+              {
+                "name": "Quote replies",
+                "note": "Written and waiting",
+                "status": "Needs your OK",
+                "tone": "wait"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Is ChatGPT enough?",
+      "body": [
+        "For writing one email, yes. Use it, it is good. But you have to open it, paste in the details, copy the answer out and remember to do it again tomorrow.",
+        "An AI employee starts on its own when something comes in, already knows where your information lives and puts the finished work where it belongs. If you only need help a few times a week, stay with ChatGPT and save your money."
+      ]
+    },
+    {
+      "heading": "What is the ROI?",
+      "body": [
+        "Compare each option over a full year. For a hire, use wages plus taxes and the time you spend training. For an app, use the monthly fee for every user plus the hours you still spend copying things around. For a custom AI employee, use the build cost plus twelve months of running cost.",
+        "Then divide each by the hours it takes off your plate. The lowest cost per hour saved is usually the right pick, unless the work needs a human face. Our [ROI calculator](/ai-employee-roi-calculator) does this math for you."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a custom AI employee cheaper than hiring someone?",
+      "answer": "For repeat computer work it can be, because there are no wages or payroll taxes. It does not replace a person for judgment, phone manner or work on site. Compare the full yearly cost of each against the hours it saves you."
+    },
+    {
+      "question": "What is the difference between an AI employee and an app?",
+      "answer": "An app waits for you to open it and only handles what is inside it. An AI employee starts when work comes in, moves between the programs you already use and gets the next step ready for your approval."
+    },
+    {
+      "question": "Who builds a custom AI employee for a small business?",
+      "answer": "Freelancers, automation agencies and specialist companies do. 247ROI builds them for trades and service businesses. We start with one job and keep a person approving anything that goes to a customer."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Custom AI employee",
+      "href": "/custom-ai-employee"
+    },
+    {
+      "label": "AI employee ROI calculator",
+      "href": "/ai-employee-roi-calculator"
+    },
+    {
+      "label": "What to automate first",
+      "href": "/what-should-my-business-automate-first"
+    }
+  ]
+}

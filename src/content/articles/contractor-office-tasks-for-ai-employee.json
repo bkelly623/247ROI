@@ -1,0 +1,198 @@
+{
+  "slug": "contractor-office-tasks-for-ai-employee",
+  "title": "Which Contractor Office Tasks Should an AI Employee Do First?",
+  "description": "Seven contractor office tasks ranked for an AI employee, which to hand over first, which to keep, and a two-minute test for picking yours.",
+  "eyebrow": "Where to start",
+  "primaryKeyword": "contractor office automation",
+  "secondaryKeywords": [
+    "AI office manager for contractors",
+    "contractor office tasks",
+    "AI admin for contractors"
+  ],
+  "buyer": "Contractors deciding what office work to hand to AI.",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "summary": "Start with one task, not the whole office. Pick something that happens every day, follows the same steps and costs you money when it slips. For most contractors that is lead replies or quote follow-up.",
+  "image": {
+    "src": "/articles/tailgate.webp",
+    "alt": "Two contractors looking at a tablet on the tailgate of a pickup"
+  },
+  "keyTakeaways": [
+    "Start with one task and get it right before adding another.",
+    "The best first task happens daily, follows a pattern and costs you money when it is missed.",
+    "Keep pricing, complaints and hiring with people."
+  ],
+  "sections": [
+    {
+      "heading": "The two-minute test",
+      "body": [
+        "Take any office task and ask four questions. Four yeses means it is a good first pick. Two or fewer means leave it alone for now."
+      ],
+      "bullets": [
+        "Does it happen at least a few times a week?",
+        "Could you explain the steps to a new hire in five minutes?",
+        "Does it cost you money or a customer when it gets missed?",
+        "Can you tell at a glance whether it was done right?"
+      ]
+    },
+    {
+      "heading": "Seven tasks, ranked",
+      "body": [
+        "This is the order we would look at them in for a typical small contractor. Your shop may differ, so run the test on your own list."
+      ],
+      "table": {
+        "head": [
+          "Task",
+          "Why it ranks here",
+          "What still needs you"
+        ],
+        "rows": [
+          [
+            "1. Replying to new leads",
+            "Slow replies lose jobs",
+            "Approve the reply"
+          ],
+          [
+            "2. Following up on quotes",
+            "The money is already half earned",
+            "Approve it, take the call"
+          ],
+          [
+            "3. Getting estimate details together",
+            "Photos and notes are always scattered",
+            "Set the price"
+          ],
+          [
+            "4. Updating customer records",
+            "Dull, constant and easy to check",
+            "Glance at it weekly"
+          ],
+          [
+            "5. Daily job summary",
+            "Saves the morning phone calls",
+            "Read it"
+          ],
+          [
+            "6. Chasing unpaid invoices",
+            "Pays off, but tone matters",
+            "Approve every message"
+          ],
+          [
+            "7. Ordering materials",
+            "A mistake costs real money",
+            "Check every order"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Why not start with everything?",
+      "body": [
+        "Because you will not be able to tell what is working. Hand over one task, watch it for a few weeks, fix what it gets wrong, then add the next. You would not give a new hire seven jobs on day one either."
+      ],
+      "visual": {
+        "title": "A sensible first 90 days",
+        "caption": "Example plan. The timing depends on your shop and the programs you use.",
+        "steps": [
+          {
+            "label": "Weeks 1 to 3",
+            "heading": "Set up one task",
+            "rows": [
+              {
+                "name": "Pick the task",
+                "note": "Lead replies, for most shops"
+              },
+              {
+                "name": "Write the rules",
+                "note": "What it can say, when to stop"
+              }
+            ]
+          },
+          {
+            "label": "Weeks 4 to 8",
+            "heading": "Watch it work",
+            "rows": [
+              {
+                "name": "Approve every reply",
+                "note": "Fix wording as you go",
+                "status": "Your OK",
+                "tone": "wait"
+              },
+              {
+                "name": "Count the misses",
+                "note": "Note what it got wrong"
+              }
+            ]
+          },
+          {
+            "label": "Weeks 9 to 13",
+            "heading": "Decide",
+            "rows": [
+              {
+                "name": "Working well",
+                "note": "Add quote follow-up",
+                "status": "Go",
+                "tone": "ok"
+              },
+              {
+                "name": "Not working",
+                "note": "Fix it or stop",
+                "status": "Stop",
+                "tone": "alert"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "What to keep for people",
+      "body": [
+        "Final prices. Upset customers. Hiring and firing. Anything to do with safety. Any promise about dates that depends on weather, crews or an inspector.",
+        "AI can get the facts together for all of those. The decision should come from someone who has to live with it."
+      ]
+    },
+    {
+      "heading": "What is the ROI?",
+      "body": [
+        "Put a number on the task before you start, so you can judge it afterward. For lead replies, count last month's leads and how many got an answer within an hour. For quote follow-up, count quotes with no answer after two weeks.",
+        "Check the same number after 90 days. If it has not moved, stop paying for it. If it has, multiply the extra jobs by your average profit per job and compare that with the cost."
+      ]
+    },
+    {
+      "heading": "Your next step",
+      "body": [
+        "Run the two-minute test on three tasks tonight. If one scores four out of four, you have your answer. Then see how the full role works on [AI office manager for contractors](/ai-office-manager-for-contractors), or read [who builds these and what to ask them](/articles/who-builds-ai-office-manager-for-contractors)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What contractor office tasks can AI do?",
+      "answer": "AI can reply to leads, follow up on quotes, gather estimate details, update customer records, write daily job summaries and draft invoice reminders. A person should approve messages, prices and orders."
+    },
+    {
+      "question": "What should a contractor automate first?",
+      "answer": "For most contractors it is replying to new leads or following up on quotes. Both happen every week, follow a pattern and cost you jobs when they get missed."
+    },
+    {
+      "question": "Can AI replace my office manager?",
+      "answer": "It can take over a lot of the repeat computer work. It cannot handle upset customers, judgment calls or the hundred small things a good office manager deals with in person. It works best as help for that person."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "AI office manager for contractors",
+      "href": "/ai-office-manager-for-contractors"
+    },
+    {
+      "label": "Quote follow-up schedule",
+      "href": "/articles/contractor-quote-follow-up-automation"
+    },
+    {
+      "label": "What to automate first",
+      "href": "/what-should-my-business-automate-first"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "contractor-quote-follow-up-automation",
+  "title": "Contractor Quote Follow-Up: When to Check In and What to Say",
+  "description": "A simple quote follow-up schedule for contractors, with messages you can copy, and how to have an AI employee keep it going when you get busy.",
+  "eyebrow": "Quote follow-up",
+  "primaryKeyword": "contractor quote follow up",
+  "secondaryKeywords": [
+    "estimate follow up automation",
+    "AI quote follow-up for contractors",
+    "estimate follow up text"
+  ],
+  "buyer": "Contractors who send quotes and lose track of them.",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "summary": "Most quotes do not get a no. They get silence. Here is a follow-up schedule you can start using today, the exact words to send, and how to keep it going when jobs get in the way.",
+  "image": {
+    "src": "/articles/van.webp",
+    "alt": "Tradesman sitting in his work van checking his phone"
+  },
+  "keyTakeaways": [
+    "Check in four times: day 2, day 7, day 14 and day 30.",
+    "Every message should give the customer something easy to answer.",
+    "The schedule is simple. Keeping it up during a busy week is the hard part, and that is the part to hand off."
+  ],
+  "sections": [
+    {
+      "heading": "Why quotes go quiet",
+      "body": [
+        "People get busy. They are waiting on a spouse, a second price or a paycheck. Silence usually means they have not decided, not that they picked someone else.",
+        "Meanwhile you are on the next job. You meant to call on Tuesday, then a pump failed and it is two weeks later. You already did the hard part by driving out and pricing the work. The follow-up is what gets skipped."
+      ]
+    },
+    {
+      "heading": "A schedule that works for most trades",
+      "body": [
+        "Adjust the days to fit your work. An emergency repair needs a call the same day. A big remodel can wait longer between messages."
+      ],
+      "table": {
+        "head": [
+          "When",
+          "Purpose",
+          "What to send"
+        ],
+        "rows": [
+          [
+            "Day 2",
+            "Make sure they got it",
+            "Hi Dana, just checking the deck quote came through. Anything on it you want me to explain?"
+          ],
+          [
+            "Day 7",
+            "Make it easy to say yes",
+            "Hi Dana, I have openings the week of the 14th and the 21st. Want me to hold one for the deck?"
+          ],
+          [
+            "Day 14",
+            "Find the real holdup",
+            "Hi Dana, is it the price, the timing or something else? Happy to look at another way to do it."
+          ],
+          [
+            "Day 30",
+            "Close the loop",
+            "Hi Dana, should I keep your deck quote open or close it out? Either is fine."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What makes a message get answered",
+      "body": [
+        "Name the job, so they know which quote you mean. Ask one question. Keep it short enough to answer from a phone in ten seconds. Skip the line about just checking in with nothing else behind it.",
+        "The day 30 message matters more than people expect. Asking whether to close the quote gives the customer permission to say no, and it often gets a straight answer. Either way, you can stop wondering."
+      ],
+      "bullets": [
+        "Use text if they text. Use email if they email.",
+        "Stop as soon as they reply, and answer them yourself.",
+        "If they say no, ask what decided it and write it down."
+      ]
+    },
+    {
+      "heading": "Handing the schedule to an AI employee",
+      "body": [
+        "You can run this from a notebook. Plenty of good shops do, until they get busy. An AI employee keeps the list for you: it notices when a quote goes out, counts the days, writes the next message using the details of that job and puts it in front of you to approve.",
+        "It stops when the customer answers and tells you to call. See how we set that up on [AI quote follow-up for contractors](/ai-quote-follow-up)."
+      ],
+      "visual": {
+        "title": "Monday morning, open quotes",
+        "caption": "Example only, using made-up customers and prices.",
+        "steps": [
+          {
+            "label": "The list",
+            "heading": "Quotes with no answer",
+            "rows": [
+              {
+                "name": "Dana, deck, $14,200",
+                "note": "Day 7"
+              },
+              {
+                "name": "Ruiz, panel, $3,900",
+                "note": "Day 14"
+              },
+              {
+                "name": "Oak St. duplex, $31,000",
+                "note": "Day 30"
+              }
+            ]
+          },
+          {
+            "label": "Written for you",
+            "heading": "Next message",
+            "rows": [
+              {
+                "name": "Dana",
+                "note": "Two start dates to pick from"
+              },
+              {
+                "name": "Ruiz",
+                "note": "Price, timing or something else?"
+              },
+              {
+                "name": "Oak St.",
+                "note": "Keep it open or close it?"
+              }
+            ]
+          },
+          {
+            "label": "You",
+            "heading": "Two minutes",
+            "rows": [
+              {
+                "name": "Dana and Ruiz",
+                "note": "Looks good, send",
+                "status": "Needs your OK",
+                "tone": "wait"
+              },
+              {
+                "name": "Oak St.",
+                "note": "He replied last night",
+                "status": "Call him",
+                "tone": "alert"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "What is the ROI?",
+      "body": [
+        "Count the quotes you sent in the last 90 days that never got an answer. Multiply by your average job size. That is the money sitting in the pile.",
+        "Say it is 20 quotes at $6,000. That is $120,000 with no answer. If steady follow-up brought back just one in twenty, that is one $6,000 job you had already priced. Those are example numbers, so use your own. If your pile is small, a notebook will do."
+      ]
+    },
+    {
+      "heading": "Start this week",
+      "body": [
+        "Pull up every quote from the last 60 days with no answer. Send the day 14 message to the older ones and the day 7 message to the newer ones. You will find out quickly how much was still alive.",
+        "If the pile turns out to be big, that is a good first job for an AI employee. [Tell us how you send quotes now](/contact) and we will tell you if it is worth setting up."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many times should a contractor follow up on a quote?",
+      "answer": "Four times over about a month works for most jobs: day 2, day 7, day 14 and day 30. Stop as soon as the customer answers. Emergency work needs a same-day call instead."
+    },
+    {
+      "question": "Should I follow up on a quote by text or by phone?",
+      "answer": "Use whatever the customer used first. Text gets quick answers on smaller jobs. For a large project, call after the second message because there is usually a question they have not asked."
+    },
+    {
+      "question": "Can AI follow up on my estimates for me?",
+      "answer": "Yes. An AI employee can track open estimates, write each follow-up using the job details and line it up on your schedule. At 247ROI you approve each message before it goes to the customer."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "AI quote follow-up for contractors",
+      "href": "/ai-quote-follow-up"
+    },
+    {
+      "label": "AI follow-up agent",
+      "href": "/ai-follow-up-agent"
+    },
+    {
+      "label": "Custom AI employee",
+      "href": "/custom-ai-employee"
+    }
+  ]
+}

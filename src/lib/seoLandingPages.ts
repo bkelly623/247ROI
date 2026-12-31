@@ -1,4 +1,6 @@
 import { SITE_URL } from "@/lib/site";
+import { EXTRA_FAQS } from "@/content/page-faqs";
+import type { WorkflowVisualData } from "@/components/WorkflowVisual";
 
 export type SeoLandingPage = {
   slug: string;
@@ -14,8 +16,8 @@ export type SeoLandingPage = {
   faqs: { question: string; answer: string }[];
   relatedPageSlugs?: string[];
   relatedOfferSlugs?: string[];
-  /** Draft [VISUAL: …] placeholders — rendered as labeled example workflow boxes, not images. */
-  exampleWorkflows?: string[];
+  /** Finished example workflow drawings. */
+  exampleWorkflows?: WorkflowVisualData[];
   /** Real captures of our AI employees / internal tools (honest captions). */
   proofCaptures?: { src: string; alt: string; caption: string }[];
   /** Buyer ROI framing — answers “What’s the ROI?” directly (Search Console learnings). */
@@ -748,7 +750,27 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       },
     ],
     exampleWorkflows: [
-      "Web form and inbox feed a custom AI employee workflow (triage, follow-up, estimate prep), then a human approval gate, then an updated CRM row and calendar block with checkmarks.",
+      {
+        title: "One morning for a custom AI employee",
+        caption: "Example only. The names are made up. Your version is built around your own tools and rules.",
+        steps: [
+          { label: "Comes in", heading: "New work overnight", rows: [
+            { name: "Web form", note: "Water heater swap, wants a price" },
+            { name: "Email", note: "Asking about last week's quote" },
+            { name: "Job photos", note: "12 photos from Tuesday's site visit" },
+          ] },
+          { label: "AI employee", heading: "Sorted and prepared", rows: [
+            { name: "Lead summary", note: "Name, job, address, how soon" },
+            { name: "Reply written", note: "Answers the quote question" },
+            { name: "Estimate packet", note: "Photos and notes in one place" },
+          ] },
+          { label: "You", heading: "Approve in a few minutes", rows: [
+            { name: "Send reply", note: "Read it, change it or send it", status: "Needs your OK", tone: "wait" },
+            { name: "Price the job", note: "Everything you need is there", status: "Your call", tone: "wait" },
+            { name: "Customer record", note: "Updated after you approve", status: "Done", tone: "ok" },
+          ] },
+        ],
+      },
     ],
     roiPoints: [
       "Recovered revenue from faster lead response and quote follow-up — often the first measurable win on a lean team.",
@@ -778,7 +800,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     slug: "ai-office-manager-for-contractors",
     title: "AI Office Manager for Contractors | 247ROI",
     description:
-      "Custom AI employee software for contractors: lead response, follow-up, estimating support, and ops—with guardrails and human-in-the-loop.",
+      "An AI office manager for contractors that handles lead replies, quote follow-up and estimate prep. Built around your tools. You approve what goes out.",
     eyebrow: "AI office manager for contractors",
     headline: "AI office manager for contractors.",
     subheadline:
@@ -818,11 +840,31 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       {
         src: "/seo-proof/nova-seo-dashboard.webp",
         alt: "Nova SEO employee focus keyword dashboard in the 247ROI command center",
-        caption: "Our SEO employee's live dashboard — focus keywords and search performance in the command center.",
+        caption: "The dashboard for the AI employee that runs our own search marketing.",
       },
     ],
     exampleWorkflows: [
-      "Example workflow: web form and inbox feed a custom AI office manager flow (triage, follow-up, estimate prep), then a human approval gate, then an updated CRM row and calendar block (illustrative).",
+      {
+        title: "What an AI office manager hands you at 7 AM",
+        caption: "Example only, using made-up jobs. Nothing goes to a customer until you approve it.",
+        steps: [
+          { label: "Overnight", heading: "What came in", rows: [
+            { name: "3 web leads", note: "One is an emergency" },
+            { name: "5 emails", note: "Two from open quotes" },
+            { name: "1 voicemail note", note: "Reschedule request" },
+          ] },
+          { label: "AI office manager", heading: "What it did", rows: [
+            { name: "Sorted by urgency", note: "Emergency lead moved to the top" },
+            { name: "Wrote 4 replies", note: "In your words, ready to check" },
+            { name: "Checked the calendar", note: "Found two open slots for the reschedule" },
+          ] },
+          { label: "Your list", heading: "What needs you", rows: [
+            { name: "Call the emergency lead", note: "Leak, 12 miles away", status: "Do first", tone: "alert" },
+            { name: "Approve 4 replies", note: "About two minutes", status: "Needs your OK", tone: "wait" },
+            { name: "Customer records", note: "Notes added to all 9", status: "Done", tone: "ok" },
+          ] },
+        ],
+      },
     ],
     roiPoints: [
       "More jobs won from consistent lead response and follow-up while estimators stay on site instead of drowning in inbox triage.",
@@ -852,7 +894,7 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     slug: "ai-quote-follow-up",
     title: "AI Quote Follow-Up for Contractors | 247ROI",
     description:
-      "Custom AI employee software for contractor quote follow-up—plus lead response, estimating support, and ops—with guardrails and human-in-the-loop.",
+      "AI quote follow-up for contractors. It tracks every open estimate, writes the next message and waits for your OK, so good quotes stop going cold.",
     eyebrow: "AI quote follow-up for contractors",
     headline: "AI quote follow-up for contractors.",
     subheadline:
@@ -892,11 +934,31 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       {
         src: "/seo-proof/seo-weekly-summary.webp",
         alt: "Weekly Telegram-style summary from the SEO AI employee focus sprint",
-        caption: "Our SEO employee's weekly run summary — focus keywords, publish status, and next cluster steps.",
+        caption: "The weekly report our own search marketing AI employee sends us.",
       },
     ],
     exampleWorkflows: [
-      "Example workflow: estimate sent from email or CRM through an AI quote follow-up flow (queue, draft, schedule), human approval gate, then customer message and updated CRM next-touch date (illustrative).",
+      {
+        title: "Open quotes, followed up on time",
+        caption: "Example only, using made-up quotes. You set the timing and approve each message.",
+        steps: [
+          { label: "Watches", heading: "Every open quote", rows: [
+            { name: "Deck rebuild, $14,200", note: "Sent 3 days ago" },
+            { name: "Panel upgrade, $3,900", note: "Sent 8 days ago" },
+            { name: "Bath remodel, $22,500", note: "Sent 21 days ago" },
+          ] },
+          { label: "Writes", heading: "The right next message", rows: [
+            { name: "Day 3", note: "Any questions on the deck quote?" },
+            { name: "Day 8", note: "Offers two dates to start" },
+            { name: "Day 21", note: "Asks if they want it kept open" },
+          ] },
+          { label: "You", heading: "Approve and move on", rows: [
+            { name: "2 messages", note: "Look right, send them", status: "Needs your OK", tone: "wait" },
+            { name: "Bath remodel", note: "Customer replied, wants a call", status: "Call today", tone: "alert" },
+            { name: "Next check-in", note: "Set on all three", status: "Done", tone: "ok" },
+          ] },
+        ],
+      },
     ],
     roiPoints: [
       "Closed jobs from estimates that would have gone cold — follow-up is often the highest-ROI workflow on a busy estimating team.",
@@ -966,12 +1028,34 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       {
         src: "/seo-proof/nova-seo-dashboard.webp",
         alt: "Nova SEO focus dashboard showing construction bid automation as an active keyword",
-        caption: "Our SEO employee's live dashboard — construction bid automation on the focus sprint roster.",
+        caption: "An AI employee we run ourselves: the dashboard for our own search marketing.",
       },
     ],
     exampleWorkflows: [
-      "Example workflow: bid invite email → AI intake (deadline, docs, routing) → takeoff packet draft → estimator review → leveling sheet prep → human approval → CRM pursuit row (illustrative).",
-      "Example workflow: post-bid submit → follow-up queue with GC context → draft check-in → human approval → sent message and updated pursuit status (illustrative).",
+      {
+        title: "From bid invite to follow-up",
+        caption: "Example only, using a made-up project. Your estimators still decide scope, price and awards.",
+        steps: [
+          { label: "Invite arrives", heading: "Read and logged", rows: [
+            { name: "School addition", note: "Due Jan 22, 2 PM" },
+            { name: "Site walk", note: "Jan 9, mandatory" },
+            { name: "Addendum 2", note: "Changes the door schedule", status: "Flagged", tone: "alert" },
+          ] },
+          { label: "Prepared", heading: "Ready to estimate", rows: [
+            { name: "Plans and specs", note: "Filed by division" },
+            { name: "Sub quotes", note: "4 in, 2 still missing" },
+            { name: "Scope gaps", note: "One sub left out demo", status: "Check", tone: "alert" },
+          ] },
+          { label: "Estimator", heading: "Decides the numbers", rows: [
+            { name: "Level the quotes", note: "Side by side, same scope", status: "Your call", tone: "wait" },
+            { name: "Final price", note: "Set by your estimator", status: "Your call", tone: "wait" },
+          ] },
+          { label: "After you submit", heading: "Nobody forgets it", rows: [
+            { name: "Day 7", note: "Check-in with the GC written", status: "Needs your OK", tone: "wait" },
+            { name: "Result logged", note: "Won, lost and why", status: "Done", tone: "ok" },
+          ] },
+        ],
+      },
     ],
     roiPoints: [
       "More pursuits submitted on time — fewer blown deadlines from invites that sat unread in a shared inbox.",
@@ -1156,7 +1240,23 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Talk to us to score what to automate first — software, integrations, or future robotics",
     ],
     exampleWorkflows: [
-      "Illustrative future-state: office AI employee queue prepares an approved work order a human releases to a labeled cobot station (not a claim of installed hardware).",
+      {
+        title: "Office work first, machines later",
+        caption: "This shows where we are headed. We build the office side today and have not installed robots for customers.",
+        steps: [
+          { label: "Today", heading: "Office AI employee", rows: [
+            { name: "Job request", note: "Read and checked" },
+            { name: "Work order", note: "Written up from the request" },
+          ] },
+          { label: "A person", heading: "Checks and releases it", rows: [
+            { name: "Work order review", note: "Size, quantity, due date", status: "Needs your OK", tone: "wait" },
+          ] },
+          { label: "Later", heading: "Machine on the floor", rows: [
+            { name: "Robot station", note: "Gets the approved work order", status: "Future step", tone: "wait" },
+            { name: "Finished count", note: "Sent back to the office", status: "Future step", tone: "wait" },
+          ] },
+        ],
+      },
     ],
     roiPoints: [
       "Lower risk than buying cells or drones before computer workflows are stable and measured.",
@@ -1222,7 +1322,23 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Clear CTA to /contact or (610) 300-3001 — no invented client logos or guarantees",
     ],
     exampleWorkflows: [
-      "Illustrative: Philly-area contractor web lead through AI intake, human approval, CRM update, and scheduled follow-up text draft (labeled example workflow).",
+      {
+        title: "A new lead for a Main Line contractor",
+        caption: "Example only, using a made-up customer. You approve the message before it goes out.",
+        steps: [
+          { label: "Comes in", heading: "Web form, 8:40 PM", rows: [
+            { name: "Kitchen remodel", note: "Bryn Mawr, wants to start in March" },
+          ] },
+          { label: "AI employee", heading: "Ready before breakfast", rows: [
+            { name: "Summary", note: "Scope, budget range, timing" },
+            { name: "Reply written", note: "Offers two site visit times" },
+          ] },
+          { label: "You", heading: "One tap over coffee", rows: [
+            { name: "Send the reply", note: "Read it first", status: "Needs your OK", tone: "wait" },
+            { name: "Follow-up", note: "Set for Thursday if no answer", status: "Done", tone: "ok" },
+          ] },
+        ],
+      },
     ],
     roiPoints: [
       "More jobs won from faster lead response and quote follow-up while crews stay on site.",
@@ -1253,7 +1369,9 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
 export const SEO_LANDING_PAGE_PATHS = SEO_LANDING_PAGES.map((page) => `/${page.slug}`);
 
 export function getSeoLandingPage(slug: string) {
-  return SEO_LANDING_PAGES.find((page) => page.slug === slug);
+  const page = SEO_LANDING_PAGES.find((item) => item.slug === slug);
+  const extra = EXTRA_FAQS[slug]?.faqs;
+  return page && extra ? { ...page, faqs: [...page.faqs, ...extra] } : page;
 }
 
 export function seoPageJsonLd(page: SeoLandingPage) {

@@ -1,0 +1,221 @@
+{
+  "slug": "bid-leveling-automation",
+  "title": "Bid Leveling Automation: What AI Can Do and What It Shouldn't",
+  "description": "How bid leveling automation works for commercial contractors: a worked example, the steps AI can handle, and the calls your estimator still has to make.",
+  "eyebrow": "Commercial bidding",
+  "primaryKeyword": "bid leveling automation",
+  "secondaryKeywords": [
+    "automated bid leveling",
+    "construction bid automation",
+    "subcontractor bid comparison"
+  ],
+  "buyer": "Commercial contractors and estimators comparing sub quotes.",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "summary": "Leveling bids means getting every sub's quote onto the same scope so you can compare them fairly. AI can do the reading, sorting and flagging. Your estimator still picks the sub. Here is where the line sits.",
+  "image": {
+    "src": "/articles/plans.webp",
+    "alt": "Estimator comparing two quotes over a set of floor plans"
+  },
+  "keyTakeaways": [
+    "The lowest number is often low because something was left out.",
+    "AI is good at pulling scope, exclusions and prices out of quotes in different formats.",
+    "Never let software plug a missing price or award a sub without a person checking."
+  ],
+  "sections": [
+    {
+      "heading": "Why leveling eats so much time",
+      "body": [
+        "Six subs send six quotes in six formats. One is a PDF, one is typed into an email, one has the exclusions on page four. Somebody has to read them all and line them up, often on the afternoon the bid is due.",
+        "Rush that and you carry a number that is missing scope. You find out after you win the job, when it comes out of your pocket."
+      ]
+    },
+    {
+      "heading": "A worked example",
+      "body": [
+        "Three made-up electrical quotes for the same small office job. On price alone, Sub B wins."
+      ],
+      "table": {
+        "head": [
+          "Scope item",
+          "Sub A",
+          "Sub B",
+          "Sub C"
+        ],
+        "rows": [
+          [
+            "Quoted price",
+            "$84,000",
+            "$71,500",
+            "$79,000"
+          ],
+          [
+            "Demo",
+            "Included",
+            "Not included",
+            "Included"
+          ],
+          [
+            "Fire alarm",
+            "Included",
+            "Not included",
+            "Not included"
+          ],
+          [
+            "Permit",
+            "Included",
+            "Included",
+            "Not included"
+          ],
+          [
+            "Your allowance for gaps",
+            "$0",
+            "$16,000",
+            "$10,500"
+          ],
+          [
+            "Leveled price",
+            "$84,000",
+            "$87,500",
+            "$89,500"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What changed in that example",
+      "body": [
+        "Once the missing demo and fire alarm are added back, the cheapest quote is no longer the cheapest. Sub A was $12,500 higher on paper and ends up $3,500 lower.",
+        "The allowance numbers are the important part. In real life your estimator sets those, or calls the sub and asks. Software should point at the gap, not guess what it costs."
+      ]
+    },
+    {
+      "heading": "What AI can take off your desk",
+      "body": [
+        "This is reading and sorting work, and AI does it well when a person checks the result. For the wider process from invite to award, see [construction bid automation](/construction-bid-automation)."
+      ],
+      "bullets": [
+        "Pull price, scope, exclusions and addenda out of each quote, whatever the format.",
+        "Put every sub in the same table, one row per scope item.",
+        "Flag anything a sub left out, or did not mention at all.",
+        "Flag a quote that ignores the latest addendum.",
+        "Write the email asking a sub to confirm a missing item, ready for you to send."
+      ],
+      "visual": {
+        "title": "Bid day, quotes sorted as they land",
+        "caption": "Example only. The prices match the table above.",
+        "steps": [
+          {
+            "label": "Quotes arrive",
+            "heading": "Three formats",
+            "rows": [
+              {
+                "name": "Sub A",
+                "note": "PDF, 6 pages"
+              },
+              {
+                "name": "Sub B",
+                "note": "Typed in an email"
+              },
+              {
+                "name": "Sub C",
+                "note": "Spreadsheet"
+              }
+            ]
+          },
+          {
+            "label": "AI employee",
+            "heading": "Same table, gaps marked",
+            "rows": [
+              {
+                "name": "Sub A",
+                "note": "Covers all scope items",
+                "status": "Complete",
+                "tone": "ok"
+              },
+              {
+                "name": "Sub B",
+                "note": "No demo, no fire alarm",
+                "status": "2 gaps",
+                "tone": "alert"
+              },
+              {
+                "name": "Sub C",
+                "note": "No fire alarm, no permit",
+                "status": "2 gaps",
+                "tone": "alert"
+              }
+            ]
+          },
+          {
+            "label": "Estimator",
+            "heading": "Makes the calls",
+            "rows": [
+              {
+                "name": "Email to Sub B",
+                "note": "Asks about both gaps",
+                "status": "Needs your OK",
+                "tone": "wait"
+              },
+              {
+                "name": "Allowances",
+                "note": "Set by your estimator",
+                "status": "Your call",
+                "tone": "wait"
+              },
+              {
+                "name": "Award",
+                "note": "Picked by a person",
+                "status": "Your call",
+                "tone": "wait"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "What to keep in human hands",
+      "body": [
+        "A quote can say demo is included and still mean one wall. A sub can be cheap because he is good and hungry, or because he misread the plans. Your estimator knows which subs finish. The software does not.",
+        "Keep a person on allowances, on phone calls to subs, on the award and on the final number. Also spot check the reading itself. Open two quotes on every bid and compare them to the table."
+      ]
+    },
+    {
+      "heading": "What is the ROI?",
+      "body": [
+        "Track one month of bids. Write down the hours spent reading and lining up quotes, and multiply by what your estimator costs you per hour. Then count the bids you passed on because nobody had time.",
+        "With made-up numbers, 8 bids a month at 5 hours of leveling each is 40 hours. Cut that in half and your estimator gets 20 hours back, enough to look at work you would have skipped. If you bid twice a month, a good spreadsheet is probably enough."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is bid leveling automation?",
+      "answer": "Bid leveling automation uses software to read subcontractor quotes, put them into one table on the same scope, and flag missing items or exclusions. An estimator then sets allowances, checks with the subs and picks who to carry."
+    },
+    {
+      "question": "Can AI pick the best subcontractor bid?",
+      "answer": "It should not make that decision. AI can show you which quotes are complete and which have gaps. Judging a sub's reliability, setting allowances and making the award should stay with your estimator."
+    },
+    {
+      "question": "Does bid leveling software work with quotes in different formats?",
+      "answer": "AI can read PDFs, emails and spreadsheets, which is where it helps most. Scanned or handwritten quotes are less reliable, so check those by hand."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Construction bid automation",
+      "href": "/construction-bid-automation"
+    },
+    {
+      "label": "Contractor bid intake automation",
+      "href": "/articles/contractor-bid-intake-automation"
+    },
+    {
+      "label": "AI estimator",
+      "href": "/ai-estimator"
+    }
+  ]
+}

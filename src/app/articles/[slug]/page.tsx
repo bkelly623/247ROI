@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import LinkedText from "@/components/LinkedText";
+import WorkflowVisual from "@/components/WorkflowVisual";
 import { Button } from "@/components/ui/button";
 import { ARTICLES, getArticle } from "@/lib/articles";
 import { SITE_URL } from "@/lib/site";
@@ -30,6 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: article.description,
       url: `/articles/${article.slug}`,
       type: "article",
+      ...(article.image ? { images: [article.image.src] } : {}),
     },
   };
 }
@@ -58,6 +62,8 @@ export default async function ArticlePage({ params }: PageProps) {
     datePublished: article.publishedAt,
     dateModified: article.updatedAt,
     mainEntityOfPage: articleUrl,
+    ...(article.image ? { image: `${SITE_URL}${article.image.src}` } : {}),
+    author: { "@type": "Organization", name: "247ROI", url: SITE_URL },
     publisher: { "@type": "Organization", name: "247ROI", url: SITE_URL },
     keywords: [article.primaryKeyword, ...article.secondaryKeywords].join(", "),
   };
@@ -124,24 +130,46 @@ export default async function ArticlePage({ params }: PageProps) {
           <section className="py-16 md:py-20">
             <div className="container mx-auto px-6">
               <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start">
-                <div className="space-y-12">
+                <div className="min-w-0 space-y-12">
+                  {article.image ? (
+                    <div className="relative aspect-video overflow-hidden rounded-2xl border border-white/10">
+                      <Image src={article.image.src} alt={article.image.alt} fill priority className="object-cover" sizes="(max-width: 1024px) 100vw, 800px" />
+                    </div>
+                  ) : null}
                   {article.sections.map((section) => (
                     <section key={section.heading}>
                       <h2 className="font-display text-3xl font-bold leading-tight">{section.heading}</h2>
                       <div className="mt-5 space-y-4 text-base leading-relaxed text-muted-foreground">
                         {section.body.map((paragraph) => (
-                          <p key={paragraph}>{paragraph}</p>
+                          <p key={paragraph}><LinkedText text={paragraph} /></p>
                         ))}
                       </div>
                       {section.bullets?.length ? (
                         <ul className="mt-5 grid gap-3">
                           {section.bullets.map((bullet) => (
                             <li key={bullet} className="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-foreground/85">
-                              {bullet}
+                              <LinkedText text={bullet} />
                             </li>
                           ))}
                         </ul>
                       ) : null}
+                      {section.table ? (
+                        <div className="mt-6 overflow-x-auto rounded-xl border border-white/10">
+                          <table className="w-full min-w-[34rem] text-left text-sm">
+                            <thead className="bg-white/[0.06] text-foreground">
+                              <tr>{section.table.head.map((h) => <th key={h} className="px-4 py-3 font-semibold">{h}</th>)}</tr>
+                            </thead>
+                            <tbody>
+                              {section.table.rows.map((row) => (
+                                <tr key={row.join("|")} className="border-t border-white/10 align-top text-muted-foreground">
+                                  {row.map((cell, i) => <td key={i} className={`px-4 py-3 ${i === 0 ? "font-semibold text-foreground" : ""}`}>{cell}</td>)}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      ) : null}
+                      {section.visual ? <div className="mt-8"><WorkflowVisual visual={section.visual} /></div> : null}
                     </section>
                   ))}
 
