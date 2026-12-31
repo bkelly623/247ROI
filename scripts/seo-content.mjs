@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Gatekeeper for SEO content. Nothing goes on the site unless it passes.
-//   validate <article|qa> <file.json>     check one draft
-//   install  <article|qa> <file.json> [target-slug]   check, copy in, rebuild indexes
+//   validate <article|page|qa> <file.json>     check one draft
+//   install  <article|page|qa> <file.json> [target-slug]   check, copy in, rebuild indexes
 //   index                                 rebuild indexes
 //   gate                                  scan every built page's visible text for junk
 import { readFileSync, writeFileSync, readdirSync, existsSync, statSync } from "node:fs";
@@ -10,6 +10,8 @@ import { join, basename } from "node:path";
 const ROOT = join(import.meta.dirname, "..");
 const ART = join(ROOT, "src/content/articles");
 const FAQ = join(ROOT, "src/content/page-faqs");
+const PAGES = join(ROOT, "src/content/pages");
+const visualOk = (v) => v?.title && v.caption && v.steps?.length >= 2 && v.steps.length <= 4 && v.steps.every((x) => x.label && x.heading && x.rows?.length && x.rows.every((r) => r.name && r.note));
 
 const JUNK = [
   [/\[\s*(visual|image|photo|insert|placeholder|your |company|name)[^\]]*\]/i, "placeholder in brackets"],
@@ -17,6 +19,7 @@ const JUNK = [
   [/\bTODO\b|\bTBD\b|lorem ipsum|coming soon|\bplaceholder\b/i, "unfinished text"],
   [/connection lost|retry attempt|cursor\.sh|reconnecting to|rate limit/i, "tool error text"],
   [/closing cta|meta title|meta description|focus keyword|supporting article/i, "internal notes"],
+  [/\((hub|internal|draft|wip|illustrative)\)/i, "internal notes"],
   [/\{\{|\}\}|\[object Object\]|\bundefined\b|\bNaN\b/, "code showing"],
 ];
 const STYLE = [
@@ -40,6 +43,7 @@ function knownPaths() {
   walk(app, "");
   const slugs = readFileSync(join(ROOT, "src/lib/articles.ts"), "utf8").matchAll(/^\s*"?slug"?\s*:\s*"([^"]+)"/gm);
   for (const m of slugs) s.add(`/articles/${m[1]}`);
+  for (const f of readdirSync(PAGES)) if (f.endsWith(".json")) s.add(`/${basename(f, ".json")}`);
   for (const f of readdirSync(ART)) if (f.endsWith(".json")) s.add(`/articles/${basename(f, ".json")}`);
   for (const m of readFileSync(join(ROOT, "src/lib/aiEmployees.ts"), "utf8").matchAll(/route:\s*"([^"]+)"/g)) s.add(m[1]);
   return s;
@@ -57,7 +61,19 @@ function validate(kind, file) {
 
   if (kind === "qa") {
     need(Array.isArray(d.faqs) && d.faqs.length >= 3 && d.faqs.length <= 7 && d.faqs.every(faqOk), "needs 3 to 7 full question/answer pairs");
+  } else if (kind === "page") {
+    need(/^[a-z0-9-]{8,80}$/.test(d.slug ?? ""), "bad slug");
+    need(d.title?.length >= 20 && d.title.length <= 65, `title length ${d.title?.length} (20-65)`);
+    need(d.description?.length >= 90 && d.description.length <= 160, `description length ${d.description?.length} (90-160)`);
+    for (const k of ["eyebrow", "headline", "subheadline", "primaryKeyword"]) need(typeof d[k] === "string" && d[k], `missing ${k}`);
+    for (const [k, n] of [["relatedKeywords", 3], ["buyerProblems", 4], ["systemBuilds", 4], ["roiPoints", 3], ["faqs", 3]]) need(d[k]?.length >= n, `needs ${n}+ ${k}`);
+    need(d.faqs?.every(faqOk), "FAQ answers too thin");
+    need(d.exampleWorkflows?.length && d.exampleWorkflows.every(visualOk), "needs a finished example drawing");
+    const known = knownPaths();
+    for (const l of d.relatedPageSlugs ?? []) need(known.has(`/${l}`), `broken link /${l}`);
   } else {
+    need(d.target === undefined || knownPaths().has(d.target), `bad target ${d.target}`);
+    need(!d.target || JSON.stringify(d.sections).includes(`](${d.target})`), `must link to ${d.target} in the text`);
     need(/^[a-z0-9-]{8,80}$/.test(d.slug ?? ""), "bad slug");
     need(d.title?.length >= 20 && d.title.length <= 75, `title length ${d.title?.length} (20-75)`);
     need(d.description?.length >= 90 && d.description.length <= 160, `description length ${d.description?.length} (90-160)`);
@@ -70,7 +86,7 @@ function validate(kind, file) {
     need(d.sections?.some((s) => s.visual), "needs at least one finished visual");
     for (const s of d.sections ?? []) {
       if (s.table) need(s.table.head?.length && s.table.rows?.every((r) => r.length === s.table.head.length), `table shape in "${s.heading}"`);
-      if (s.visual) need(s.visual.title && s.visual.caption && s.visual.steps?.length >= 2 && s.visual.steps.length <= 4 && s.visual.steps.every((x) => x.label && x.heading && x.rows?.length && x.rows.every((r) => r.name && r.note)), `visual incomplete in "${s.heading}"`);
+      if (s.visual) need(visualOk(s.visual), `visual incomplete in "${s.heading}"`);
     }
     need(d.faqs?.length >= 3 && d.faqs.every(faqOk), "needs 3 full FAQs");
     need(d.relatedLinks?.length >= 2, "needs related links");
@@ -85,10 +101,10 @@ function validate(kind, file) {
 }
 
 function index() {
-  for (const [dir, name] of [[ART, "EXTRA_ARTICLES"], [FAQ, "EXTRA_FAQS"]]) {
+  for (const [dir, name] of [[ART, "EXTRA_ARTICLES"], [FAQ, "EXTRA_FAQS"], [PAGES, "EXTRA_PAGES"]]) {
     const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
     const imports = files.map((f, i) => `import a${i} from "./${f}";`).join("\n");
-    const body = name === "EXTRA_ARTICLES"
+    const body = name !== "EXTRA_FAQS"
       ? `export const ${name}: unknown[] = [${files.map((_, i) => `a${i}`).join(", ")}];`
       : `export const ${name}: Record<string, { faqs: { question: string; answer: string }[] }> = {${files.map((f, i) => `"${basename(f, ".json")}": a${i}`).join(", ")}};`;
     writeFileSync(join(dir, "index.ts"), `// Generated by scripts/seo-content.mjs. Do not edit.\n${imports}\n\n${body}\n`);
@@ -123,7 +139,7 @@ else if (cmd === "gate") {
   if (cmd === "install") {
     const slug = kind === "qa" ? target : d.slug;
     if (!slug) { console.error("missing target slug"); process.exit(1); }
-    writeFileSync(join(kind === "qa" ? FAQ : ART, `${slug}.json`), JSON.stringify(d, null, 2) + "\n");
+    writeFileSync(join(kind === "qa" ? FAQ : kind === "page" ? PAGES : ART, `${slug}.json`), JSON.stringify(d, null, 2) + "\n");
     index();
   }
   console.log(`OK ${kind === "qa" ? target ?? "" : d.slug}`);

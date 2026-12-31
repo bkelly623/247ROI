@@ -24,7 +24,7 @@ export const SERVICE_GROUP_OPERATIONS = {
 export const SERVICE_GROUP_AI_EMPLOYEES = {
   title: "AI employees",
   links: [
-    { label: "Custom AI employee (hub)", href: "/custom-ai-employee" },
+    { label: "Custom AI employees", href: "/custom-ai-employee" },
     { label: "AI office manager for contractors", href: "/ai-office-manager-for-contractors" },
     { label: "AI quote follow-up for contractors", href: "/ai-quote-follow-up" },
     { label: "Construction bid automation", href: "/construction-bid-automation" },

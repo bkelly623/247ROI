@@ -1,5 +1,6 @@
 import { SITE_URL } from "@/lib/site";
 import { EXTRA_FAQS } from "@/content/page-faqs";
+import { EXTRA_PAGES } from "@/content/pages";
 import type { WorkflowVisualData } from "@/components/WorkflowVisual";
 
 export type SeoLandingPage = {
@@ -24,7 +25,7 @@ export type SeoLandingPage = {
   roiPoints?: string[];
 };
 
-export const SEO_LANDING_PAGES: SeoLandingPage[] = [
+const CORE_LANDING_PAGES: SeoLandingPage[] = [
   {
     slug: "what-should-my-business-automate-first",
     title: "What Should My Business Automate First? | 247ROI",
@@ -1365,6 +1366,8 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
     ],
   },
 ];
+
+export const SEO_LANDING_PAGES: SeoLandingPage[] = [...CORE_LANDING_PAGES, ...(EXTRA_PAGES as SeoLandingPage[])];
 
 export const SEO_LANDING_PAGE_PATHS = SEO_LANDING_PAGES.map((page) => `/${page.slug}`);
 

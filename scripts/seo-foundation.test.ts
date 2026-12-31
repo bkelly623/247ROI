@@ -62,8 +62,8 @@ function aiEmployeeRoutes(source: string) {
 }
 
 function seoLandingPaths(source: string) {
-  const start = source.indexOf("export const SEO_LANDING_PAGES");
-  const end = source.indexOf("export const SEO_LANDING_PAGE_PATHS");
+  const start = source.indexOf("const CORE_LANDING_PAGES");
+  const end = source.indexOf("export const SEO_LANDING_PAGES");
   assert.ok(start >= 0 && end > start, "SEO_LANDING_PAGES export must remain parseable");
   const block = source.slice(start, end);
   return [...block.matchAll(/^\s*slug:\s*"([^"]+)"/gm)].map((m) => `/${m[1]}`);
