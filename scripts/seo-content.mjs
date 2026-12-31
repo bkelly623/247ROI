@@ -4,7 +4,7 @@
 //   install  <article|page|qa> <file.json> [target-slug]   check, copy in, rebuild indexes
 //   index                                 rebuild indexes
 //   gate                                  scan every built page's visible text for junk
-import { readFileSync, writeFileSync, readdirSync, existsSync, statSync } from "node:fs";
+import { readFileSync, writeFileSync, readdirSync, existsSync, statSync, mkdirSync } from "node:fs";
 import { join, basename } from "node:path";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -140,6 +140,11 @@ else if (cmd === "gate") {
     const slug = kind === "qa" ? target : d.slug;
     if (!slug) { console.error("missing target slug"); process.exit(1); }
     writeFileSync(join(kind === "qa" ? FAQ : kind === "page" ? PAGES : ART, `${slug}.json`), JSON.stringify(d, null, 2) + "\n");
+    if (kind === "page") {
+      const dir = join(ROOT, "src/app", slug);
+      const tpl = readFileSync(join(ROOT, "src/app/ai-quote-follow-up/page.tsx"), "utf8").replaceAll("ai-quote-follow-up", slug);
+      if (!existsSync(dir)) { mkdirSync(dir); writeFileSync(join(dir, "page.tsx"), tpl); }
+    }
     index();
   }
   console.log(`OK ${kind === "qa" ? target ?? "" : d.slug}`);
