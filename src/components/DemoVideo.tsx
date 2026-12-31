@@ -33,7 +33,7 @@ export default function DemoVideo({ caption = true }: { caption?: boolean }) {
           <button
             type="button"
             onClick={() => ref.current?.play()}
-            className="absolute inset-0 flex items-center justify-center bg-black/25 transition hover:bg-black/10"
+            className="absolute inset-0 flex items-end justify-end p-5 transition hover:bg-white/5 sm:p-7"
             aria-label={`Play video: ${BID_DEMO.title}`}
             data-track-event="cta_click"
             data-track-label="Play bid demo"
