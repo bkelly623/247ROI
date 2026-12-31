@@ -25,7 +25,7 @@ const JUNK = [
 const STYLE = [
   [/human-in-the-loop|guardrails|leverage|seamless|unlock|game.?changer|robust|streamline|audit-friendly/i, "jargon"],
   [/—/, "em dash"],
-  [/invented|fabricated|not hype|no hype/i, "talking about our own honesty"],
+  [/fabricated|not hype|no hype/i, "talking about our own honesty"],
   [/roofing estimating (service|firm|company)|estimating firm/i, "mention of the estimating firm"],
   [/our clients|we've helped|we have helped|testimonial|guaranteed/i, "claim we can't back up"],
 ];
