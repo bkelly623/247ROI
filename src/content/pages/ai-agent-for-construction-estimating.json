@@ -1,0 +1,131 @@
+{
+  "slug": "ai-agent-for-construction-estimating",
+  "title": "AI Agent for Construction Estimating | 247ROI",
+  "description": "An AI agent for construction estimating sorts sub quotes into one table, marks missing scope, and holds every price until you approve it.",
+  "eyebrow": "Estimating",
+  "headline": "An AI agent for construction estimating that finds the gaps before you do.",
+  "subheadline": "It reads the PDFs, emails and spreadsheets your subs send, puts every number on one sheet and marks what they left out. You still set the price.",
+  "primaryKeyword": "AI agent for construction estimating",
+  "relatedKeywords": [
+    "construction bid automation",
+    "bid leveling automation",
+    "automated bid leveling"
+  ],
+  "buyerProblems": [
+    "Quotes land as PDFs, typed emails, and spreadsheets, and you spend the night lining them up by hand.",
+    "A sub leaves out demo, paint, or haul-off, and you only catch it after you send the number.",
+    "You are on a job when the last quote arrives, and the bid is due the next morning.",
+    "You want help sorting the bid. You do not want software that emails a customer a price on its own."
+  ],
+  "systemBuilds": [
+    "One bid table. PDF, email, or spreadsheet, each quote lands in the same rows against your scope list.",
+    "A gap check. Missing lines get marked so you can call the sub while there is still time.",
+    "Draft notes to subs that ask for the missing lines. The note waits until you approve the words.",
+    "A draft bid sheet with your allowances. Your estimator still picks the award and the price that goes out."
+  ],
+  "roiPoints": [
+    "Nights spent retyping quotes can go back to calling the jobs you actually want.",
+    "Missing scope shows up while you can still ask the sub, not after the crew is on site.",
+    "Every customer message and every price still waits for a person, so a bad number does not leave the shop."
+  ],
+  "exampleWorkflows": [
+    {
+      "title": "Bid day, quotes sorted as they land",
+      "caption": "Made-up example. City Board plus a $1,200 demo allowance is $13,100. Ridge Finish plus a $2,100 paint allowance is $13,675. A person still picks the winner.",
+      "steps": [
+        {
+          "label": "Quotes arrive",
+          "heading": "Three formats, five scope lines",
+          "rows": [
+            {
+              "name": "North Wall LLC",
+              "note": "PDF, 4 pages. Demo $1,200, studs and drywall $8,400, paint $2,100, doors $1,800, haul-off $450. Total $13,950"
+            },
+            {
+              "name": "City Board Co",
+              "note": "Typed in an email. Studs and drywall $7,900, paint $1,950, doors $1,650, haul-off $400. Total $11,900. No demo line"
+            },
+            {
+              "name": "Ridge Finish",
+              "note": "Spreadsheet. Demo $1,350, studs and drywall $8,100, doors $1,700, haul-off $425. Total $11,575. No paint line"
+            }
+          ]
+        },
+        {
+          "label": "AI employee",
+          "heading": "Same table, gaps marked",
+          "rows": [
+            {
+              "name": "North Wall LLC",
+              "note": "Covers demo, studs and drywall, paint, doors, and haul-off",
+              "status": "Complete",
+              "tone": "ok"
+            },
+            {
+              "name": "City Board Co",
+              "note": "No demo line on the quote",
+              "status": "1 gap",
+              "tone": "alert"
+            },
+            {
+              "name": "Ridge Finish",
+              "note": "No paint line on the quote",
+              "status": "1 gap",
+              "tone": "alert"
+            }
+          ]
+        },
+        {
+          "label": "Estimator",
+          "heading": "Makes the calls",
+          "rows": [
+            {
+              "name": "Email to City Board",
+              "note": "Asks for a demo price. Words: Hi, your quote is missing demo. Can you send that line by Tuesday noon? Thanks.",
+              "status": "Needs your OK",
+              "tone": "wait"
+            },
+            {
+              "name": "Allowances",
+              "note": "If they do not reply, demo $1,200 and paint $2,100, taken from the complete North Wall lines",
+              "status": "Your call",
+              "tone": "wait"
+            },
+            {
+              "name": "Leveled totals",
+              "note": "North Wall $13,950. City Board $13,100. Ridge Finish $13,675",
+              "status": "For review",
+              "tone": "wait"
+            },
+            {
+              "name": "Award",
+              "note": "Picked by a person. Lowest leveled is not an automatic win",
+              "status": "Your call",
+              "tone": "wait"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does an AI agent for construction estimating actually do?",
+      "answer": "It takes the quotes your subs already send and lines them up on one sheet against your scope list. If something is missing, it marks the gap and writes a short note asking for it. You approve the note, and you still pick who wins the work."
+    },
+    {
+      "question": "Will it send a bid or a price to my customer?",
+      "answer": "No. A person approves customer messages and prices. The agent can fill a draft bid sheet and flag gaps. Nothing with a dollar amount goes to a customer until you say yes. The same rule covers notes to subs. You read the words, then you send."
+    },
+    {
+      "question": "When should I not buy an AI agent for construction estimating?",
+      "answer": "Skip it if you only bid a few jobs a year, or if your quotes never come in writing. It also will not help if the real holdup is waiting on the owner. It fits when you bid often and the quotes show up in every format."
+    }
+  ],
+  "relatedPageSlugs": [
+    "construction-bid-automation",
+    "custom-ai-employee",
+    "ai-office-manager-for-contractors"
+  ],
+  "bidDemo": true
+}
