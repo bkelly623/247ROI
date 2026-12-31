@@ -3,6 +3,7 @@ import a0 from "./bid-leveling-automation.json";
 import a1 from "./contractor-office-tasks-for-ai-employee.json";
 import a2 from "./contractor-quote-follow-up-automation.json";
 import a3 from "./custom-ai-employee-vs-hiring-vs-software.json";
-import a4 from "./who-builds-ai-office-manager-for-contractors.json";
+import a4 from "./how-do-i-track-construction-bid-due-dates.json";
+import a5 from "./who-builds-ai-office-manager-for-contractors.json";
 
-export const EXTRA_ARTICLES: unknown[] = [a0, a1, a2, a3, a4];
+export const EXTRA_ARTICLES: unknown[] = [a0, a1, a2, a3, a4, a5];

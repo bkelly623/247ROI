@@ -1,0 +1,205 @@
+{
+  "slug": "how-do-i-track-construction-bid-due-dates",
+  "target": "/construction-bid-automation",
+  "title": "How Do I Track Construction Bid Due Dates?",
+  "description": "A simple way to track construction bid due dates, addenda, and missing forms, plus when an AI employee should keep the list for you.",
+  "eyebrow": "Bid tracking",
+  "primaryKeyword": "track construction bid due dates",
+  "secondaryKeywords": [
+    "construction bid automation",
+    "construction bid tracking",
+    "construction bid addenda"
+  ],
+  "buyer": "Contractors who get bid invites and lose track of due times, addenda, and missing forms.",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "summary": "A missed bid is often a tracking miss. Put every open invite on one list, check it on a short weekly schedule, and hand the list off when invites hit more than one inbox, addenda show up after hours, or you find the due date the night before.",
+  "keyTakeaways": [
+    "Write the due day and the clock time, plus who owns the bid and what is still missing.",
+    "Check the list Monday, Wednesday, the weekday before it is due, and on the due day.",
+    "A wall sheet is enough for a few bids a month. Hand the tracking job off when invites hit more than one inbox."
+  ],
+  "sections": [
+    {
+      "heading": "Why bid due dates slip",
+      "body": [
+        "A bid invite lands on Monday. The estimator is already on a site. The PDF sits in email. On Thursday an addendum comes in. Nobody writes it on the job. On Friday the bid is due at 2 p.m., and the takeoff is half done.",
+        "That is a tracking miss. You cannot send a bid you never finished, and you cannot finish a bid you forgot was due.",
+        "You can price the work and still miss the date. The due time, the addendum, or a missing form lived in one inbox. When that person is on a job, the bid waits."
+      ]
+    },
+    {
+      "heading": "One list for every open bid",
+      "body": [
+        "Use one list. Email, a group text, and a whiteboard drift apart by Wednesday.",
+        "For each invite, write the job name, who sent it, the due day and time, who is pricing it, bid or pass, and what is still missing. If an addendum arrives, put it on that same row the same day. If the due time moves, change the row.",
+        "Write the clock time with the weekday. A bid due at 10 a.m. is already late if you planned to send it after lunch.",
+        "Pass fast. If the job is too far, the crew is booked, or the scope is not yours, mark it pass. Starting a takeoff you will not send is how the real bids get late."
+      ],
+      "table": {
+        "head": [
+          "What to write down",
+          "Why it matters",
+          "Made-up example"
+        ],
+        "rows": [
+          [
+            "Job name",
+            "You will have more than one bid open",
+            "West Ave. school wing"
+          ],
+          [
+            "Due day and time",
+            "The weekday alone hides a morning deadline",
+            "Friday, 10 a.m."
+          ],
+          [
+            "Owner of the bid",
+            "Someone has to finish it",
+            "Marco is pricing it"
+          ],
+          [
+            "Bid or pass",
+            "Skip takeoffs you will not send",
+            "Pass: too far to staff"
+          ],
+          [
+            "Still missing",
+            "Walkthrough notes, bond, insurance, addenda",
+            "Addendum 2 not priced yet"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What to do each week",
+      "body": [
+        "You do not need a long meeting. You need the same looks every week.",
+        "Monday morning: every bid due this week and next week needs an owner. No owner means it is not being priced.",
+        "On Wednesday, check addenda, questions, and missing forms. If the scope is unclear, ask that day.",
+        "The weekday before it is due, get the package together. A person reviews the price. One person is named to submit it. Write how they want it sent.",
+        "On the due day, send it early enough to fix a bad file or a bounce."
+      ],
+      "visual": {
+        "title": "Monday morning bid board",
+        "caption": "Example only, using made-up jobs and names.",
+        "steps": [
+          {
+            "label": "The list",
+            "heading": "Bids due soon",
+            "rows": [
+              {
+                "name": "West Ave. school wing",
+                "note": "Due Friday, 10 a.m."
+              },
+              {
+                "name": "Oak St. tenant fit-out",
+                "note": "Due next Tuesday, 2 p.m."
+              },
+              {
+                "name": "River Rd. warehouse",
+                "note": "Due Thursday, 4 p.m."
+              }
+            ]
+          },
+          {
+            "label": "Still open",
+            "heading": "What is missing",
+            "rows": [
+              {
+                "name": "West Ave.",
+                "note": "Addendum 2 not priced"
+              },
+              {
+                "name": "Oak St.",
+                "note": "Insurance form missing"
+              },
+              {
+                "name": "River Rd.",
+                "note": "Pass: crew is booked"
+              }
+            ]
+          },
+          {
+            "label": "You",
+            "heading": "Two minutes",
+            "rows": [
+              {
+                "name": "West Ave.",
+                "note": "Price addendum today",
+                "status": "Needs your OK",
+                "tone": "wait"
+              },
+              {
+                "name": "Oak St.",
+                "note": "Send the form",
+                "status": "Needs your OK",
+                "tone": "wait"
+              },
+              {
+                "name": "River Rd.",
+                "note": "Marked pass",
+                "status": "No bid",
+                "tone": "alert"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "When a notebook is enough",
+      "body": [
+        "If you bid a few jobs a month and one person sees every invite, a wall sheet can work. Keep it if every due date is visible and every addendum makes the sheet.",
+        "It fails when invites hit more than one inbox, addenda show up after hours, or you find the due date the night before. Then hand off the tracking job.",
+        "An AI employee can watch for new invites and addenda, keep due dates on one board, and flag what is still missing. It should not send a price by itself. 247ROI builds custom AI employees for trades and service companies, based in the Philadelphia area. We start with one job. A person approves customer messages and prices.",
+        "See how this fits on [construction bid automation](/construction-bid-automation). If you are still picking the first office job, start with [what your business should automate first](/what-should-my-business-automate-first)."
+      ]
+    },
+    {
+      "heading": "What is the ROI?",
+      "body": [
+        "Look back 90 days. Count bids you meant to send and did not, because the date slipped or the package was not ready.",
+        "Made-up example. Say 8 bids slipped. You never competed for those 8. You usually win 1 out of 4 bids you send, so that is 2 jobs you likely would have won. At $18,000 a job, that is $36,000. Use your own count, win rate, and job size.",
+        "Try the same idea on the [AI employee ROI calculator](/ai-employee-roi-calculator).",
+        "If you missed one small bid and the rest went out on time, a sheet of paper is enough."
+      ]
+    },
+    {
+      "heading": "Start this week",
+      "body": [
+        "Pull every invite from the last 30 days. Put due day, time, owner, bid or pass, and missing items on one list. By Wednesday, bid or pass on each open job.",
+        "If that list is a mess, [tell us how bid invites come in now](/contact). We will tell you if this one job is worth handing to an [AI employee](/ai-employees)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How far ahead should I track construction bid due dates?",
+      "answer": "Keep every open bid on the same list. On Monday, look at this week and next week. Leave later bids on the list so an addendum does not get lost while you wait."
+    },
+    {
+      "question": "What should I do when a construction bid addendum comes in?",
+      "answer": "Put it on the same row as the bid the same day. Check whether the due time changed, whether the drawings changed, and whether your price still holds. Leave the addendum in email and the row goes stale."
+    },
+    {
+      "question": "Can AI track construction bid due dates for me?",
+      "answer": "Yes. An AI employee can watch for invites and addenda, keep the due dates on one board, and flag what is still missing. At 247ROI a person still approves customer messages and prices."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Construction bid automation",
+      "href": "/construction-bid-automation"
+    },
+    {
+      "label": "AI employees",
+      "href": "/ai-employees"
+    },
+    {
+      "label": "AI employee ROI calculator",
+      "href": "/ai-employee-roi-calculator"
+    }
+  ]
+}
