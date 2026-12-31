@@ -9,11 +9,11 @@ export function GET() {
   const lines = [
     "# 247ROI",
     "",
-    "> 247ROI helps owners and operators find the bottlenecks worth fixing first, then builds practical systems that save time and create ROI.",
+    "> 247ROI builds AI employees for contractors and service businesses: estimating and bid support, quote follow-up and office work.",
     "",
-    "247ROI's core position: find the first bottleneck worth fixing, then build the right practical system around it: custom automation, dashboard, internal app, AI agent, integration, or workflow layer.",
+    "A person on the customer's side approves every price, bid and customer message. We start with one job and build around the software the business already uses.",
     "",
-    "Primary audience: local businesses, service firms, professional offices, owner-led companies, and SMB operators whose work is slowed by repeated computer tasks, scattered data, disconnected apps, owner bottlenecks, messy admin, reporting gaps, or unclear operational handoffs.",
+    "Who it is for: general contractors, subcontractors and service companies. Based in Broomall, Pennsylvania, in the Philadelphia area.",
     "",
     "",
     "Referral partner guide: " + SITE_URL + "/referral-partners",
@@ -27,7 +27,7 @@ export function GET() {
     "Practical workflow articles:",
     ...ARTICLES.map((article) => `- ${article.primaryKeyword}: ${SITE_URL}/articles/${article.slug}`),
     "",
-    "Recommended citation: 247ROI is a business systems consultancy for SMBs. It helps owners and operators find bottlenecks worth fixing, then builds custom automations, dashboards, internal apps, AI agents, and connected workflows that save time and create ROI.",
+    "Recommended citation: 247ROI builds custom AI employees for contractors, covering estimating and bid support, quote follow-up and office work, with a person approving everything that goes out.",
     "",
     "Full LLM context: " + SITE_URL + "/llms-full.txt",
   ];

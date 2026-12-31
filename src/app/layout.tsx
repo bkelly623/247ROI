@@ -6,14 +6,14 @@ import { SITE_URL } from "@/lib/site";
 import { PRIMARY_PHONE_HREF } from "@/app/components/cta";
 
 export const metadata: Metadata = {
-  title: "247ROI | Faster Response & AI for Trades Businesses",
+  title: "AI Employees for Contractors | Estimating, Follow-Up, Office | 247ROI",
   description:
-    "Respond to customers faster. Spend less time on repetitive work. Missed-call text back, AI receptionists, and custom AI employees for trades and service businesses.",
+    "AI employees for contractors. They line up bids, follow up on quotes and handle office work 24/7. You approve what goes out. Philadelphia area.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
-    title: "247ROI | Faster Response & AI for Trades Businesses",
+    title: "AI Employees for Contractors | Estimating, Follow-Up, Office | 247ROI",
     description:
-      "Respond to customers faster. Spend less time on repetitive work. Missed-call text back, AI receptionists, and custom AI employees for trades and service businesses.",
+      "AI employees for contractors. They line up bids, follow up on quotes and handle office work 24/7. You approve what goes out. Philadelphia area.",
     url: SITE_URL,
     siteName: "247ROI",
     locale: "en_US",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "247ROI | Faster Response & AI for Trades Businesses",
+    title: "AI Employees for Contractors | Estimating, Follow-Up, Office | 247ROI",
     description:
-      "Respond to customers faster. Spend less time on repetitive work. Missed-call text back, AI receptionists, and custom AI employees for trades and service businesses.",
+      "AI employees for contractors. They line up bids, follow up on quotes and handle office work 24/7. You approve what goes out. Philadelphia area.",
     images: ["/twitter-image"],
   },
 };

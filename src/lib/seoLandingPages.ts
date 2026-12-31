@@ -23,6 +23,8 @@ export type SeoLandingPage = {
   proofCaptures?: { src: string; alt: string; caption: string }[];
   /** Buyer ROI framing — answers “What’s the ROI?” directly (Search Console learnings). */
   roiPoints?: string[];
+  /** Shows the bid demo video in the first screen. */
+  bidDemo?: boolean;
 };
 
 const CORE_LANDING_PAGES: SeoLandingPage[] = [
@@ -704,12 +706,10 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
   {
     slug: "custom-ai-employee",
     title: "Custom AI Employee for Small Business | 247ROI",
-    description:
-      "Custom AI employee software for trades and service small businesses—lead response, follow-up, estimating support, ops—with guardrails and human-in-the-loop.",
-    eyebrow: "Custom AI employee for small business",
-    headline: "Custom AI employee for small business.",
-    subheadline:
-      "247ROI builds custom AI employee software for trades and service contractors—not generic widgets. Defined roles for lead response, follow-up, estimating support, and ops handoffs on your tools and rules, with guardrails, audit trails, and human-in-the-loop approval where it matters.",
+    description: "A custom AI employee for small business, built around how you already work. It does the repeat computer jobs 24/7 and asks before anything goes out.",
+    eyebrow: "Built for your business",
+    headline: "A custom AI employee for the job nobody has time for.",
+    subheadline: "Every small business has one. The report, the inbox, the copying from one screen to another. Tell us what it is and we will build an AI employee that does it your way, 24/7.",
     primaryKeyword: "custom AI employee for small business",
     relatedKeywords: [
       "custom AI employee software",
@@ -730,25 +730,18 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
     ],
     relatedOfferSlugs: ["ai-operations-coordinator", "ai-follow-up-agent", "ai-estimator"],
     buyerProblems: [
-      "Leads hit email, text, and web forms while you are on a job site—not at a desk.",
-      "Quotes and job details spread across photos, threads, and sticky notes.",
-      "Follow-up dies because today’s emergency wins.",
-      "CRM, calendar, and what actually happened on the job rarely line up—the same computer steps repeat with no clear owner.",
+      "Someone copies the same information between two programs every day.",
+      "The owner is the only one who knows how it gets done.",
+      "You pay for five apps and still use a spreadsheet to hold it together.",
+      "It is too much for the people you have and not enough to hire for."
     ],
     systemBuilds: [
-      "Lead response: intake from forms and messages, urgency routing, summaries for your team",
-      "Follow-up: new leads, stale estimates, reminders, reactivation queues",
-      "Estimating support: job detail gathering, photo and note organization, quote-ready packets for human review",
-      "Ops and handoffs: inbox triage, CRM update prep, daily operating queue, status summaries for the owner",
-      "Custom build around your inputs, rules, outputs, and workflow proof—not a one-size boxed login",
-      "Guardrails and human-in-the-loop steps for pricing, sensitive replies, exceptions, and final send",
-    ],
-    proofCaptures: [
-      {
-        src: "/seo-proof/command-center-team.webp",
-        alt: "247ROI command center team page listing active AI employees including Nova",
-        caption: "Our command center Team page — live roster of AI employees and weekly status.",
-      },
+      "Learns the steps from you, the way a new hire would",
+      "Works in the email, spreadsheets and programs you already use",
+      "Starts by itself when something comes in, day or night",
+      "Knows when to stop and ask a person",
+      "Keeps a record of what it did and when",
+      "Takes on a second job once the first one is running well"
     ],
     exampleWorkflows: [
       {
@@ -774,27 +767,28 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
       },
     ],
     roiPoints: [
-      "Recovered revenue from faster lead response and quote follow-up — often the first measurable win on a lean team.",
-      "Owner and estimator hours returned from inbox triage, CRM prep, and repetitive computer steps your crew was doing after hours.",
-      "Fewer dropped handoffs when lead response, follow-up, and estimating support share one managed workflow with clear approvals.",
-      "A scoped first build (~90 days) with guardrails and human-in-the-loop — you decide expand, tune, or stop based on workflow proof, not hype.",
+      "Hours back every week on work that never needed a person.",
+      "Work that gets done the same way every time.",
+      "One less thing that stops when you go on vacation.",
+      "You find out quickly if it is worth it, because we start with one job."
     ],
     faqs: [
       {
-        question: "What is a custom AI employee for small business?",
-        answer:
-          "It is custom AI employee software that runs defined computer-based workflows for your trades or service company—lead response, follow-up, estimating support, and ops—inside your tools, with guardrails and human approval where judgment matters.",
+        "question": "What is a custom AI employee?",
+        "answer": "It is software built to do one job in your business from start to finish. It reads what comes in, follows your rules, does the work in your programs and asks a person when it is not sure."
       },
       {
-        question: "Is this just ChatGPT or another app subscription?",
-        answer:
-          "No. Generic AI tools draft text but do not own a connected workflow. 247ROI builds a managed system with inputs, rules, outputs, and human-in-the-loop control tied to how your small business actually operates.",
+        "question": "What kind of work can it do?",
+        "answer": "Repeat work on a computer that you could explain to a new hire in a few minutes. Sorting email, reading documents, filling in records, writing replies and putting reports together are good examples."
       },
       {
-        question: "Will the AI quote jobs or message customers without us?",
-        answer:
-          "No. 247ROI designs approval steps so your team reviews pricing, customer commitments, sensitive messages, and exceptions before anything final goes out.",
+        "question": "What can't it do?",
+        "answer": "Anything that needs hands, a face or real judgment. It should not make final calls on price, hiring or an angry customer."
       },
+      {
+        "question": "How much does a custom AI employee cost?",
+        "answer": "It depends on the job, how many programs it works in and how much it handles. We look at the work first and give you a price before we build anything."
+      }
     ],
   },
   {
@@ -802,10 +796,9 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
     title: "AI Office Manager for Contractors | 247ROI",
     description:
       "An AI office manager for contractors that handles lead replies, quote follow-up and estimate prep. Built around your tools. You approve what goes out.",
-    eyebrow: "AI office manager for contractors",
-    headline: "AI office manager for contractors.",
-    subheadline:
-      "247ROI builds custom AI employee software for trades and service contractors—lead response, follow-up, estimating support, inbox triage, CRM updates, and daily ops handoffs on your tools and rules, with guardrails, audit trails, and human-in-the-loop approval where it matters.",
+    eyebrow: "Office manager",
+    headline: "An AI office manager for contractors who run the office from the truck.",
+    subheadline: "It reads what came in overnight, answers the easy stuff, updates the job records and hands you a short list in the morning. Nothing goes to a customer until you say so.",
     primaryKeyword: "AI office manager for contractors",
     relatedKeywords: [
       "contractor office automation",
@@ -824,25 +817,18 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
     ],
     relatedOfferSlugs: ["ai-operations-coordinator", "ai-follow-up-agent", "ai-estimator"],
     buyerProblems: [
-      "Leads come in while nobody is at a desk.",
-      "Estimates and job details sit in texts, email, photos, and spreadsheets.",
-      "Follow-up slips because the day job wins.",
-      "CRM, calendar, and notes never quite match what actually happened on the job.",
+      "Leads come in while you are on a roof or under a sink.",
+      "Job details are spread across texts, emails, photos and a notebook.",
+      "You do the paperwork after dinner.",
+      "Things slip, and you hear about it from the customer."
     ],
     systemBuilds: [
-      "Lead response: intake from forms and messages, urgency routing, summaries for your team",
-      "Follow-up: new leads, stale estimates, reminders, reactivation queues",
-      "Estimating support: job detail gathering, photo and note organization, quote-ready packets for human review",
-      "Ops and handoffs: inbox triage, CRM update prep, daily operating queue, status summaries for the owner",
-      "Custom build around your inputs, rules, outputs, and workflow proof—not a one-size boxed login",
-      "Guardrails and human-in-the-loop steps for pricing, sensitive replies, exceptions, and final send",
-    ],
-    proofCaptures: [
-      {
-        src: "/seo-proof/nova-seo-dashboard.webp",
-        alt: "Nova SEO employee focus keyword dashboard in the 247ROI command center",
-        caption: "The dashboard for the AI employee that runs our own search marketing.",
-      },
+      "Sorts new leads and puts the urgent ones on top",
+      "Writes replies in your words, ready to approve",
+      "Pulls photos, notes and measurements into one place for each job",
+      "Keeps customer and job records up to date",
+      "Checks the calendar and suggests times for site visits",
+      "Sends you one short list each morning: what came in, what is done, what needs you"
     ],
     exampleWorkflows: [
       {
@@ -868,27 +854,28 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
       },
     ],
     roiPoints: [
-      "More jobs won from consistent lead response and follow-up while estimators stay on site instead of drowning in inbox triage.",
-      "Labor saved on daily queue prep, CRM updates, and status summaries — work that used to pile up on the owner after dinner.",
-      "Estimate throughput improves when job details, photos, and notes arrive organized for human review instead of scattered across threads.",
-      "Controlled rollout: drafts and handoffs stop at human approval for pricing, promises, and customer-facing messages.",
+      "Customers hear back the same day, even when you are on a job.",
+      "Your evenings back.",
+      "Fewer jobs lost because somebody forgot.",
+      "The person in your office gets to do the work that needs a person."
     ],
     faqs: [
       {
-        question: "What is an AI office manager for contractors?",
-        answer:
-          "It is custom AI employee software that runs defined back-office workflows for your contracting or service business—lead response, follow-up, estimating support, and ops handoffs—inside your tools, with guardrails and human approval where judgment matters.",
+        "question": "What is an AI office manager for contractors?",
+        "answer": "It is an AI employee that handles the computer side of running the office. It reads incoming leads and emails, writes replies, updates job records and gives you a daily list. A person approves anything that goes to a customer."
       },
       {
-        question: "Is this the same as hiring a virtual assistant or buying ChatGPT?",
-        answer:
-          "No. A VA helps when you delegate tasks manually. Generic AI tools draft text but do not own a connected workflow. 247ROI builds a managed system with inputs, rules, outputs, and human-in-the-loop control tied to your business.",
+        "question": "Can it replace my office manager?",
+        "answer": "It can take a lot of the repeat work off them. It cannot calm down an upset customer or make a judgment call. It works best next to a good person."
       },
       {
-        question: "Does the AI send prices or promise job dates without us?",
-        answer:
-          "No. 247ROI designs approval steps so your team reviews pricing, customer commitments, sensitive messages, and exceptions before anything final goes out.",
+        "question": "What does it need to get started?",
+        "answer": "Access to where the work comes in, usually email, your website form and your calendar. We start with one job, like lead replies, and add more once that works."
       },
+      {
+        "question": "What if it gets something wrong?",
+        "answer": "It will sometimes, especially early on. That is why you approve messages, and why it asks when it is not sure. You can also look back at everything it did."
+      }
     ],
   },
   {
@@ -896,10 +883,9 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
     title: "AI Quote Follow-Up for Contractors | 247ROI",
     description:
       "AI quote follow-up for contractors. It tracks every open estimate, writes the next message and waits for your OK, so good quotes stop going cold.",
-    eyebrow: "AI quote follow-up for contractors",
-    headline: "AI quote follow-up for contractors.",
-    subheadline:
-      "247ROI builds custom AI employee software that keeps estimates from going cold—stale quote queues, context-ready follow-up drafts, routing, and CRM handoffs on your tools and rules, with guardrails, audit trails, and human-in-the-loop approval before anything customer-facing goes out.",
+    eyebrow: "Quote follow-up",
+    headline: "AI quote follow-up for contractors who are too busy to chase.",
+    subheadline: "You drove out, measured and priced it. Then a pump failed and nobody called back. Our AI employee remembers every open quote, writes the next message and waits for your OK.",
     primaryKeyword: "AI quote follow-up for contractors",
     relatedKeywords: [
       "estimate follow up automation",
@@ -918,25 +904,18 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
     ],
     relatedOfferSlugs: ["ai-follow-up-agent", "ai-estimator", "ai-operations-coordinator"],
     buyerProblems: [
-      "You spend time on a detailed estimate, then the customer ghosts or shops other quotes.",
-      "You mean to follow up on Tuesday; Tuesday becomes never because a job blew up.",
-      "Half-sent proposals sit in email drafts, texts, or your CRM with no clear next step.",
-      "New leads get attention while old quotes—the ones closest to money—get buried.",
+      "Quotes go out and you never hear back.",
+      "You meant to call Tuesday. It is now two weeks later.",
+      "Nobody can say how many quotes are open, or what they add up to.",
+      "New leads get the attention while the nearly sold ones sit."
     ],
     systemBuilds: [
-      "Stale estimate queues: flags quotes past your follow-up window, grouped by job type and size",
-      "Context-ready outreach: drafts follow-ups that reference scope, photos, or notes—not generic check-ins",
-      "Routing and handoffs: sends hot replies to the estimator or owner; parks tire-kickers per your rules",
-      "CRM and ops sync: prep for status updates, next-touch dates, and daily follow-up lists",
-      "Connected to lead response, estimating support, and daily ops where those workflows share tools",
-      "Human-in-the-loop approval before customer-facing messages, pricing, or commitments",
-    ],
-    proofCaptures: [
-      {
-        src: "/seo-proof/seo-weekly-summary.webp",
-        alt: "Weekly Telegram-style summary from the SEO AI employee focus sprint",
-        caption: "The weekly report our own search marketing AI employee sends us.",
-      },
+      "Keeps one list of every open quote, how old it is and what it is worth",
+      "Writes each check-in using that customer's job, not a form letter",
+      "Runs on your schedule. Day 2, 7, 14 and 30 suits most shops",
+      "Stops when the customer answers and tells you to call",
+      "Asks why when you lose one, and keeps the answer",
+      "Updates the customer record so the next person knows where it stands"
     ],
     exampleWorkflows: [
       {
@@ -962,38 +941,37 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
       },
     ],
     roiPoints: [
-      "Closed jobs from estimates that would have gone cold — follow-up is often the highest-ROI workflow on a busy estimating team.",
-      "Estimator time protected: context-ready drafts instead of re-reading old threads before every touch.",
-      "Pipeline clarity when stale quotes surface in a daily queue with next-touch dates synced toward your CRM.",
-      "No blast-and-pray automation — human approval before anything customer-facing or price-related goes out.",
+      "One saved job can cover a lot of follow-up. You already paid to price it.",
+      "A clear number for how much is sitting in open quotes.",
+      "No more nights spent digging through old texts and emails.",
+      "Straight answers from customers, even when the answer is no."
     ],
     faqs: [
       {
-        question: "What is AI quote follow-up for contractors?",
-        answer:
-          "It is custom AI employee software that runs defined follow-up workflows after you send estimates—inside your tools, with guardrails and human approval before customer-facing messages, pricing, or commitments go out.",
+        "question": "How does AI quote follow-up work?",
+        "answer": "It watches for quotes you send, counts the days, and writes the next message using the details of that job. You read it, change it if you want and approve it. When the customer replies, it stops and tells you."
       },
       {
-        question: "Will it nag every lead or sound like a robot?",
-        answer:
-          "No. 247ROI builds around your rules: which quotes get touched, tone, timing, and what must stop for a person. Drafts are meant to be reviewed, not blasted on autopilot.",
+        "question": "Will it pester my customers?",
+        "answer": "No. You choose how many times it checks in and how far apart. Four messages over a month is plenty for most jobs."
       },
       {
-        question: "Is this separate from lead response and estimating support?",
-        answer:
-          "Often it connects to them. The same custom AI employee approach covers lead response, follow-up, estimating support, and ops on the computer—scoped as one or more workflows, not disconnected apps.",
+        "question": "Will it sound like a robot?",
+        "answer": "It should sound like you. We set it up using messages you have already sent, and nothing goes out until you approve it."
       },
+      {
+        "question": "Does it work with the software I send quotes from?",
+        "answer": "Often, yes. If your quotes go out by email, we can usually work from that. We check your setup first and tell you plainly if it will not work."
+      }
     ],
   },
   {
     slug: "construction-bid-automation",
-    title: "Construction Bid Automation | 247ROI",
-    description:
-      "AI estimating and construction bid automation for commercial contractors—bid invite intake, takeoff assistance, bid leveling, and follow-up—with guardrails and human-in-the-loop.",
-    eyebrow: "Construction bid automation",
-    headline: "Construction bid automation for commercial contractors.",
-    subheadline:
-      "247ROI builds custom AI employee software for commercial and trades estimating teams—bid invite intake, takeoff assistance, bid leveling prep, and post-bid follow-up on your tools and rules, with guardrails, audit trails, and human-in-the-loop approval before numbers or commitments go out.",
+    title: "Construction Bid Automation: AI for Estimating | 247ROI",
+    description: "Construction bid automation for GCs and subs. An AI employee reads invites and quotes, finds missing scope and chases answers. Watch it work.",
+    eyebrow: "Estimating and bids",
+    headline: "Construction bid automation that catches what the low bidder left out.",
+    subheadline: "Our AI employee reads every invite, addendum and sub quote. It lines them up on the same scope and shows you what is missing before you carry the number. Your estimator still sets the price.",
     primaryKeyword: "construction bid automation",
     relatedKeywords: [
       "bid automation",
@@ -1012,25 +990,18 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
     ],
     relatedOfferSlugs: ["ai-estimator", "ai-follow-up-agent", "ai-operations-coordinator"],
     buyerProblems: [
-      "Bid invites land in email and portals while estimators are on other jobs — deadlines get missed before work starts.",
-      "Takeoff notes, addenda, and subs’ numbers sit in folders and threads with no single leveling view.",
-      "Bid follow-up after submit is inconsistent; owners find out they lost when it is too late to learn why.",
-      "The same copy-paste steps repeat for every pursuit — intake, scope check, folder setup, leveling sheet prep.",
+      "Six subs send six quotes in six formats, all on the afternoon the bid is due.",
+      "The exclusion that costs you money is on page two, item four.",
+      "An addendum lands Thursday and only one person sees it.",
+      "You pass on good jobs because nobody had time to look."
     ],
     systemBuilds: [
-      "Bid invite intake: capture deadlines, GC contacts, addenda flags, and pursuit routing from email and portals",
-      "Takeoff assistance: organize plans, specs, and notes into estimate-ready packets for human review",
-      "Bid leveling prep: normalize subs’ quotes into a review queue with variance flags — humans decide awards",
-      "Post-bid follow-up: pursuit status, GC touchpoints, and re-bid reminders tied to your pipeline rules",
-      "Connected to quote follow-up, lead response, and ops handoffs where those workflows share tools",
-      "Human-in-the-loop approval before customer pricing, commitments, or outbound bid messages",
-    ],
-    proofCaptures: [
-      {
-        src: "/seo-proof/nova-seo-dashboard.webp",
-        alt: "Nova SEO focus dashboard showing construction bid automation as an active keyword",
-        caption: "An AI employee we run ourselves: the dashboard for our own search marketing.",
-      },
+      "Puts every invite on one list with the due time, the site walk and who has it",
+      "Files plans, specs and addenda, and tells you what changed",
+      "Lines up sub quotes side by side, one row for each scope item",
+      "Flags missing scope, separate prices, skipped addenda and bad math",
+      "Writes the email to the sub asking about each gap",
+      "Follows up with the GC after you submit, then logs whether you won"
     ],
     exampleWorkflows: [
       {
@@ -1059,28 +1030,30 @@ const CORE_LANDING_PAGES: SeoLandingPage[] = [
       },
     ],
     roiPoints: [
-      "More pursuits submitted on time — fewer blown deadlines from invites that sat unread in a shared inbox.",
-      "Estimator capacity unlocked when intake, folder setup, and packet prep stop eating the first hour of every bid.",
-      "Better bid decisions when leveling prep surfaces outliers early — humans still award subs and set price.",
-      "Pipeline revenue protected with structured post-bid follow-up instead of guessing which pursuits went quiet.",
+      "Fewer jobs won with a hole in the number.",
+      "Hours back on bid day, when your estimator can least spare them.",
+      "More bids out the door with the same people.",
+      "A record of who won, at what price and why, so the next bid is smarter."
     ],
     faqs: [
       {
-        question: "What is construction bid automation?",
-        answer:
-          "It is custom AI employee software that runs defined estimating and pursuit workflows—bid invite intake, takeoff assistance, leveling prep, and follow-up—inside your tools, with guardrails and human approval before pricing or commitments go out.",
+        "question": "What is construction bid automation?",
+        "answer": "It is software that does the reading, sorting and chasing around a bid. Ours reads invites, plans, addenda and sub quotes, shows what is missing, and writes the follow-up emails. A person still sets the price and submits the bid."
       },
       {
-        question: "Does this replace our estimators or auto-submit bids?",
-        answer:
-          "No. 247ROI automates repeatable computer work and prepares review-ready packets. Your team still judges scope, numbers, subs, and final bid decisions.",
+        "question": "Does it replace my estimator?",
+        "answer": "No. It takes the reading and copying off their desk. Your estimator decides scope, allowances, which sub to carry and the final number."
       },
       {
-        question: "How is this different from generic takeoff software?",
-        answer:
-          "Boxed takeoff tools focus on quantity extraction. 247ROI connects pursuit intake, handoffs, leveling prep, CRM updates, and follow-up across the way your commercial team already works—scoped as managed workflows, not another disconnected login.",
+        "question": "Can it read quotes in different formats?",
+        "answer": "Yes. In the demo on this page it reads an email, two PDFs and a spreadsheet. Handwritten or badly scanned quotes are less reliable, so those get flagged for a person."
       },
+      {
+        "question": "Do we need Procore or another big system first?",
+        "answer": "No. We can work from email, shared folders and spreadsheets. If you already use bidding software, we check what it allows before we promise a connection."
+      }
     ],
+    bidDemo: true,
   },
   {
     slug: "custom-business-dashboard",

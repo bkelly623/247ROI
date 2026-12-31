@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { bidDemoJsonLd } from "@/lib/bidDemo";
 import SeoLandingPage from "@/components/SeoLandingPage";
 import { getSeoLandingPage, seoPageJsonLd } from "@/lib/seoLandingPages";
 
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 export default function RoutePage() {
   return (
     <>
-      {seoPageJsonLd(page).map((item, index) => (
+      {[...seoPageJsonLd(page), bidDemoJsonLd()].map((item, index) => (
         <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(item) }} />
       ))}
       <SeoLandingPage page={page} />

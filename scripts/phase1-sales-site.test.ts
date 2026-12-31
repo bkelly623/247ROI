@@ -15,7 +15,7 @@ assert.equal(HERO_PRIMARY_CTA_LABEL, "Talk to us");
 assert.match(MISSED_CALL_TEXT_BACK_PRICING.headline, /\$97\/mo/);
 
 const home = read("src/components/HomePage.tsx");
-assert.match(home, /Respond to customers faster/);
+assert.match(home, /AI employees for contractors/);
 assert.doesNotMatch(home, /998-7247/);
 assert.doesNotMatch(home, /Call the AI demo/i);
 

@@ -1,41 +1,44 @@
-/** Shared nav/footer structure — two service groups site-wide. */
+/** Shared menu and footer. AI employees and estimating lead; phone tools live in the footer only. */
 
-export const SERVICE_GROUP_INQUIRIES = {
-  title: "Get more from incoming inquiries",
-  links: [
-    { label: "Missed-call text back", href: "/missed-call-text-back" },
-    { label: "AI receptionist", href: "/ai-employees/ai-receptionist" },
-    { label: "Lead follow-up", href: "/ai-lead-response-system" },
-    { label: "Booking & review requests", href: "/missed-call-text-back#booking-reviews" },
-  ],
-} as const;
-
-export const SERVICE_GROUP_OPERATIONS = {
-  title: "Make the business easier to run",
-  links: [
-    { label: "Workflow automation & integrations", href: "/workflow-automation-consultant" },
-    { label: "Dashboards & client portals", href: "/custom-business-dashboard" },
-    { label: "Custom software & AI assistants", href: "/internal-tools-for-small-business" },
-    { label: "AI agents for business", href: "/ai-agents-for-business" },
-  ],
-} as const;
-
-/** Focus target landing pages — custom AI employees for trades/service businesses. */
 export const SERVICE_GROUP_AI_EMPLOYEES = {
   title: "AI employees",
   links: [
-    { label: "Custom AI employees", href: "/custom-ai-employee" },
-    { label: "AI office manager for contractors", href: "/ai-office-manager-for-contractors" },
-    { label: "AI quote follow-up for contractors", href: "/ai-quote-follow-up" },
-    { label: "Construction bid automation", href: "/construction-bid-automation" },
+    { label: "Estimating and bids", href: "/construction-bid-automation" },
+    { label: "Quote follow-up", href: "/ai-quote-follow-up" },
+    { label: "Office manager", href: "/ai-office-manager-for-contractors" },
+    { label: "Built for your business", href: "/custom-ai-employee" },
     { label: "All AI employee roles", href: "/ai-employees" },
   ],
 } as const;
 
+export const SERVICE_GROUP_OPERATIONS = {
+  title: "Custom builds",
+  links: [
+    { label: "Workflow automation", href: "/workflow-automation-consultant" },
+    { label: "Dashboards and portals", href: "/custom-business-dashboard" },
+    { label: "Internal tools", href: "/internal-tools-for-small-business" },
+    { label: "What to automate first", href: "/what-should-my-business-automate-first" },
+  ],
+} as const;
+
+/** Footer only. */
+export const SERVICE_GROUP_INQUIRIES = {
+  title: "Phone and lead tools",
+  links: [
+    { label: "Missed-call text back", href: "/missed-call-text-back" },
+    { label: "AI receptionist", href: "/ai-employees/ai-receptionist" },
+    { label: "Lead response", href: "/ai-lead-response-system" },
+  ],
+} as const;
+
+export const MENU_GROUPS = [SERVICE_GROUP_AI_EMPLOYEES, SERVICE_GROUP_OPERATIONS] as const;
+export const FOOTER_GROUPS = [SERVICE_GROUP_AI_EMPLOYEES, SERVICE_GROUP_OPERATIONS, SERVICE_GROUP_INQUIRIES] as const;
+
 export const PRIMARY_NAV_LINKS = [
-  { name: "Missed-call text back", href: "/missed-call-text-back" },
-  { name: "AI receptionist", href: "/ai-employees/ai-receptionist" },
-  { name: "Custom software", href: "/internal-tools-for-small-business" },
+  { name: "Estimating and bids", href: "/construction-bid-automation" },
+  { name: "Quote follow-up", href: "/ai-quote-follow-up" },
+  { name: "Office manager", href: "/ai-office-manager-for-contractors" },
+  { name: "Articles", href: "/articles" },
   { name: "About", href: "/about" },
 ] as const;
 
@@ -49,6 +52,7 @@ export const FOOTER_COMPANY = {
 
 export const FOOTER_COMPANY_LINKS = [
   { label: "FAQ", href: "/faq" },
+  { label: "Articles", href: "/articles" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
   { label: "Client login", href: CLIENT_LOGIN_HREF },

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, SearchCheck, Sparkles, Target } from "lucide-react";
+import DemoVideo from "@/components/DemoVideo";
 import WorkflowVisual from "@/components/WorkflowVisual";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -33,30 +34,27 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                   <Button asChild size="lg" className="rounded-full bg-orange-700 px-8 font-semibold text-primary-foreground hover:bg-orange-800">
                     <Link href="/contact">
-                      Discuss your project <ArrowRight className="ml-2 h-4 w-4" aria-hidden />
+                      Talk to us <ArrowRight className="ml-2 h-4 w-4" aria-hidden />
                     </Link>
                   </Button>
                   <Button asChild size="lg" variant="outline" className="rounded-full border-white/15 bg-white/[0.03] px-8 text-foreground hover:bg-white/[0.07]">
-                    <Link href="/articles">See Use Cases</Link>
+                    <Link href="/articles">Read the articles</Link>
                   </Button>
                 </div>
               </div>
 
-              <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-7">
-                <p className="text-sm font-semibold uppercase tracking-wider text-primary">A practical starting point</p>
-                <h2 className="mt-3 font-display text-2xl font-bold">Fix one workflow. Know what changed.</h2>
-                <ul className="mt-5 space-y-3 text-sm text-muted-foreground">
-                  <li>Review the problem and the tools you already use.</li>
-                  <li>Agree on scope, approvals, and a measurable result.</li>
-                  <li>Test the first build before expanding.</li>
-                </ul>
-                <div className="mt-6 rounded-2xl border border-primary/25 bg-primary/10 p-4">
-                  <p className="text-sm leading-relaxed text-foreground/85">
-                    247ROI builds custom automations, dashboards, internal apps, and AI agents for businesses that need
-                    practical, inspectable output instead of generic AI hype.
-                  </p>
+              {page.bidDemo ? (
+                <DemoVideo />
+              ) : (
+                <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-7">
+                  <h2 className="font-display text-2xl font-bold">How we start</h2>
+                  <ol className="mt-5 space-y-4 text-foreground/85">
+                    <li><strong className="text-foreground">Pick one job.</strong> The one that costs you the most time or money.</li>
+                    <li><strong className="text-foreground">Try it on your real work.</strong> You check it before it touches a customer.</li>
+                    <li><strong className="text-foreground">Keep it or don&apos;t.</strong> If it earns its keep, add the next one.</li>
+                  </ol>
                 </div>
-              </div>
+              )}
             </div>
           </div>
         </section>
@@ -66,11 +64,7 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
             <div className="grid gap-10 lg:grid-cols-[0.86fr_1.14fr] lg:items-start">
               <div>
                 <span className="text-sm font-semibold uppercase tracking-wider text-primary">Where work gets stuck</span>
-                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">The value is in the workflow, not the novelty.</h2>
-                <p className="mt-4 text-muted-foreground">
-                  AI earns its keep when it captures revenue, saves labor, speeds up response, prepares work product, or
-                  prevents important handoffs from disappearing.
-                </p>
+                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Sound familiar?</h2>
               </div>
               <div className="grid gap-4 md:grid-cols-2">
                 {page.buyerProblems.map((problem) => (
@@ -87,12 +81,8 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
         <section className="border-b border-border/40 py-20 md:py-24">
           <div className="container mx-auto px-6">
             <div className="mx-auto mb-12 max-w-3xl text-center">
-              <span className="text-sm font-semibold uppercase tracking-wider text-primary">What 247ROI builds</span>
-              <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Practical systems with clear inputs, controls, and useful output.</h2>
-              <p className="mt-4 text-muted-foreground">
-                The build starts with connected inputs, handoff rules, approval points, and the practical evidence that
-                tells us whether the workflow is getting better.
-              </p>
+              <span className="text-sm font-semibold uppercase tracking-wider text-primary">What it does</span>
+              <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">What we can take off your desk.</h2>
             </div>
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {page.systemBuilds.map((item) => (
@@ -110,10 +100,9 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
             <div className="container mx-auto px-6">
               <div className="mx-auto mb-10 max-w-3xl text-center">
                 <span className="text-sm font-semibold uppercase tracking-wider text-primary">What&apos;s the ROI?</span>
-                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">What you get back before the hype fades.</h2>
+                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">What you get back.</h2>
                 <p className="mt-4 text-muted-foreground">
-                  ROI is measured in captured leads, revived quotes, hours back on the tools, faster bid cycles, and fewer
-                  dropped handoffs—not vanity metrics. We define success on the workflow with you.
+                  Every shop is different, so put your own numbers on it. Count what the work costs you now, then check again after 90 days.
                 </p>
               </div>
               <ul className="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
@@ -203,11 +192,7 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
             <div className="container mx-auto px-6">
               <div className="mx-auto max-w-5xl">
                 <span className="text-sm font-semibold uppercase tracking-wider text-primary">Role examples</span>
-                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Start with a job description the business can inspect.</h2>
-                <p className="mt-4 max-w-3xl text-muted-foreground">
-                  Each AI employee should have a defined workflow, expected output, human approval rules, and a metric
-                  that shows whether the system is improving the business.
-                </p>
+                <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">Other jobs it can do.</h2>
                 <div className="mt-8 grid gap-4 md:grid-cols-2">
                   {relatedOffers.map((offer) => (
                     <Link
@@ -258,10 +243,9 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
           <div className="container mx-auto px-6">
             <div className="mx-auto max-w-5xl rounded-3xl border border-primary/25 bg-primary/10 p-8 text-center sm:p-12">
               <Sparkles className="mx-auto mb-5 h-8 w-8 text-primary" aria-hidden />
-              <h2 className="font-display text-3xl font-bold sm:text-5xl">See what AI can do inside your business.</h2>
+              <h2 className="font-display text-3xl font-bold sm:text-5xl">What is the one job you wish somebody else did?</h2>
               <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-                Bring the computer work people are still doing by hand. 247ROI will identify what can be automated,
-                what should stay human, and what is worth building first.
+                Tell us. We will say if AI can do it, and if it can&apos;t.
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Button asChild size="lg" className="rounded-full bg-orange-700 px-8 font-semibold text-primary-foreground hover:bg-orange-800">

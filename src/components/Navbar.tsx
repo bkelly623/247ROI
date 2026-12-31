@@ -9,10 +9,8 @@ import { Button } from "@/components/ui/button";
 import { PRIMARY_PHONE_DISPLAY, PRIMARY_PHONE_HREF } from "@/app/components/cta";
 import {
   CLIENT_LOGIN_HREF,
+  MENU_GROUPS,
   PRIMARY_NAV_LINKS,
-  SERVICE_GROUP_AI_EMPLOYEES,
-  SERVICE_GROUP_INQUIRIES,
-  SERVICE_GROUP_OPERATIONS,
 } from "@/lib/siteNavigation";
 import {
   SITE_LOGO_ALT,
@@ -68,7 +66,7 @@ export default function Navbar() {
                   aria-expanded={servicesOpen}
                   onClick={() => setServicesOpen((v) => !v)}
                 >
-                  Services
+                  AI employees
                   <ChevronDown className="h-4 w-4" aria-hidden />
                 </button>
                 <AnimatePresence>
@@ -79,8 +77,8 @@ export default function Navbar() {
                       exit={{ opacity: 0, y: 8 }}
                       className="absolute right-0 top-full z-20 mt-2 w-[min(520px,calc(100vw-2rem))] rounded-2xl border border-white/10 bg-zinc-950 p-5 shadow-xl"
                     >
-                      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                        {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS, SERVICE_GROUP_AI_EMPLOYEES].map((group) => (
+                      <div className="grid gap-6 sm:grid-cols-2">
+                        {MENU_GROUPS.map((group) => (
                           <div key={group.title}>
                             <p className="text-xs font-bold uppercase tracking-wider text-orange-400">{group.title}</p>
                             <ul className="mt-3 space-y-1">
@@ -202,11 +200,11 @@ export default function Navbar() {
               <div className="flex-1 overflow-y-auto border-t border-white/10 py-6">
                 <div className="flex flex-col gap-2">
                   <Link
-                    href="/services"
+                    href="/ai-employees"
                     className="rounded-lg px-4 py-4 text-lg font-semibold text-foreground"
                     onClick={() => setIsOpen(false)}
                   >
-                    Services
+                    AI employees
                   </Link>
                   {navLinks.map((link) => (
                     <Link

@@ -4,9 +4,7 @@ import { PRIMARY_PHONE_DISPLAY, PRIMARY_PHONE_HREF } from "@/app/components/cta"
 import {
   FOOTER_COMPANY,
   FOOTER_COMPANY_LINKS,
-  SERVICE_GROUP_AI_EMPLOYEES,
-  SERVICE_GROUP_INQUIRIES,
-  SERVICE_GROUP_OPERATIONS,
+  FOOTER_GROUPS,
 } from "@/lib/siteNavigation";
 import { SITE_LOGO_ALT, SITE_LOGO_INTRINSIC, SITE_LOGO_PATH, siteLogoFooterImageClassName } from "@/lib/siteLogo";
 
@@ -26,7 +24,7 @@ export default function Footer() {
               />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed">
-              Practical automation, custom software and AI built around your business.
+              AI employees for contractors. Estimates, follow-up and office work, on the job 24/7.
             </p>
             <div className="mt-4 space-y-1 text-sm">
               <p className="font-semibold text-white">{FOOTER_COMPANY.legalName}</p>
@@ -46,7 +44,7 @@ export default function Footer() {
               <p className="text-zinc-400">{FOOTER_COMPANY.area}</p>
             </div>
           </div>
-          {[SERVICE_GROUP_INQUIRIES, SERVICE_GROUP_OPERATIONS, SERVICE_GROUP_AI_EMPLOYEES].map((group) => (
+          {FOOTER_GROUPS.map((group) => (
             <div key={group.title}>
               <h2 className="font-semibold text-white text-sm leading-snug">{group.title}</h2>
               <ul className="mt-3 space-y-1">
